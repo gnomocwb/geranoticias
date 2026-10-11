@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-11_105122",
+    "id": "noticias_autismo_2026-10-11",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-11",
-    "time": "10:51",
-    "summary": "Capacitação sobre Diagnóstico Tardio no Judiciário de Mato Grosso: O programa TJMT Inclusivo encerrou seu ciclo de capacitações com debates ...",
-    "file": "data/editions/noticias_autismo_2026-10-11_105122.html",
+    "time": "14:41",
+    "summary": "Capacitação e Debate sobre Diagnóstico Tardio no Judiciário: O programa TJMT Inclusivo encerrou seu ciclo de capacitações com foco central n...",
+    "file": "data/editions/noticias_autismo_2026-10-11.html",
     "sources": [
       "Canal Autismo",
       "Revista Autismo",
@@ -16,14 +16,14 @@
     ]
   },
   {
-    "id": "noticias_brasil_2026-10-11_105113",
+    "id": "noticias_brasil_2026-10-11",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-10-11",
-    "time": "10:51",
-    "summary": "Papa Leão XIV passará por cirurgia para retirar nódulo no pulmão: O Pontífice anunciou que será submetido a um procedimento cirúrgico nos pr...",
-    "file": "data/editions/noticias_brasil_2026-10-11_105113.html",
+    "time": "13:38",
+    "summary": "[Trump anuncia cessar-fogo energético entre Rússia e Ucrânia]: O presidente dos EUA afirmou que Moscou e Kiev concordaram em suspender ataqu...",
+    "file": "data/editions/noticias_brasil_2026-10-11.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,49 +34,13 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-11_105104",
-    "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
-    "title": "Fatos da Região — Curitiba & Paraná",
-    "date": "2026-10-11",
-    "time": "10:51",
-    "summary": "Maringá conquista acesso inédito à Série B de 2027 e vai à final da Série C: O Maringá Futebol Clube venceu o Floresta-CE por 2 a 0 no Estád...",
-    "file": "data/editions/fatos_da_regiao_2026-10-11_105104.html",
-    "sources": [
-      "Tribuna do Paraná",
-      "Bem Paraná",
-      "Banda B",
-      "Gazeta do Povo",
-      "O Maringá",
-      "Folha de Londrina",
-      "Diário de Foz",
-      "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_autismo_2026-10-11",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-11",
-    "time": "03:12",
-    "summary": "[Estudo Recente Indica Estabilidade no Autismo em Meio ao Aumento de Diagnósticos]: Nova pesquisa internacional avaliando dezenas de milhare...",
-    "file": "data/editions/noticias_autismo_2026-10-11.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
     "id": "fatos_da_regiao_2026-10-11",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-11",
-    "time": "03:12",
-    "summary": "Maringá Conquista Acesso Inédito à Série B do Campeonato Brasileiro: Com uma vitória por 2 a 0 sobre o Floresta no Estádio Willie Davids, o ...",
+    "time": "13:38",
+    "summary": "Maringá FC vence o Floresta e garante acesso inédito à Série B de 2027: Jogando no Estádio Regional Willie Davids para um público de quase 1...",
     "file": "data/editions/fatos_da_regiao_2026-10-11.html",
     "sources": [
       "Tribuna do Paraná",
