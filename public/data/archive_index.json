@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-10_220201",
+    "id": "noticias_autismo_2026-10-11",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-11",
+    "time": "03:12",
+    "summary": "[Estudo Recente Indica Estabilidade no Autismo em Meio ao Aumento de Diagnósticos]: Nova pesquisa internacional avaliando dezenas de milhare...",
+    "file": "data/editions/noticias_autismo_2026-10-11.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-11",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-10",
-    "time": "22:02",
-    "summary": "[Ataque Houthi na Arábia Saudita e Reação Internacional]: Um ataque de rebeldes houthis atingiu o aeroporto internacional em Riade, resultan...",
-    "file": "data/editions/noticias_brasil_2026-10-10_220201.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-11",
+    "time": "03:12",
+    "summary": "[Caso Master Completa Um Mês Suspenso no STF]: A suspensão do caso Master determinada pela presidência do Supremo Tribunal Federal (STF) com...",
+    "file": "data/editions/noticias_brasil_2026-10-11.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-11",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-11",
+    "time": "03:12",
+    "summary": "Maringá Conquista Acesso Inédito à Série B do Campeonato Brasileiro: Com uma vitória por 2 a 0 sobre o Floresta no Estádio Willie Davids, o ...",
+    "file": "data/editions/fatos_da_regiao_2026-10-11.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -71,24 +107,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-10_163254",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-10",
-    "time": "16:32",
-    "summary": "[Explosão de Petroleiro em Ormuz]: A Guarda Revolucionária do Irã afirmou que um petroleiro explodiu e pegou fogo após atingir uma mina nava...",
-    "file": "data/editions/noticias_brasil_2026-10-10_163254.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
