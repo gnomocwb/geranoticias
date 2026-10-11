@@ -54,6 +54,60 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-10-11_105122",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-11",
+    "time": "10:51",
+    "summary": "Capacitação sobre Diagnóstico Tardio no Judiciário de Mato Grosso: O programa TJMT Inclusivo encerrou seu ciclo de capacitações com debates ...",
+    "file": "data/editions/noticias_autismo_2026-10-11_105122.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-11_105113",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-11",
+    "time": "10:51",
+    "summary": "Papa Leão XIV passará por cirurgia para retirar nódulo no pulmão: O Pontífice anunciou que será submetido a um procedimento cirúrgico nos pr...",
+    "file": "data/editions/noticias_brasil_2026-10-11_105113.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-11_105104",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-11",
+    "time": "10:51",
+    "summary": "Maringá conquista acesso inédito à Série B de 2027 e vai à final da Série C: O Maringá Futebol Clube venceu o Floresta-CE por 2 a 0 no Estád...",
+    "file": "data/editions/fatos_da_regiao_2026-10-11_105104.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-10_220150",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
