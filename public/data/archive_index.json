@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2026-10-11_170559",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-11",
+    "time": "17:05",
+    "summary": "[TJDFT lança guia prático sobre autismo voltado para conselheiros tutelares]: O Tribunal de Justiça do Distrito Federal e dos Territórios di...",
+    "file": "data/editions/noticias_autismo_2026-10-11_170559.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-11_170551",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-10-11",
+    "time": "17:05",
+    "summary": "[Trump anuncia suposto \"cessar-fogo energético\" entre Rússia e Ucrânia]: O presidente dos EUA, Donald Trump, afirmou que Kiev e Moscou conco...",
+    "file": "data/editions/noticias_brasil_2026-10-11_170551.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-11_170543",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-11",
+    "time": "17:05",
+    "summary": "Inmet emite alerta laranja de tempestade para mais de 300 municípios paranaenses: O Instituto Nacional de Meteorologia colocou 315 cidades d...",
+    "file": "data/editions/fatos_da_regiao_2026-10-11_170543.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-10-11",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +67,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-11",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-11",
-    "time": "13:38",
-    "summary": "[Trump anuncia cessar-fogo energético entre Rússia e Ucrânia]: O presidente dos EUA afirmou que Moscou e Kiev concordaram em suspender ataqu...",
-    "file": "data/editions/noticias_brasil_2026-10-11.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -67,24 +103,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-11_105113",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-10-11",
-    "time": "10:51",
-    "summary": "Papa Leão XIV passará por cirurgia para retirar nódulo no pulmão: O Pontífice anunciou que será submetido a um procedimento cirúrgico nos pr...",
-    "file": "data/editions/noticias_brasil_2026-10-11_105113.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
