@@ -54,6 +54,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-10-10_220201",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-10",
+    "time": "22:02",
+    "summary": "[Ataque Houthi na Arábia Saudita e Reação Internacional]: Um ataque de rebeldes houthis atingiu o aeroporto internacional em Riade, resultan...",
+    "file": "data/editions/noticias_brasil_2026-10-10_220201.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-10_220150",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
@@ -127,6 +145,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-10_163254",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-10-10",
+    "time": "16:32",
+    "summary": "[Explosão de Petroleiro em Ormuz]: A Guarda Revolucionária do Irã afirmou que um petroleiro explodiu e pegou fogo após atingir uma mina nava...",
+    "file": "data/editions/noticias_brasil_2026-10-10_163254.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
