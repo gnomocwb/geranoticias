@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-10_163302",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-10",
-    "time": "16:33",
-    "summary": "Incêndio na UFPE Destrói Laboratórios e Pesquisas sobre Autismo: Um incêndio de grandes proporções nos laboratórios da Universidade Federal ...",
-    "file": "data/editions/noticias_autismo_2026-10-10_163302.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-10_163254",
+    "id": "noticias_brasil_2026-10-10_220201",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-10",
-    "time": "16:32",
-    "summary": "[Explosão de Petroleiro em Ormuz]: A Guarda Revolucionária do Irã afirmou que um petroleiro explodiu e pegou fogo após atingir uma mina nava...",
-    "file": "data/editions/noticias_brasil_2026-10-10_163254.html",
+    "time": "22:02",
+    "summary": "[Ataque Houthi na Arábia Saudita e Reação Internacional]: Um ataque de rebeldes houthis atingiu o aeroporto internacional em Riade, resultan...",
+    "file": "data/editions/noticias_brasil_2026-10-10_220201.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,34 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-10_163244",
+    "id": "fatos_da_regiao_2026-10-10_220150",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-10",
+    "time": "22:01",
+    "summary": "Falta de energia causa morte de 230 toneladas de peixes e prejuízo milionário no Paraná: Uma interrupção drástica no fornecimento de eletric...",
+    "file": "data/editions/fatos_da_regiao_2026-10-10_220150.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-10_170348",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-10",
-    "time": "16:32",
-    "summary": "Reforço na segurança de CMEI e debate sobre guardas fixos: Após a invasão de um Centro Municipal de Educação Infantil no bairro São Braz, em...",
-    "file": "data/editions/fatos_da_regiao_2026-10-10_163244.html",
+    "time": "17:03",
+    "summary": "Reforço na Segurança Escolar e Acompanhamento de Invasão: Após a invasão a um CMEI no bairro São Braz, em Curitiba, a Prefeitura avalia a in...",
+    "file": "data/editions/fatos_da_regiao_2026-10-10_170348.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
