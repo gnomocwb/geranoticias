@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-11_170559",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-11",
-    "time": "17:05",
-    "summary": "[TJDFT lança guia prático sobre autismo voltado para conselheiros tutelares]: O Tribunal de Justiça do Distrito Federal e dos Territórios di...",
-    "file": "data/editions/noticias_autismo_2026-10-11_170559.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-11_170551",
+    "id": "noticias_brasil_2026-10-11_222208",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-11",
-    "time": "17:05",
-    "summary": "[Trump anuncia suposto \"cessar-fogo energético\" entre Rússia e Ucrânia]: O presidente dos EUA, Donald Trump, afirmou que Kiev e Moscou conco...",
-    "file": "data/editions/noticias_brasil_2026-10-11_170551.html",
+    "time": "22:22",
+    "summary": "Escalada nas Eleições 2026: Ratinho Jr. declara apoio a Flávio Bolsonaro e atos públicos são marcados em SP: O governador do Paraná, Ratinho...",
+    "file": "data/editions/noticias_brasil_2026-10-11_222208.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,34 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-11_170543",
+    "id": "fatos_da_regiao_2026-10-11_222158",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-11",
+    "time": "22:21",
+    "summary": "Alerta Máximo de Tempestade no Paraná: O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta laranja de perigo para tempestades que ...",
+    "file": "data/editions/fatos_da_regiao_2026-10-11_222158.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-11_171618",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-11",
-    "time": "17:05",
-    "summary": "Inmet emite alerta laranja de tempestade para mais de 300 municípios paranaenses: O Instituto Nacional de Meteorologia colocou 315 cidades d...",
-    "file": "data/editions/fatos_da_regiao_2026-10-11_170543.html",
+    "time": "17:16",
+    "summary": "[TSE derruba decisão e libera canal “Exército do Lula” após disputa jurídica]: O corregedor do Tribunal Superior Eleitoral derrubou a limina...",
+    "file": "data/editions/fatos_da_regiao_2026-10-11_171618.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
