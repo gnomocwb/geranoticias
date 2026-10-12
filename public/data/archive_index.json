@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2026-10-12_134848",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-12",
+    "time": "13:48",
+    "summary": "[Nova Lei em Mato Grosso Garante Sessões de Cinema Adaptadas](https://news.google.com/rss/articles/CBMizAFBVV95cUxPR1BpaVZJOUU1VHhEREoyMzhrc...",
+    "file": "data/editions/noticias_autismo_2026-10-12_134848.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-12_134834",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-10-12",
+    "time": "13:48",
+    "summary": "[Papa Leão XIV cancela audiências e será operado nesta terça-feira (13)]: O Vaticano confirmou a internação do pontífice, de 71 anos, no hos...",
+    "file": "data/editions/noticias_brasil_2026-10-12_134834.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-12_134826",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-12",
+    "time": "13:48",
+    "summary": "[Cheia Extrema no Rio Iguaçu]: A vazão do Rio Iguaçu ultrapassou a marca de 12 milhões de litros por segundo, provocando restrições operacio...",
+    "file": "data/editions/fatos_da_regiao_2026-10-12_134826.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-10-12_110026",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +67,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-12_110016",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-12",
-    "time": "11:00",
-    "summary": "[STF autoriza Flávio Bolsonaro a retomar visitas ao pai em prisão domiciliar](https://g1.globo.com/politica/eleicoes/2026/noticia/2026/10/12...",
-    "file": "data/editions/noticias_brasil_2026-10-12_110016.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -87,42 +123,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-12",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-10-12",
-    "time": "03:28",
-    "summary": "[China impõe sanções a ministros do Paraguai e de Belize]: O governo chinês aplicou sanções diplomáticas e econômicas contra o ministro das ...",
-    "file": "data/editions/noticias_brasil_2026-10-12.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-11_222208",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-11",
-    "time": "22:22",
-    "summary": "Escalada nas Eleições 2026: Ratinho Jr. declara apoio a Flávio Bolsonaro e atos públicos são marcados em SP: O governador do Paraná, Ratinho...",
-    "file": "data/editions/noticias_brasil_2026-10-11_222208.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -199,24 +199,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-11_170551",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-11",
-    "time": "17:05",
-    "summary": "[Trump anuncia suposto \"cessar-fogo energético\" entre Rússia e Ucrânia]: O presidente dos EUA, Donald Trump, afirmou que Kiev e Moscou conco...",
-    "file": "data/editions/noticias_brasil_2026-10-11_170551.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
