@@ -90,6 +90,42 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-10-12",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-12",
+    "time": "03:28",
+    "summary": "[China impõe sanções a ministros do Paraguai e de Belize]: O governo chinês aplicou sanções diplomáticas e econômicas contra o ministro das ...",
+    "file": "data/editions/noticias_brasil_2026-10-12.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-11_222208",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-11",
+    "time": "22:22",
+    "summary": "Escalada nas Eleições 2026: Ratinho Jr. declara apoio a Flávio Bolsonaro e atos públicos são marcados em SP: O governador do Paraná, Ratinho...",
+    "file": "data/editions/noticias_brasil_2026-10-11_222208.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-11_222158",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
@@ -163,6 +199,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-11_170551",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-10-11",
+    "time": "17:05",
+    "summary": "[Trump anuncia suposto \"cessar-fogo energético\" entre Rússia e Ucrânia]: O presidente dos EUA, Donald Trump, afirmou que Kiev e Moscou conco...",
+    "file": "data/editions/noticias_brasil_2026-10-11_170551.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
