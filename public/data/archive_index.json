@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-12_134848",
+    "id": "noticias_autismo_2026-10-12",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-12",
-    "time": "13:48",
-    "summary": "[Nova Lei em Mato Grosso Garante Sessões de Cinema Adaptadas](https://news.google.com/rss/articles/CBMizAFBVV95cUxPR1BpaVZJOUU1VHhEREoyMzhrc...",
-    "file": "data/editions/noticias_autismo_2026-10-12_134848.html",
+    "time": "18:17",
+    "summary": "[Inclusão e Lazer] Lei garante sessões de cinema adaptadas para crianças autistas em Mato Grosso: A Assembleia Legislativa do Estado de Mato...",
+    "file": "data/editions/noticias_autismo_2026-10-12.html",
     "sources": [
       "Canal Autismo",
       "Revista Autismo",
@@ -16,14 +16,14 @@
     ]
   },
   {
-    "id": "noticias_brasil_2026-10-12_134834",
+    "id": "noticias_brasil_2026-10-12",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
     "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-10-12",
-    "time": "13:48",
-    "summary": "[Papa Leão XIV cancela audiências e será operado nesta terça-feira (13)]: O Vaticano confirmou a internação do pontífice, de 71 anos, no hos...",
-    "file": "data/editions/noticias_brasil_2026-10-12_134834.html",
+    "time": "17:16",
+    "summary": "[Ataque cibernético global paralisa supermercados na França e Holanda](https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/10/12/hac...",
+    "file": "data/editions/noticias_brasil_2026-10-12.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,85 +34,13 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-12_134826",
-    "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
-    "title": "Fatos da Região — Curitiba & Paraná",
-    "date": "2026-10-12",
-    "time": "13:48",
-    "summary": "[Cheia Extrema no Rio Iguaçu]: A vazão do Rio Iguaçu ultrapassou a marca de 12 milhões de litros por segundo, provocando restrições operacio...",
-    "file": "data/editions/fatos_da_regiao_2026-10-12_134826.html",
-    "sources": [
-      "Tribuna do Paraná",
-      "Bem Paraná",
-      "Banda B",
-      "Gazeta do Povo",
-      "O Maringá",
-      "Folha de Londrina",
-      "Diário de Foz",
-      "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_autismo_2026-10-12_110026",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-12",
-    "time": "11:00",
-    "summary": "[Orientações sobre Perícia Médica para Benefícios Governamentais]: Veículos de imprensa detalham quais laudos, exames e relatórios médicos s...",
-    "file": "data/editions/noticias_autismo_2026-10-12_110026.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "fatos_da_regiao_2026-10-12_110000",
-    "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
-    "title": "Fatos da Região — Curitiba & Paraná",
-    "date": "2026-10-12",
-    "time": "11:00",
-    "summary": "Tragédia no Dia das Crianças: Heloise da Silva Cruz, de apenas 3 anos, morreu após ser atingida pela queda de uma trave de gol durante uma f...",
-    "file": "data/editions/fatos_da_regiao_2026-10-12_110000.html",
-    "sources": [
-      "Tribuna do Paraná",
-      "Bem Paraná",
-      "Banda B",
-      "Gazeta do Povo",
-      "O Maringá",
-      "Folha de Londrina",
-      "Diário de Foz",
-      "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_autismo_2026-10-12",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-12",
-    "time": "03:29",
-    "summary": "[TJDFT lança guia prático sobre autismo voltado para conselheiros tutelares](https://www.canalautismo.com.br/noticia/tjdft-lanca-guia-sobre-...",
-    "file": "data/editions/noticias_autismo_2026-10-12.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
     "id": "fatos_da_regiao_2026-10-12",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-12",
-    "time": "03:28",
-    "summary": "Alerta Máximo de Tempestades no Feriado: O Instituto Nacional de Meteorologia (Inmet) emitiu alerta laranja e amarelo de tempestades válido ...",
+    "time": "17:16",
+    "summary": "Cataratas do Iguaçu atingem maior vazão do ano com 11,8 milhões de litros por segundo: O volume registrado nesta segunda-feira (12) é quase ...",
     "file": "data/editions/fatos_da_regiao_2026-10-12.html",
     "sources": [
       "Tribuna do Paraná",
