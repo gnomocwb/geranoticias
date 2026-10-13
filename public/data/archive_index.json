@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-13_181444",
+    "id": "noticias_autismo_2026-10-13_191052",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-13",
+    "time": "19:10",
+    "summary": "[TRF-3 desconsidera Bolsa Família e libera BPC a criança autista](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2pqWE5FekkyODJHcXo5W...",
+    "file": "data/editions/noticias_autismo_2026-10-13_191052.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-13_191037",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-13",
-    "time": "18:14",
-    "summary": "Papa Leão XIV é diagnosticado com câncer de pulmão: O Vaticano confirmou que o pontífice foi submetido a uma cirurgia de 90 minutos nesta te...",
-    "file": "data/editions/noticias_brasil_2026-10-13_181444.html",
+    "time": "19:10",
+    "summary": "[Papa Leão XIV passa por cirurgia e tem câncer diagnosticado]: O pontífice de 71 anos foi submetido a uma cirurgia bem-sucedida para a retir...",
+    "file": "data/editions/noticias_brasil_2026-10-13_191037.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-13_191027",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-13",
+    "time": "19:10",
+    "summary": "Pacote federal para Microempreendedores Individuais: O governo federal anunciou um pacote de medidas voltado para MEIs que inclui o perdão d...",
+    "file": "data/editions/fatos_da_regiao_2026-10-13_191027.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -87,24 +123,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-13_130856",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-13",
-    "time": "13:08",
-    "summary": "[Campanha registra canal 'Exército do Lula' após decisão de Nunes Marques](https://noticias.uol.com.br/eleicoes/2026/10/13/apos-ordem-de-nun...",
-    "file": "data/editions/noticias_brasil_2026-10-13_130856.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
