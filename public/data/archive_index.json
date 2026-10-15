@@ -1,13 +1,45 @@
 [
   {
-    "id": "noticias_brasil_2026-10-14_213404",
+    "id": "noticias_autismo_2026-10-14_234546",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-14",
+    "time": "23:45",
+    "summary": "[Câmara aprova urgência para projeto que amplia direitos de adultos autistas]: A Câmara dos Deputados aprovou regime de urgência para a tram...",
+    "file": "data/editions/noticias_autismo_2026-10-14_234546.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-10-14_234545",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-14",
+    "time": "23:45",
+    "summary": "[Câmara aprova urgência para projeto que amplia direitos de adultos autistas]: A Câmara dos Deputados aprovou regime de urgência para o proj...",
+    "file": "data/editions/noticias_autismo_2026-10-14_234545.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-14_234534",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-14",
-    "time": "21:34",
-    "summary": "[SP] Temporal histórico paralisa a capital paulista: Uma tempestade extrema atingiu São Paulo nesta quarta-feira, acumulando o equivalente a...",
-    "file": "data/editions/noticias_brasil_2026-10-14_213404.html",
+    "time": "23:45",
+    "summary": "Senado aprova por ampla maioria a PEC do fim da escala 6x1: Em votação histórica realizada nesta quarta-feira (14), o Senado Federal aprovou...",
+    "file": "data/editions/noticias_brasil_2026-10-14_234534.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +47,46 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-14_234506",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-14",
+    "time": "23:45",
+    "summary": "Senado aprova o fim da escala 6x1 e repercute no Paraná: O Plenário do Senado concluiu a votação em primeiro e segundo turno da PEC que alte...",
+    "file": "data/editions/fatos_da_regiao_2026-10-14_234506.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-14_234505",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-14",
+    "time": "23:45",
+    "summary": "Senado aprova fim da escala 6x1: O Plenário do Senado concluiu, em votações de primeiro e segundo turno, a PEC que prevê o fim da jornada de...",
+    "file": "data/editions/fatos_da_regiao_2026-10-14_234505.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -127,24 +199,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-13_191037",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-13",
-    "time": "19:10",
-    "summary": "[Papa Leão XIV passa por cirurgia e tem câncer diagnosticado]: O pontífice de 71 anos foi submetido a uma cirurgia bem-sucedida para a retir...",
-    "file": "data/editions/noticias_brasil_2026-10-13_191037.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
