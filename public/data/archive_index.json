@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-15_165333",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "id": "noticias_autismo_2026-10-15_191514",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-15",
-    "time": "16:53",
-    "summary": "[Petrobras Bate Recorde Histórico de Valor de Mercado]: A petroleira estatal alcançou a marca inédita de R$ 800 bilhões em valor de mercado ...",
-    "file": "data/editions/noticias_brasil_2026-10-15_165333.html",
+    "time": "19:15",
+    "summary": "Justiça de Alagoas define que qualquer médico pode diagnosticar autismo: O Tribunal de Alagoas estabeleceu que a emissão do laudo de Transto...",
+    "file": "data/editions/noticias_autismo_2026-10-15_191514.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-15_191505",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-15",
+    "time": "19:15",
+    "summary": "[Datafolha] Disputa presidencial acirrada a dez dias do 2º turno: Nova pesquisa divulgada nesta quinta-feira (15) aponta um cenário de empat...",
+    "file": "data/editions/noticias_brasil_2026-10-15_191505.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-15_191456",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-15",
+    "time": "19:14",
+    "summary": "Impacto do Fim da Escala 6x1 nas Prefeituras do Paraná: Estudo divulgado aponta que a PEC 221/2019 — que elimina a escala 6x1 e foi aprovada...",
+    "file": "data/editions/fatos_da_regiao_2026-10-15_191456.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-15_150142",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-15",
-    "time": "15:01",
-    "summary": "[Aprovação da PEC do Fim da Escala 6x1 no Senado]: O Senado Federal aprovou por ampla maioria (75 votos a favor e 1 contrário) a PEC que ext...",
-    "file": "data/editions/noticias_brasil_2026-10-15_150142.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
