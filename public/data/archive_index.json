@@ -5,8 +5,8 @@
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-15",
-    "time": "09:38",
-    "summary": "[Câmara aprova urgência para projeto que amplia direitos de adultos autistas](https://news.google.com/rss/articles/CBMivgFBVV95cUxPLV80ejFrb...",
+    "time": "14:03",
+    "summary": "Projeto \"Cidade do Autista\" avança no Brasil: Com um investimento expressivo de R$ 18 milhões, a iniciativa de grande porte voltada para o s...",
     "file": "data/editions/noticias_autismo_2026-10-15.html",
     "sources": [
       "Canal Autismo",
@@ -18,11 +18,11 @@
   {
     "id": "noticias_brasil_2026-10-15",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-10-15",
-    "time": "09:37",
-    "summary": "[Aprovação do Fim da Escala 6x1]: O Senado aprovou por 75 votos a 1 a PEC que reduz a jornada máxima semanal de 44 para 40 horas e garante d...",
+    "time": "12:35",
+    "summary": "[FAB impõe sigilo de 100 anos a lista de passageiros de avião do ex-banqueiro Daniel Vorcaro](https://www.infomoney.com.br/politica/fab-colo...",
     "file": "data/editions/noticias_brasil_2026-10-15.html",
     "sources": [
       "G1",
@@ -36,84 +36,12 @@
   {
     "id": "fatos_da_regiao_2026-10-15",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-15",
-    "time": "09:37",
-    "summary": "Esquema de delivery de drogas no Paraná sob ordens da Inglaterra: Uma operação policial deflagrada nas primeiras horas desta quinta-feira de...",
+    "time": "12:35",
+    "summary": "Transição de Governo no Paraná: O governador Ratinho Junior e o governador eleito Sergio Moro se reuniram nesta quinta-feira para iniciar fo...",
     "file": "data/editions/fatos_da_regiao_2026-10-15.html",
-    "sources": [
-      "Tribuna do Paraná",
-      "Bem Paraná",
-      "Banda B",
-      "Gazeta do Povo",
-      "O Maringá",
-      "Folha de Londrina",
-      "Diário de Foz",
-      "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_autismo_2026-10-14_234546",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-14",
-    "time": "23:45",
-    "summary": "[Câmara aprova urgência para projeto que amplia direitos de adultos autistas]: A Câmara dos Deputados aprovou regime de urgência para a tram...",
-    "file": "data/editions/noticias_autismo_2026-10-14_234546.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_autismo_2026-10-14_234545",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-14",
-    "time": "23:45",
-    "summary": "[Câmara aprova urgência para projeto que amplia direitos de adultos autistas]: A Câmara dos Deputados aprovou regime de urgência para o proj...",
-    "file": "data/editions/noticias_autismo_2026-10-14_234545.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "fatos_da_regiao_2026-10-14_234506",
-    "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
-    "title": "Fatos da Região — Curitiba & Paraná",
-    "date": "2026-10-14",
-    "time": "23:45",
-    "summary": "Senado aprova o fim da escala 6x1 e repercute no Paraná: O Plenário do Senado concluiu a votação em primeiro e segundo turno da PEC que alte...",
-    "file": "data/editions/fatos_da_regiao_2026-10-14_234506.html",
-    "sources": [
-      "Tribuna do Paraná",
-      "Bem Paraná",
-      "Banda B",
-      "Gazeta do Povo",
-      "O Maringá",
-      "Folha de Londrina",
-      "Diário de Foz",
-      "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "fatos_da_regiao_2026-10-14_234505",
-    "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
-    "title": "Fatos da Região — Curitiba & Paraná",
-    "date": "2026-10-14",
-    "time": "23:45",
-    "summary": "Senado aprova fim da escala 6x1: O Plenário do Senado concluiu, em votações de primeiro e segundo turno, a PEC que prevê o fim da jornada de...",
-    "file": "data/editions/fatos_da_regiao_2026-10-14_234505.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
