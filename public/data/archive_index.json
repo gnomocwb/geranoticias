@@ -90,6 +90,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-10-14_213404",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-14",
+    "time": "21:34",
+    "summary": "[SP] Temporal histórico paralisa a capital paulista: Uma tempestade extrema atingiu São Paulo nesta quarta-feira, acumulando o equivalente a...",
+    "file": "data/editions/noticias_brasil_2026-10-14_213404.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-14_213357",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
@@ -219,6 +237,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-13_191037",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-13",
+    "time": "19:10",
+    "summary": "[Papa Leão XIV passa por cirurgia e tem câncer diagnosticado]: O pontífice de 71 anos foi submetido a uma cirurgia bem-sucedida para a retir...",
+    "file": "data/editions/noticias_brasil_2026-10-13_191037.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
