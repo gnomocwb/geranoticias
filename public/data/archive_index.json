@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-13_191052",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-13",
-    "time": "19:10",
-    "summary": "[TRF-3 desconsidera Bolsa Família e libera BPC a criança autista](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2pqWE5FekkyODJHcXo5W...",
-    "file": "data/editions/noticias_autismo_2026-10-13_191052.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-13_191037",
+    "id": "noticias_brasil_2026-10-14_213404",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-13",
-    "time": "19:10",
-    "summary": "[Papa Leão XIV passa por cirurgia e tem câncer diagnosticado]: O pontífice de 71 anos foi submetido a uma cirurgia bem-sucedida para a retir...",
-    "file": "data/editions/noticias_brasil_2026-10-13_191037.html",
+    "date": "2026-10-14",
+    "time": "21:34",
+    "summary": "[SP] Temporal histórico paralisa a capital paulista: Uma tempestade extrema atingiu São Paulo nesta quarta-feira, acumulando o equivalente a...",
+    "file": "data/editions/noticias_brasil_2026-10-14_213404.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,90 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-13_191027",
+    "id": "fatos_da_regiao_2026-10-14_213357",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-14",
+    "time": "21:33",
+    "summary": "Câmara aprova perdão de dívidas e novo teto para o MEI: A Câmara dos Deputados aprovou projetos de lei que perdoam débitos de microempreende...",
+    "file": "data/editions/fatos_da_regiao_2026-10-14_213357.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-14_171229",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-14",
+    "time": "17:12",
+    "summary": "Alerta meteorológico severo: Ciclone extratropical ameaça o Paraná com rajadas de até 100 km/h: A formação de um ciclone extratropical assoc...",
+    "file": "data/editions/fatos_da_regiao_2026-10-14_171229.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-10-14",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-14",
+    "time": "14:13",
+    "summary": "[Comissão da Câmara aprova auxílio de R$ 600 para mães atípicas]: A Comissão da Câmara dos Deputados deu luz verde ao projeto que institui u...",
+    "file": "data/editions/noticias_autismo_2026-10-14.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-14",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-14",
+    "time": "12:48",
+    "summary": "Foz do Iguaçu lidera geração de empregos formais no Paraná: O município registrou um saldo positivo de 1.028 vagas com carteira assinada em ...",
+    "file": "data/editions/fatos_da_regiao_2026-10-14.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-13_221533",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-13",
-    "time": "19:10",
-    "summary": "Pacote federal para Microempreendedores Individuais: O governo federal anunciou um pacote de medidas voltado para MEIs que inclui o perdão d...",
-    "file": "data/editions/fatos_da_regiao_2026-10-13_191027.html",
+    "time": "22:15",
+    "summary": "Balanço trágico nas rodovias estaduais: O feriado prolongado de Nossa Senhora Aparecida terminou com um saldo de 153 acidentes, 173 feridos ...",
+    "file": "data/editions/fatos_da_regiao_2026-10-13_221533.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
