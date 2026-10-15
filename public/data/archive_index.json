@@ -38,6 +38,60 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-10-15_150204",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-15",
+    "time": "15:02",
+    "summary": "[Justiça de Alagoas define que diagnóstico de TEA não exige especialidade médica específica](https://news.google.com/rss/articles/CBMi6gFBVV...",
+    "file": "data/editions/noticias_autismo_2026-10-15_150204.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-15_150142",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-10-15",
+    "time": "15:01",
+    "summary": "[Aprovação da PEC do Fim da Escala 6x1 no Senado]: O Senado Federal aprovou por ampla maioria (75 votos a favor e 1 contrário) a PEC que ext...",
+    "file": "data/editions/noticias_brasil_2026-10-15_150142.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-15_150133",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-15",
+    "time": "15:01",
+    "summary": "[EstaR fora do ar e fiscalização suspensa]: O sistema de Estacionamento Regulamentado (EstaR) de Curitiba apresentou instabilidade generaliz...",
+    "file": "data/editions/fatos_da_regiao_2026-10-15_150133.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-10-15",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
