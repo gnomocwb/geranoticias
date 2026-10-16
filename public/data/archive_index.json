@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-15_191514",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-15",
-    "time": "19:15",
-    "summary": "Justiça de Alagoas define que qualquer médico pode diagnosticar autismo: O Tribunal de Alagoas estabeleceu que a emissão do laudo de Transto...",
-    "file": "data/editions/noticias_autismo_2026-10-15_191514.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-15_191505",
+    "id": "noticias_brasil_2026-10-15_212635",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-15",
-    "time": "19:15",
-    "summary": "[Datafolha] Disputa presidencial acirrada a dez dias do 2º turno: Nova pesquisa divulgada nesta quinta-feira (15) aponta um cenário de empat...",
-    "file": "data/editions/noticias_brasil_2026-10-15_191505.html",
+    "time": "21:26",
+    "summary": "Operação da PF prende deputado federal e ex-chefe de Polícia Civil no RJ: A Polícia Federal prendeu o deputado estadual Márcio Canella (Uniã...",
+    "file": "data/editions/noticias_brasil_2026-10-15_212635.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-15_191456",
+    "id": "fatos_da_regiao_2026-10-15_212624",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-15",
-    "time": "19:14",
-    "summary": "Impacto do Fim da Escala 6x1 nas Prefeituras do Paraná: Estudo divulgado aponta que a PEC 221/2019 — que elimina a escala 6x1 e foi aprovada...",
-    "file": "data/editions/fatos_da_regiao_2026-10-15_191456.html",
+    "time": "21:26",
+    "summary": "Senado aprova perdão de dívidas e aumento do teto de faturamento para MEIs: Com expressiva votação, o Senado aprovou os projetos que concede...",
+    "file": "data/editions/fatos_da_regiao_2026-10-15_212624.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
