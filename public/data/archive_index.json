@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-15_212635",
+    "id": "noticias_autismo_2026-10-16",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-16",
+    "time": "08:01",
+    "summary": "[Mães passam a vender bolos após o diagnóstico de autismo dos filhos - Canal Autismo](https://news.google.com/rss/articles/CBMirAFBVV95cUxOY...",
+    "file": "data/editions/noticias_autismo_2026-10-16.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-16",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-15",
-    "time": "21:26",
-    "summary": "Operação da PF prende deputado federal e ex-chefe de Polícia Civil no RJ: A Polícia Federal prendeu o deputado estadual Márcio Canella (Uniã...",
-    "file": "data/editions/noticias_brasil_2026-10-15_212635.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-16",
+    "time": "08:01",
+    "summary": "[PoderData/AYA] Empate técnico na corrida presidencial: Nova pesquisa eleitoral revela cenário de empate no segundo turno entre Lula e Flávi...",
+    "file": "data/editions/noticias_brasil_2026-10-16.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-16",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-16",
+    "time": "08:01",
+    "summary": "Ministério Público aciona Copel por falhas de energia e cobra indenização milionária: O Ministério Público do Paraná (MPPR), através da Prom...",
+    "file": "data/editions/fatos_da_regiao_2026-10-16.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-15_191505",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-15",
-    "time": "19:15",
-    "summary": "[Datafolha] Disputa presidencial acirrada a dez dias do 2º turno: Nova pesquisa divulgada nesta quinta-feira (15) aponta um cenário de empat...",
-    "file": "data/editions/noticias_brasil_2026-10-15_191505.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
