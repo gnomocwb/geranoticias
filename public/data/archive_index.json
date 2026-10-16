@@ -5,8 +5,8 @@
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-16",
-    "time": "08:01",
-    "summary": "[Mães passam a vender bolos após o diagnóstico de autismo dos filhos - Canal Autismo](https://news.google.com/rss/articles/CBMirAFBVV95cUxOY...",
+    "time": "13:41",
+    "summary": "[Inovação e Diagnóstico Precoce] RetinaMind utiliza inteligência artificial na detecção de autismo e TDAH: Desenvolvida por jovem pesquisado...",
     "file": "data/editions/noticias_autismo_2026-10-16.html",
     "sources": [
       "Canal Autismo",
@@ -18,11 +18,11 @@
   {
     "id": "noticias_brasil_2026-10-16",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-10-16",
-    "time": "08:01",
-    "summary": "[PoderData/AYA] Empate técnico na corrida presidencial: Nova pesquisa eleitoral revela cenário de empate no segundo turno entre Lula e Flávi...",
+    "time": "12:21",
+    "summary": "[Democratas superam republicanos na arrecadação de fundos antes das eleições](https://noticias.uol.com.br/ultimas-noticias/afp/2026/10/16/de...",
     "file": "data/editions/noticias_brasil_2026-10-16.html",
     "sources": [
       "G1",
@@ -36,11 +36,11 @@
   {
     "id": "fatos_da_regiao_2026-10-16",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-16",
-    "time": "08:01",
-    "summary": "Ministério Público aciona Copel por falhas de energia e cobra indenização milionária: O Ministério Público do Paraná (MPPR), através da Prom...",
+    "time": "12:21",
+    "summary": "[Lula critica empresários contrários ao fim da escala 6x1](https://www.tribunapr.com.br/noticias/economia/lula-critica-empresarios-contrario...",
     "file": "data/editions/fatos_da_regiao_2026-10-16.html",
     "sources": [
       "Tribuna do Paraná",
