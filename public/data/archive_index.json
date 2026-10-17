@@ -1,28 +1,12 @@
 [
   {
-    "id": "noticias_autismo_2026-10-17",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-17",
-    "time": "03:02",
-    "summary": "[Justiça reduz mensalidade de plano de saúde para criança autista](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNWlxd183SjRWNkJlT1Z4...",
-    "file": "data/editions/noticias_autismo_2026-10-17.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
     "id": "noticias_brasil_2026-10-17",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-10-17",
-    "time": "03:02",
-    "summary": "[Fraude Americanas] Justiça torna réus 12 ex-executivos: A Justiça Federal do Rio de Janeiro aceitou a denúncia do Ministério Público Federa...",
+    "time": "11:11",
+    "summary": "[Papa Leão XIV Recebe Alta Hospitalar]: O pontífice deixou o Hospital Gemelli, em Roma, e retornou ao Vaticano após cinco dias internado dev...",
     "file": "data/editions/noticias_brasil_2026-10-17.html",
     "sources": [
       "G1",
@@ -36,11 +20,11 @@
   {
     "id": "fatos_da_regiao_2026-10-17",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-17",
-    "time": "03:02",
-    "summary": "Morte do Reitor da PUCPR em acidente nos Estados Unidos: Faleceu aos 55 anos, na tarde desta sexta-feira (16), o reitor da Pontifícia Univer...",
+    "time": "11:11",
+    "summary": "Luto no meio acadêmico com o falecimento do reitor da PUCPR: A morte do reitor da Pontifícia Universidade Católica do Paraná (PUCPR), Irmão ...",
     "file": "data/editions/fatos_da_regiao_2026-10-17.html",
     "sources": [
       "Tribuna do Paraná",
