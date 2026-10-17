@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-17_153053",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "id": "noticias_autismo_2026-10-17_182256",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-17",
-    "time": "15:30",
-    "summary": "[Justiça Mantém Título de Flávio Bolsonaro]: O Tribunal de Justiça da Bahia derrubou a liminar que suspendia a entrega do Título de Cidadão ...",
-    "file": "data/editions/noticias_brasil_2026-10-17_153053.html",
+    "time": "18:22",
+    "summary": "[Justiça dispensa perícia e reduz jornada para mãe e professora cuidar de filho autista](https://news.google.com/rss/articles/CBMitAFBVV95cU...",
+    "file": "data/editions/noticias_autismo_2026-10-17_182256.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-17_182241",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-17",
+    "time": "18:22",
+    "summary": "Governo aciona ANPD contra a Meta por suposta violação do Marco Civil: O Ministério Justiça pediu que a Autoridade Nacional de Proteção de D...",
+    "file": "data/editions/noticias_brasil_2026-10-17_182241.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-17_182220",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-17",
+    "time": "18:22",
+    "summary": "Ato político e mobilização no Centro de Curitiba: Curitiba foi palco de uma grande manifestação e carreata em apoio à candidatura de Flávio ...",
+    "file": "data/editions/fatos_da_regiao_2026-10-17_182220.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-17_114814",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-17",
-    "time": "11:48",
-    "summary": "[Corrida Presidencial] Vantagem de Flávio Bolsonaro sobre Lula cai para 2,4 pontos percentuais: Nova pesquisa Ipespe/Abrapel mostra Flávio B...",
-    "file": "data/editions/noticias_brasil_2026-10-17_114814.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
