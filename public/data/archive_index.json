@@ -38,19 +38,57 @@
     ]
   },
   {
-    "id": "noticias_autismo_2026-10-17",
+    "id": "noticias_autismo_2026-10-17_114823",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-17",
-    "time": "12:37",
-    "summary": "[Diagnóstico tardio e o reconhecimento da vida adulta autista]: Veículos de imprensa e portais de saúde destacam os desafios e as oportunida...",
-    "file": "data/editions/noticias_autismo_2026-10-17.html",
+    "time": "11:48",
+    "summary": "[Diagnóstico Tardio e Vida Adulta] Autismo na vida adulta ganha visibilidade com debates sobre desafios e oportunidades: Veículos de imprens...",
+    "file": "data/editions/noticias_autismo_2026-10-17_114823.html",
     "sources": [
       "Canal Autismo",
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-17_114814",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-10-17",
+    "time": "11:48",
+    "summary": "[Corrida Presidencial] Vantagem de Flávio Bolsonaro sobre Lula cai para 2,4 pontos percentuais: Nova pesquisa Ipespe/Abrapel mostra Flávio B...",
+    "file": "data/editions/noticias_brasil_2026-10-17_114814.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-17_114804",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-17",
+    "time": "11:48",
+    "summary": "Luto no meio acadêmico com o falecimento do reitor da PUCPR: A morte do reitor da Pontifícia Universidade Católica do Paraná (PUCPR), Rogéri...",
+    "file": "data/editions/fatos_da_regiao_2026-10-17_114804.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
