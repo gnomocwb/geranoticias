@@ -38,6 +38,22 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-10-17",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-17",
+    "time": "03:02",
+    "summary": "[Justiça reduz mensalidade de plano de saúde para criança autista](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNWlxd183SjRWNkJlT1Z4...",
+    "file": "data/editions/noticias_autismo_2026-10-17.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-16_213154",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
