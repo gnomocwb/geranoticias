@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-16_213201",
+    "id": "noticias_autismo_2026-10-17",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-17",
+    "time": "03:02",
+    "summary": "[Justiça reduz mensalidade de plano de saúde para criança autista](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNWlxd183SjRWNkJlT1Z4...",
+    "file": "data/editions/noticias_autismo_2026-10-17.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-17",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-16",
-    "time": "21:32",
-    "summary": "[Justiça torna réus 12 ex-executivos da Americanas]: A Justiça Federal do Rio de Janeiro aceitou a denúncia do Ministério Público Federal (M...",
-    "file": "data/editions/noticias_brasil_2026-10-16_213201.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-17",
+    "time": "03:02",
+    "summary": "[Fraude Americanas] Justiça torna réus 12 ex-executivos: A Justiça Federal do Rio de Janeiro aceitou a denúncia do Ministério Público Federa...",
+    "file": "data/editions/noticias_brasil_2026-10-17.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-17",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-17",
+    "time": "03:02",
+    "summary": "Morte do Reitor da PUCPR em acidente nos Estados Unidos: Faleceu aos 55 anos, na tarde desta sexta-feira (16), o reitor da Pontifícia Univer...",
+    "file": "data/editions/fatos_da_regiao_2026-10-17.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -71,24 +107,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-16_135111",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-16",
-    "time": "13:51",
-    "summary": "[TSE Rejeita Restrições Prévias a Sindicatos]: O corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva, negou pedidos da...",
-    "file": "data/editions/noticias_brasil_2026-10-16_135111.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
