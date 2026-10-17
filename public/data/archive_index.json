@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-16_135131",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-16",
-    "time": "13:51",
-    "summary": "[Avanço na Justiça] Juiz determina redução de mensalidade de plano de saúde para criança autista: Decisão judicial recente reafirma o direit...",
-    "file": "data/editions/noticias_autismo_2026-10-16_135131.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-16_135111",
+    "id": "noticias_brasil_2026-10-16_213201",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-16",
-    "time": "13:51",
-    "summary": "[TSE Rejeita Restrições Prévias a Sindicatos]: O corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva, negou pedidos da...",
-    "file": "data/editions/noticias_brasil_2026-10-16_135111.html",
+    "time": "21:32",
+    "summary": "[Justiça torna réus 12 ex-executivos da Americanas]: A Justiça Federal do Rio de Janeiro aceitou a denúncia do Ministério Público Federal (M...",
+    "file": "data/editions/noticias_brasil_2026-10-16_213201.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,34 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-16_135042",
+    "id": "fatos_da_regiao_2026-10-16_213154",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-16",
+    "time": "21:31",
+    "summary": "Temporal com granizo causa estragos e quedas de árvores em Curitiba e RMC: Um forte temporal atingiu Curitiba e municípios da Região Metropo...",
+    "file": "data/editions/fatos_da_regiao_2026-10-16_213154.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-16_163331",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-16",
-    "time": "13:50",
-    "summary": "Congresso promulga fim da escala 6x1 em sessão conjunta: O Congresso Nacional promulgou a emenda constitucional que encerra o modelo de esca...",
-    "file": "data/editions/fatos_da_regiao_2026-10-16_135042.html",
+    "time": "16:33",
+    "summary": "[Fim da Escala 6x1 e Impactos no Setor Produtivo]: A promulgação do fim da escala 6x1 pelo Congresso em ato conjunto com o governo federal g...",
+    "file": "data/editions/fatos_da_regiao_2026-10-16_163331.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
