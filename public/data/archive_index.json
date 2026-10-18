@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-10-17_210514",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-17",
+    "time": "21:05",
+    "summary": "[Escândalo Político] Empresária Roberta Luchsinger anuncia intenção de delação premiada, ataca o presidente Lula e mira Lulinha: Em entrevis...",
+    "file": "data/editions/noticias_brasil_2026-10-17_210514.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-10-17_182256",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -107,6 +125,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-17_182241",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-17",
+    "time": "18:22",
+    "summary": "Governo aciona ANPD contra a Meta por suposta violação do Marco Civil: O Ministério Justiça pediu que a Autoridade Nacional de Proteção de D...",
+    "file": "data/editions/noticias_brasil_2026-10-17_182241.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
