@@ -54,6 +54,60 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-10-18_090705",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-18",
+    "time": "09:07",
+    "summary": "[Brasil ganha plataforma gratuita de formação para apoiar pessoas autistas](https://news.google.com/rss/articles/CBMizAFBVV95cUxNaTFwX2dWbER...",
+    "file": "data/editions/noticias_autismo_2026-10-18_090705.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-18_090652",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-18",
+    "time": "09:06",
+    "summary": "Ministério da Justiça aciona MP e ANPD contra a Meta: A Secretaria Nacional de Direitos Digitais acionou os órgãos de controle alegando que ...",
+    "file": "data/editions/noticias_brasil_2026-10-18_090652.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-18_090644",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-18",
+    "time": "09:06",
+    "summary": "Frio Atípico e Alerta de Geada no Estado: Uma massa de ar frio e seco, impulsionada por um ciclone extratropical no oceano, derrubou as temp...",
+    "file": "data/editions/fatos_da_regiao_2026-10-18_090644.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-17_210501",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
