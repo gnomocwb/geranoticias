@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-18_153817",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "id": "noticias_autismo_2026-10-18_194234",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-18",
-    "time": "15:38",
-    "summary": "[Reta Final do 2º Turno: Debates e Ruas]: Flávio Bolsonaro (PL) e Lula (PT) intensificam agendas de campanha e se preparam para o primeiro d...",
-    "file": "data/editions/noticias_brasil_2026-10-18_153817.html",
+    "time": "19:42",
+    "summary": "[Arena Fonte Nova Anuncia Espaço Sensorial \"Arena TEA\"]: A Arena Fonte Nova anunciou a implementação, para o início da temporada de 2027, da...",
+    "file": "data/editions/noticias_autismo_2026-10-18_194234.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-18_194225",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-18",
+    "time": "19:42",
+    "summary": "Ato de Flávio Bolsonaro na Avenida Paulista e Polêmica com Míssil Inflável: Manifestantes reunidos no ato de campanha do candidato à presidê...",
+    "file": "data/editions/noticias_brasil_2026-10-18_194225.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-18_194215",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-18",
+    "time": "19:42",
+    "summary": "Manifestações políticas mobilizam Curitiba e Londrina na reta final do segundo turno: A uma semana da votação definitiva, Curitiba e Londrin...",
+    "file": "data/editions/fatos_da_regiao_2026-10-18_194215.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-18_151653",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-18",
-    "time": "15:16",
-    "summary": "[EUA retomam inteligência à Ucrânia]: O presidente ucraniano Volodymyr Zelensky confirmou que os Estados Unidos restabeleceram o forneciment...",
-    "file": "data/editions/noticias_brasil_2026-10-18_151653.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
