@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-18_151701",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-18",
-    "time": "15:17",
-    "summary": "[Justiça Condena INSS a Pagar BPC a Criança com Autismo]: Decisão judicial recente reforça a obrigação do Instituto Nacional del Seguro Soci...",
-    "file": "data/editions/noticias_autismo_2026-10-18_151701.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-18_151653",
+    "id": "noticias_brasil_2026-10-18_153817",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
     "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-10-18",
-    "time": "15:16",
-    "summary": "[EUA retomam inteligência à Ucrânia]: O presidente ucraniano Volodymyr Zelensky confirmou que os Estados Unidos restabeleceram o forneciment...",
-    "file": "data/editions/noticias_brasil_2026-10-18_151653.html",
+    "time": "15:38",
+    "summary": "[Reta Final do 2º Turno: Debates e Ruas]: Flávio Bolsonaro (PL) e Lula (PT) intensificam agendas de campanha e se preparam para o primeiro d...",
+    "file": "data/editions/noticias_brasil_2026-10-18_153817.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-18_151641",
+    "id": "fatos_da_regiao_2026-10-18_153810",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-18",
-    "time": "15:16",
-    "summary": "[Eleições 2026] Reta final mobiliza cabos eleitorais e TRE com a \"Van da Cidadania\": A última semana antes do segundo turno é marcada por in...",
-    "file": "data/editions/fatos_da_regiao_2026-10-18_151641.html",
+    "time": "15:38",
+    "summary": "Ato político e tensão na Avenida Paulista e Curitiba: A uma semana do segundo turno, manifestações políticas movimentaram o cenário nacional...",
+    "file": "data/editions/fatos_da_regiao_2026-10-18_153810.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
