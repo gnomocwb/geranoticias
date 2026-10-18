@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-17_210514",
+    "id": "noticias_autismo_2026-10-18",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-18",
+    "time": "03:02",
+    "summary": "[Diagnóstico Tardio em Foco na Mídia Nacional]: Veículos de imprensa e portais de saúde destacam amplamente os desafios, oportunidades e a i...",
+    "file": "data/editions/noticias_autismo_2026-10-18.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-18",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-17",
-    "time": "21:05",
-    "summary": "[Escândalo Político] Empresária Roberta Luchsinger anuncia intenção de delação premiada, ataca o presidente Lula e mira Lulinha: Em entrevis...",
-    "file": "data/editions/noticias_brasil_2026-10-17_210514.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-18",
+    "time": "03:02",
+    "summary": "Relações Cuba-Venezuela em Declínio: Discurso da presidente interina venezuelana, Delcy Rodríguez, na ONU omitiu completamente Cuba pela pri...",
+    "file": "data/editions/noticias_brasil_2026-10-18.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-18",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-18",
+    "time": "03:02",
+    "summary": "Confronto entre torcidas organizadas no bairro Atuba: Torcedores do Athletico Paranaense e do Palmeiras protagonizaram cenas de violência e ...",
+    "file": "data/editions/fatos_da_regiao_2026-10-18.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-17_182241",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-17",
-    "time": "18:22",
-    "summary": "Governo aciona ANPD contra a Meta por suposta violação do Marco Civil: O Ministério Justiça pediu que a Autoridade Nacional de Proteção de D...",
-    "file": "data/editions/noticias_brasil_2026-10-17_182241.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
