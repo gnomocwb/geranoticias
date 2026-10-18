@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2026-10-18_090705",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-18",
+    "time": "09:07",
+    "summary": "[Brasil ganha plataforma gratuita de formação para apoiar pessoas autistas](https://news.google.com/rss/articles/CBMizAFBVV95cUxNaTFwX2dWbER...",
+    "file": "data/editions/noticias_autismo_2026-10-18_090705.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-18_090652",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-18",
+    "time": "09:06",
+    "summary": "Ministério da Justiça aciona MP e ANPD contra a Meta: A Secretaria Nacional de Direitos Digitais acionou os órgãos de controle alegando que ...",
+    "file": "data/editions/noticias_brasil_2026-10-18_090652.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-18_090644",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-18",
+    "time": "09:06",
+    "summary": "Frio Atípico e Alerta de Geada no Estado: Uma massa de ar frio e seco, impulsionada por um ciclone extratropical no oceano, derrubou as temp...",
+    "file": "data/editions/fatos_da_regiao_2026-10-18_090644.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-10-18",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +67,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-18",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-10-18",
-    "time": "03:02",
-    "summary": "Relações Cuba-Venezuela em Declínio: Discurso da presidente interina venezuelana, Delcy Rodríguez, na ONU omitiu completamente Cuba pela pri...",
-    "file": "data/editions/noticias_brasil_2026-10-18.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -74,24 +110,6 @@
     ]
   },
   {
-    "id": "noticias_brasil_2026-10-17_210514",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-17",
-    "time": "21:05",
-    "summary": "[Escândalo Político] Empresária Roberta Luchsinger anuncia intenção de delação premiada, ataca o presidente Lula e mira Lulinha: Em entrevis...",
-    "file": "data/editions/noticias_brasil_2026-10-17_210514.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
-    ]
-  },
-  {
     "id": "noticias_autismo_2026-10-17_182256",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -125,24 +143,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-17_182241",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-17",
-    "time": "18:22",
-    "summary": "Governo aciona ANPD contra a Meta por suposta violação do Marco Civil: O Ministério Justiça pediu que a Autoridade Nacional de Proteção de D...",
-    "file": "data/editions/noticias_brasil_2026-10-17_182241.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
