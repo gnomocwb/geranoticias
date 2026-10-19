@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-19_180537",
+    "id": "noticias_autismo_2026-10-19_184530",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-19",
+    "time": "18:45",
+    "summary": "[ANS sugere traçar diretrizes para tratamento de pessoas com autismo por planos de saúde]: A Agência Nacional de Saúde Suplementar (ANS) abr...",
+    "file": "data/editions/noticias_autismo_2026-10-19_184530.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-19_184516",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-19",
-    "time": "18:05",
-    "summary": "[Doença de Newcastle em Santa Catarina]: O Ministério da Agricultura e Pecuária (MAPA) confirmou um foco da Doença de Newcastle em uma granj...",
-    "file": "data/editions/noticias_brasil_2026-10-19_180537.html",
+    "time": "18:45",
+    "summary": "[Eleições 2026] Debate acirrado na GloboNews e estratégias para a reta final: Coordenadores das campanhas de Luiz Inácio Lula da Silva (Edin...",
+    "file": "data/editions/noticias_brasil_2026-10-19_184516.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-19_184501",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-19",
+    "time": "18:45",
+    "summary": "Alerta de Tempestades e Novo Ciclone: O Paraná entra em alerta meteorológico com a previsão de chegada de um novo ciclone ao estado, capaz d...",
+    "file": "data/editions/fatos_da_regiao_2026-10-19_184501.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -71,24 +107,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-19",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-10-19",
-    "time": "09:04",
-    "summary": "Crise na França: Governo pede toque de recolher e enfrenta onda histórica de violência: Pressionado por uma onda de protestos contra o alto ...",
-    "file": "data/editions/noticias_brasil_2026-10-19.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
