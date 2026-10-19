@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-10-19",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-19",
+    "time": "09:04",
+    "summary": "Crise na França: Governo pede toque de recolher e enfrenta onda histórica de violência: Pressionado por uma onda de protestos contra o alto ...",
+    "file": "data/editions/noticias_brasil_2026-10-19.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-18_211347",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
