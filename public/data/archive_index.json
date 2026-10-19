@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-18_194234",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-18",
-    "time": "19:42",
-    "summary": "[Arena Fonte Nova Anuncia Espaço Sensorial \"Arena TEA\"]: A Arena Fonte Nova anunciou a implementação, para o início da temporada de 2027, da...",
-    "file": "data/editions/noticias_autismo_2026-10-18_194234.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-18_194225",
+    "id": "noticias_brasil_2026-10-18_211357",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-18",
-    "time": "19:42",
-    "summary": "Ato de Flávio Bolsonaro na Avenida Paulista e Polêmica com Míssil Inflável: Manifestantes reunidos no ato de campanha do candidato à presidê...",
-    "file": "data/editions/noticias_brasil_2026-10-18_194225.html",
+    "time": "21:13",
+    "summary": "Primeiro Debate Presidencial do 2º Turno: Lula (PT) e Flávio Bolsonaro (PL) travaram um confronto direto e tenso na noite deste domingo na B...",
+    "file": "data/editions/noticias_brasil_2026-10-18_211357.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-18_194215",
+    "id": "fatos_da_regiao_2026-10-18_211347",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-18",
-    "time": "19:42",
-    "summary": "Manifestações políticas mobilizam Curitiba e Londrina na reta final do segundo turno: A uma semana da votação definitiva, Curitiba e Londrin...",
-    "file": "data/editions/fatos_da_regiao_2026-10-18_194215.html",
+    "time": "21:13",
+    "summary": "Paraná terá inédito plebiscito municipal: Pela primeira vez na história do Brasil, eleitores paranaenses decidirão nas urnas, por meio de um...",
+    "file": "data/editions/fatos_da_regiao_2026-10-18_211347.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
