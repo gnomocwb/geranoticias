@@ -38,6 +38,96 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-10-19_192824",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-19",
+    "time": "19:28",
+    "summary": "ANS sugere diretrizes para planos de saúde: A Agência Nacional de Saúde Suplementar (ANS) propôs a criação de diretrizes oficiais para o tra...",
+    "file": "data/editions/noticias_autismo_2026-10-19_192824.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-19_192807",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-19",
+    "time": "19:28",
+    "summary": "[Eleições 2026] Campanha de Flávio Bolsonaro gera polêmica com Bolsa Família e recua: A equipe econômica da campanha do candidato Flávio Bol...",
+    "file": "data/editions/noticias_brasil_2026-10-19_192807.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-19_192749",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-19",
+    "time": "19:27",
+    "summary": "Alerta de Tempestades e Novo Ciclone: Meteorologia alerta para a chegada de um novo ciclone ao estado, com previsão de temporais e ventos in...",
+    "file": "data/editions/fatos_da_regiao_2026-10-19_192749.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-10-19_184530",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-19",
+    "time": "18:45",
+    "summary": "[ANS sugere traçar diretrizes para tratamento de pessoas com autismo por planos de saúde]: A Agência Nacional de Saúde Suplementar (ANS) abr...",
+    "file": "data/editions/noticias_autismo_2026-10-19_184530.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-19_184501",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-19",
+    "time": "18:45",
+    "summary": "Alerta de Tempestades e Novo Ciclone: O Paraná entra em alerta meteorológico com a previsão de chegada de um novo ciclone ao estado, capaz d...",
+    "file": "data/editions/fatos_da_regiao_2026-10-19_184501.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-19_180512",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
