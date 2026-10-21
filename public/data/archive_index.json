@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-21_080624",
+    "id": "noticias_autismo_2026-10-21",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-21",
-    "time": "08:06",
-    "summary": "[Síndrome de Rett e Autismo] Desafios no diagnóstico diferencial: Pesquisas e reportagens veiculadas no Canal Autismo e no Estadão apontam q...",
-    "file": "data/editions/noticias_autismo_2026-10-21_080624.html",
+    "time": "14:14",
+    "summary": "[STJ e Planos de Saúde] Famílias recorrem ao Tema 1.295 contra cortes de terapias: Mães e pais de pessoas autistas enfrentam reduções unilat...",
+    "file": "data/editions/noticias_autismo_2026-10-21.html",
     "sources": [
       "Canal Autismo",
       "Revista Autismo",
@@ -16,14 +16,14 @@
     ]
   },
   {
-    "id": "noticias_brasil_2026-10-21_080615",
+    "id": "noticias_brasil_2026-10-21",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-10-21",
-    "time": "08:06",
-    "summary": "[Geopolítica] Rússia liberta professor americano e avança em negociações: O governo russo libertou nesta quarta-feira o professor aposentado...",
-    "file": "data/editions/noticias_brasil_2026-10-21_080615.html",
+    "time": "12:56",
+    "summary": "[Sanção de Lei do MEI]: O presidente Lula sancionou projeto que eleva o teto de faturamento anual do MEI para R$ 140 mil até 2028 e perdoa R...",
+    "file": "data/editions/noticias_brasil_2026-10-21.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,49 +34,13 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-21_080606",
-    "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
-    "title": "Fatos da Região — Curitiba & Paraná",
-    "date": "2026-10-21",
-    "time": "08:06",
-    "summary": "Inauguração do maior supermercado autônomo da América Latina em Curitiba: O Grupo Muffato inaugura nesta quarta-feira (21), no Centro Cívico...",
-    "file": "data/editions/fatos_da_regiao_2026-10-21_080606.html",
-    "sources": [
-      "Tribuna do Paraná",
-      "Bem Paraná",
-      "Banda B",
-      "Gazeta do Povo",
-      "O Maringá",
-      "Folha de Londrina",
-      "Diário de Foz",
-      "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_autismo_2026-10-21",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-21",
-    "time": "04:42",
-    "summary": "[Desafios Diagnósticos] Síndrome de Rett é frequentemente confundida com autismo: Novas pesquisas e reportagens em grandes veículos alertam ...",
-    "file": "data/editions/noticias_autismo_2026-10-21.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
     "id": "fatos_da_regiao_2026-10-21",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-21",
-    "time": "04:42",
-    "summary": "Inauguração de Supermercado Autônomo e Alerta de Tempestades: O Grupo Muffato inaugura nesta quarta-feira (21) no Centro Cívico, em Curitiba...",
+    "time": "12:56",
+    "summary": "Greve nos Hospitais Vita em Curitiba segue sem acordo: Após assembleia, funcionários dos hospitais Vita BR e Vita Batel mantiveram a paralis...",
     "file": "data/editions/fatos_da_regiao_2026-10-21.html",
     "sources": [
       "Tribuna do Paraná",
