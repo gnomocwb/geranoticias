@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-20_213954",
+    "id": "noticias_autismo_2026-10-21",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-21",
+    "time": "04:42",
+    "summary": "[Desafios Diagnósticos] Síndrome de Rett é frequentemente confundida com autismo: Novas pesquisas e reportagens em grandes veículos alertam ...",
+    "file": "data/editions/noticias_autismo_2026-10-21.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-21",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-20",
-    "time": "21:39",
-    "summary": "[Brasil supera Arábia Saudita e assume vice-liderança no fornecimento de petróleo para a China]: Dados alfandegários divulgados nesta terça-...",
-    "file": "data/editions/noticias_brasil_2026-10-20_213954.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-21",
+    "time": "04:42",
+    "summary": "[EUA & Ucrânia/Rússia] Enviado especial dos EUA chega a São Petersburgo para reuniões com Vladimir Putin: Após encontros na Noruega e na Ucr...",
+    "file": "data/editions/noticias_brasil_2026-10-21.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-21",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-21",
+    "time": "04:42",
+    "summary": "Inauguração de Supermercado Autônomo e Alerta de Tempestades: O Grupo Muffato inaugura nesta quarta-feira (21) no Centro Cívico, em Curitiba...",
+    "file": "data/editions/fatos_da_regiao_2026-10-21.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -71,24 +107,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-20_164525",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-20",
-    "time": "16:45",
-    "summary": "[Salesforce Adquire a Braze por US$ 5,7 Bilhões]: A gigante de tecnologia Salesforce anunciou um acordo definitivo para comprar a plataforma...",
-    "file": "data/editions/noticias_brasil_2026-10-20_164525.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
