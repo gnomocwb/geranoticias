@@ -54,6 +54,60 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-10-21_080624",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-21",
+    "time": "08:06",
+    "summary": "[Síndrome de Rett e Autismo] Desafios no diagnóstico diferencial: Pesquisas e reportagens veiculadas no Canal Autismo e no Estadão apontam q...",
+    "file": "data/editions/noticias_autismo_2026-10-21_080624.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-21_080615",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-21",
+    "time": "08:06",
+    "summary": "[Geopolítica] Rússia liberta professor americano e avança em negociações: O governo russo libertou nesta quarta-feira o professor aposentado...",
+    "file": "data/editions/noticias_brasil_2026-10-21_080615.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-21_080606",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-21",
+    "time": "08:06",
+    "summary": "Inauguração do maior supermercado autônomo da América Latina em Curitiba: O Grupo Muffato inaugura nesta quarta-feira (21), no Centro Cívico...",
+    "file": "data/editions/fatos_da_regiao_2026-10-21_080606.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-20_213941",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
