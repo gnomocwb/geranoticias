@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-20_164617",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-20",
-    "time": "16:46",
-    "summary": "[TJ-SP dispensa perícia para reduzir jornada de servidora com filho autista]: O Tribunal de Justiça de São Paulo estabeleceu entendimento pe...",
-    "file": "data/editions/noticias_autismo_2026-10-20_164617.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-20_164525",
+    "id": "noticias_brasil_2026-10-20_213954",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-20",
-    "time": "16:45",
-    "summary": "[Salesforce Adquire a Braze por US$ 5,7 Bilhões]: A gigante de tecnologia Salesforce anunciou um acordo definitivo para comprar a plataforma...",
-    "file": "data/editions/noticias_brasil_2026-10-20_164525.html",
+    "time": "21:39",
+    "summary": "[Brasil supera Arábia Saudita e assume vice-liderança no fornecimento de petróleo para a China]: Dados alfandegários divulgados nesta terça-...",
+    "file": "data/editions/noticias_brasil_2026-10-20_213954.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,34 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-20_164509",
+    "id": "fatos_da_regiao_2026-10-20_213941",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-20",
+    "time": "21:39",
+    "summary": "Flávio Arns sinaliza apoio a Lula no segundo turno: Ao lado do vice-presidente Geraldo Alckmin, o senador paranaense Flávio Arns declarou se...",
+    "file": "data/editions/fatos_da_regiao_2026-10-20_213941.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-20_170005",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-20",
-    "time": "16:45",
-    "summary": "Flávio Arns e Rafael Greca sinalizam apoio a Lula no 2º turno: Durante a visita do vice-presidente Geraldo Alckmin a Curitiba, o senador par...",
-    "file": "data/editions/fatos_da_regiao_2026-10-20_164509.html",
+    "time": "17:00",
+    "summary": "Movimentações políticas e apoios no segundo turno: Figuras políticas de destaque no estado declararam posições divergentes para o pleito nac...",
+    "file": "data/editions/fatos_da_regiao_2026-10-20_170005.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
