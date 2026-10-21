@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-10-20_213954",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-20",
+    "time": "21:39",
+    "summary": "[Brasil supera Arábia Saudita e assume vice-liderança no fornecimento de petróleo para a China]: Dados alfandegários divulgados nesta terça-...",
+    "file": "data/editions/noticias_brasil_2026-10-20_213954.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-20_170005",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
@@ -127,6 +145,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-20_164525",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-10-20",
+    "time": "16:45",
+    "summary": "[Salesforce Adquire a Braze por US$ 5,7 Bilhões]: A gigante de tecnologia Salesforce anunciou um acordo definitivo para comprar a plataforma...",
+    "file": "data/editions/noticias_brasil_2026-10-20_164525.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
