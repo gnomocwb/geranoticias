@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-10-21_214227",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-21",
+    "time": "21:42",
+    "summary": "Campanha de Lula aciona o TSE contra a Meta e pede cassação da chapa de Flávio Bolsonaro: A coligação do presidente Luiz Inácio Lula da Silv...",
+    "file": "data/editions/noticias_brasil_2026-10-21_214227.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-21_170956",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
@@ -127,6 +145,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-21_144658",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-10-21",
+    "time": "14:46",
+    "summary": "[Eleições 2026] Cúpula da Voepass vira ré e embate sobre sigilos escala no TSE: A Justiça Federal aceitou denúncia do MPF e tornou réus 12 i...",
+    "file": "data/editions/noticias_brasil_2026-10-21_144658.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
