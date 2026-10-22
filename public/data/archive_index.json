@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-21_144710",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-21",
-    "time": "14:47",
-    "summary": "[Estudo aponta que Síndrome de Rett é frequentemente confundida com autismo]: Pesquisas recentes e reportagens veiculadas no Canal Autismo e...",
-    "file": "data/editions/noticias_autismo_2026-10-21_144710.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-21_144658",
+    "id": "noticias_brasil_2026-10-21_214227",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-21",
-    "time": "14:46",
-    "summary": "[Eleições 2026] Cúpula da Voepass vira ré e embate sobre sigilos escala no TSE: A Justiça Federal aceitou denúncia do MPF e tornou réus 12 i...",
-    "file": "data/editions/noticias_brasil_2026-10-21_144658.html",
+    "time": "21:42",
+    "summary": "Campanha de Lula aciona o TSE contra a Meta e pede cassação da chapa de Flávio Bolsonaro: A coligação do presidente Luiz Inácio Lula da Silv...",
+    "file": "data/editions/noticias_brasil_2026-10-21_214227.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,34 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-21_144649",
+    "id": "fatos_da_regiao_2026-10-21_214218",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-21",
+    "time": "21:42",
+    "summary": "Disputa Judicial sobre o Transporte Coletivo: A Urbanização de Curitiba (Urbs) apresentou defesa ao Tribunal de Contas do Estado do Paraná (...",
+    "file": "data/editions/fatos_da_regiao_2026-10-21_214218.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-21_170956",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-21",
-    "time": "14:46",
-    "summary": "G7 Paraná manifesta-se contrariamente a projeto de lei de custos cartoriais: O setor produtivo paranaense, representado pelo G7 Paraná, publ...",
-    "file": "data/editions/fatos_da_regiao_2026-10-21_144649.html",
+    "time": "17:09",
+    "summary": "ExpoFazenda 2026 cancelada devido aos alertas climáticos e El Niño: A Prefeitura de Fazenda Rio Grande, na Região Metropolitana de Curitiba,...",
+    "file": "data/editions/fatos_da_regiao_2026-10-21_170956.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
