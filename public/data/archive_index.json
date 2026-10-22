@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-21_214227",
+    "id": "noticias_autismo_2026-10-22",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-22",
+    "time": "07:53",
+    "summary": "Rio de Janeiro inaugura primeiro centro especializado no diagnóstico de autismo em adultos (CedTEA 18+): O Governo do Estado do Rio de Janei...",
+    "file": "data/editions/noticias_autismo_2026-10-22.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-22",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-21",
-    "time": "21:42",
-    "summary": "Campanha de Lula aciona o TSE contra a Meta e pede cassação da chapa de Flávio Bolsonaro: A coligação do presidente Luiz Inácio Lula da Silv...",
-    "file": "data/editions/noticias_brasil_2026-10-21_214227.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-22",
+    "time": "07:52",
+    "summary": "[Pesquisa Eleitoral] Eleição presidencial acirrada no 2º turno mostra empate técnico: Nova pesquisa PoderData aponta Flávio Bolsonaro (PL) c...",
+    "file": "data/editions/noticias_brasil_2026-10-22.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-22",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-22",
+    "time": "07:52",
+    "summary": "Justiça torna 12 réus réus pela queda de avião da Voepass: A Justiça Federal recebeu a denúncia apresentada pelo Ministério Público Federal ...",
+    "file": "data/editions/fatos_da_regiao_2026-10-22.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -71,24 +107,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-21_144658",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-21",
-    "time": "14:46",
-    "summary": "[Eleições 2026] Cúpula da Voepass vira ré e embate sobre sigilos escala no TSE: A Justiça Federal aceitou denúncia do MPF e tornou réus 12 i...",
-    "file": "data/editions/noticias_brasil_2026-10-21_144658.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
