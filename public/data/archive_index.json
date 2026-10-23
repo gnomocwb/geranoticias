@@ -94,6 +94,60 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-10-22_090308",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-22",
+    "time": "09:03",
+    "summary": "[Rio de Janeiro cria primeira unidade pública para diagnóstico de TEA em adultos]: O governo estadual inaugurou o primeiro Centro Estadual d...",
+    "file": "data/editions/noticias_autismo_2026-10-22_090308.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-22_090203",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-22",
+    "time": "09:02",
+    "summary": "Alerta global de segurança cibernética após falha em PHP detectada por IA: Uma vulnerabilidade crítica de mais de uma década na linguagem de...",
+    "file": "data/editions/noticias_brasil_2026-10-22_090203.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-22_090132",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-22",
+    "time": "09:01",
+    "summary": "Alerta Máximo de Chuvas em Foz do Iguaçu: O Simepar elevou em 43% a previsão de volume de chuvas para Foz do Iguaçu, estimando até 154,7 mm ...",
+    "file": "data/editions/fatos_da_regiao_2026-10-22_090132.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-21_214218",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
