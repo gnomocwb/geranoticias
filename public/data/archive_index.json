@@ -38,19 +38,57 @@
     ]
   },
   {
-    "id": "noticias_autismo_2026-10-23",
+    "id": "noticias_autismo_2026-10-23_140950",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-23",
-    "time": "14:10",
-    "summary": "[Condenação Histórica por Discurso Capacitista]: Um pastor foi condenado no Pará a pagar R$ 50 mil de indenização após associar o autismo à ...",
-    "file": "data/editions/noticias_autismo_2026-10-23.html",
+    "time": "14:09",
+    "summary": "Condenação histórica por capacitismo e intolerância no Pará: Um pastor foi condenado a pagar R$ 50 mil em indenização após associar publicam...",
+    "file": "data/editions/noticias_autismo_2026-10-23_140950.html",
     "sources": [
       "Canal Autismo",
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-23_140900",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-10-23",
+    "time": "14:09",
+    "summary": "Cessar-fogo pontual na Ucrânia intermediado por Melania Trump: Rússia e Ucrânia fecharam um acordo de interrupção dos combates em uma cidade...",
+    "file": "data/editions/noticias_brasil_2026-10-23_140900.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-23_140833",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-23",
+    "time": "14:08",
+    "summary": "Alerta de tempestade e ventos de até 58 km/h provocam fechamento de parques no Paraná: Uma frente de fortes instabilidades colocou Curitiba ...",
+    "file": "data/editions/fatos_da_regiao_2026-10-23_140833.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -74,22 +112,6 @@
     ]
   },
   {
-    "id": "noticias_autismo_2026-10-23_021541",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-23",
-    "time": "02:15",
-    "summary": "Rio de Janeiro expande rede pública para diagnóstico de adultos autistas: O governo estadual divulgou unidades de saúde voltadas à avaliação...",
-    "file": "data/editions/noticias_autismo_2026-10-23_021541.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
     "id": "noticias_autismo_2026-10-23",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -98,6 +120,22 @@
     "time": "02:15",
     "summary": "Unidade pública no Rio de Janeiro passa a oferecer diagnóstico para adultos autistas: O estado do Rio de Janeiro divulgou a estruturação de ...",
     "file": "data/editions/noticias_autismo_2026-10-23.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-10-23_021541",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-23",
+    "time": "02:15",
+    "summary": "Rio de Janeiro expande rede pública para diagnóstico de adultos autistas: O governo estadual divulgou unidades de saúde voltadas à avaliação...",
+    "file": "data/editions/noticias_autismo_2026-10-23_021541.html",
     "sources": [
       "Canal Autismo",
       "Revista Autismo",
