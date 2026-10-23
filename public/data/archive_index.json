@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-22_090308",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-22",
-    "time": "09:03",
-    "summary": "[Rio de Janeiro cria primeira unidade pública para diagnóstico de TEA em adultos]: O governo estadual inaugurou o primeiro Centro Estadual d...",
-    "file": "data/editions/noticias_autismo_2026-10-22_090308.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-22_090203",
+    "id": "noticias_brasil_2026-10-22_214233",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-22",
-    "time": "09:02",
-    "summary": "Alerta global de segurança cibernética após falha em PHP detectada por IA: Uma vulnerabilidade crítica de mais de uma década na linguagem de...",
-    "file": "data/editions/noticias_brasil_2026-10-22_090203.html",
+    "time": "21:42",
+    "summary": "[Datafolha Aponta Empate Técnico entre Flávio Bolsonaro e Lula]: Nova pesquisa divulgada nesta quinta-feira (22) mostra Flávio Bolsonaro (PL...",
+    "file": "data/editions/noticias_brasil_2026-10-22_214233.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,34 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-22_090132",
+    "id": "fatos_da_regiao_2026-10-22_214223",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-22",
-    "time": "09:01",
-    "summary": "Alerta Máximo de Chuvas em Foz do Iguaçu: O Simepar elevou em 43% a previsão de volume de chuvas para Foz do Iguaçu, estimando até 154,7 mm ...",
-    "file": "data/editions/fatos_da_regiao_2026-10-22_090132.html",
+    "time": "21:42",
+    "summary": "Alerta de Temporais e Chuvas Intensas para o Fim de Semana Eleitoral: Um boletim conjunto emitido pelo Simepar e pela Defesa Civil alerta pa...",
+    "file": "data/editions/fatos_da_regiao_2026-10-22_214223.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-22_170656",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-22",
+    "time": "17:06",
+    "summary": "Chuva com granizo atinge Arapongas e causa estragos: Tempestades severas desde a noite de quarta-feira deixaram diversos prejuízos a residên...",
+    "file": "data/editions/fatos_da_regiao_2026-10-22_170656.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
@@ -59,8 +63,8 @@
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-22",
-    "time": "07:53",
-    "summary": "Rio de Janeiro inaugura primeiro centro especializado no diagnóstico de autismo em adultos (CedTEA 18+): O Governo do Estado do Rio de Janei...",
+    "time": "14:12",
+    "summary": "Inauguração de Centro Especializado para Diagnóstico de Autismo em Adultos no Rio de Janeiro: O estado do Rio de Janeiro deu um passo histór...",
     "file": "data/editions/noticias_autismo_2026-10-22.html",
     "sources": [
       "Canal Autismo",
@@ -72,11 +76,11 @@
   {
     "id": "fatos_da_regiao_2026-10-22",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-22",
-    "time": "07:52",
-    "summary": "Justiça torna 12 réus réus pela queda de avião da Voepass: A Justiça Federal recebeu a denúncia apresentada pelo Ministério Público Federal ...",
+    "time": "12:52",
+    "summary": "Guerra dos Sigilos Eleitorais e Escalação de Dallagnol: A campanha do senador Flávio Bolsonaro (PL) escalou o ex-procurador da Operação Lava...",
     "file": "data/editions/fatos_da_regiao_2026-10-22.html",
     "sources": [
       "Tribuna do Paraná",
