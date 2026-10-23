@@ -38,6 +38,76 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-10-23_021541",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-23",
+    "time": "02:15",
+    "summary": "Rio de Janeiro expande rede pública para diagnóstico de adultos autistas: O governo estadual divulgou unidades de saúde voltadas à avaliação...",
+    "file": "data/editions/noticias_autismo_2026-10-23_021541.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-10-23",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-23",
+    "time": "02:15",
+    "summary": "Unidade pública no Rio de Janeiro passa a oferecer diagnóstico para adultos autistas: O estado do Rio de Janeiro divulgou a estruturação de ...",
+    "file": "data/editions/noticias_autismo_2026-10-23.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-23_021533",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-23",
+    "time": "02:15",
+    "summary": "Debates Finais Aceleram Disputas para o 2º Turno: Candidatos ao governo em estados-chave como Espírito Santo, Rio Grande do Norte, Amazonas ...",
+    "file": "data/editions/noticias_brasil_2026-10-23_021533.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-23_021519",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-23",
+    "time": "02:15",
+    "summary": "Alerta de temporais intensos com até 200 mm de chuva no estado: O Simepar e a Defesa Civil emitiram um boletim de alerta indicando acumulado...",
+    "file": "data/editions/fatos_da_regiao_2026-10-23_021519.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-22_214223",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
