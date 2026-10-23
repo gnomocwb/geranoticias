@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-23_165734",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "id": "noticias_autismo_2026-10-23_193852",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-23",
-    "time": "16:57",
-    "summary": "[Tensão geopolítica faz petróleo Brent disparar para US$ 116](https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-231...",
-    "file": "data/editions/noticias_brasil_2026-10-23_165734.html",
+    "time": "19:38",
+    "summary": "[Condenação Histórica por Capacitismo e Intolerância]: Um pastor no Pará foi condenado judicialmente a pagar R$ 50 mil em indenização após a...",
+    "file": "data/editions/noticias_autismo_2026-10-23_193852.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-23_193844",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-23",
+    "time": "19:38",
+    "summary": "[Debate Presidencial na TV Globo]: A TV Globo realiza nesta sexta-feira (23) o último debate do segundo turno das Eleições 2026 entre os can...",
+    "file": "data/editions/noticias_brasil_2026-10-23_193844.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-23_193836",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-23",
+    "time": "19:38",
+    "summary": "Logística do 2º Turno e Distribuição de Urnas: O Tribunal Regional Eleitoral do Paraná (TRE-PR) iniciou nesta sexta-feira a distribuição de ...",
+    "file": "data/editions/fatos_da_regiao_2026-10-23_193836.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-23_140900",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-23",
-    "time": "14:09",
-    "summary": "Cessar-fogo pontual na Ucrânia intermediado por Melania Trump: Rússia e Ucrânia fecharam um acordo de interrupção dos combates em uma cidade...",
-    "file": "data/editions/noticias_brasil_2026-10-23_140900.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
