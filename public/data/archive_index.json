@@ -5,8 +5,8 @@
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-24",
-    "time": "09:10",
-    "summary": "[Condenação Histórica] Pastor é condenado em segunda instância a pagar R$ 50 mil por associar autismo ao diabo: A Justiça manteve a condenaç...",
+    "time": "12:58",
+    "summary": "[Condenação Histórica] Pastor é condenado a pagar R$ 50 mil após associar autismo ao diabo: A Justiça no Pará condenou um pastor ao pagament...",
     "file": "data/editions/noticias_autismo_2026-10-24.html",
     "sources": [
       "Canal Autismo",
@@ -18,11 +18,11 @@
   {
     "id": "noticias_brasil_2026-10-24",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-10-24",
-    "time": "09:10",
-    "summary": "[Eleições 2026: Brasil vai às urnas no segundo turno neste domingo (25)]: Mais de 158 milhões de eleitores estão aptos a votar no segundo tu...",
+    "time": "11:29",
+    "summary": "Véspera do 2º Turno das Eleições 2026 e logística de transporte público gratuito: O Brasil se prepara para a votação deste domingo (25) em c...",
     "file": "data/editions/noticias_brasil_2026-10-24.html",
     "sources": [
       "G1",
@@ -36,11 +36,11 @@
   {
     "id": "fatos_da_regiao_2026-10-24",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-24",
-    "time": "09:10",
-    "summary": "Carga Tributária em Alta para Empresas: Simulações econômicas apontam que medidas fiscais e restrições de créditos adotadas pelo governo fed...",
+    "time": "11:29",
+    "summary": "Alerta vermelho para tempestades e preparação para o 2º turno no Paraná: A Defesa Civil Estadual emitiu um alerta vermelho para temporais em...",
     "file": "data/editions/fatos_da_regiao_2026-10-24.html",
     "sources": [
       "Tribuna do Paraná",
