@@ -38,6 +38,60 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-10-24_132358",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-24",
+    "time": "13:23",
+    "summary": "Justiça suspende transferência forçada de aluno autista em Foz do Iguaçu: O Poder Judiciário interveio para garantir o direito à permanência...",
+    "file": "data/editions/noticias_autismo_2026-10-24_132358.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-24_132329",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-10-24",
+    "time": "13:23",
+    "summary": "[Véspera de Eleição: Pesquisa CNT/MDA Aponta Empate Técnico]: O senador Flávio Bolsonaro (PL) registra 50,7% dos votos válidos, contra 49,3%...",
+    "file": "data/editions/noticias_brasil_2026-10-24_132329.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-24_132316",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-24",
+    "time": "13:23",
+    "summary": "Preparativos finais para o 2º turno mobilizam o Paraná e o país: A Justiça Eleitoral reforça a reta final com quase 394 mil eleitores espera...",
+    "file": "data/editions/fatos_da_regiao_2026-10-24_132316.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-10-24",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
