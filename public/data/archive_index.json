@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-23_193852",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-23",
-    "time": "19:38",
-    "summary": "[Condenação Histórica por Capacitismo e Intolerância]: Um pastor no Pará foi condenado judicialmente a pagar R$ 50 mil em indenização após a...",
-    "file": "data/editions/noticias_autismo_2026-10-23_193852.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-23_193844",
+    "id": "noticias_brasil_2026-10-23_214559",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-23",
-    "time": "19:38",
-    "summary": "[Debate Presidencial na TV Globo]: A TV Globo realiza nesta sexta-feira (23) o último debate do segundo turno das Eleições 2026 entre os can...",
-    "file": "data/editions/noticias_brasil_2026-10-23_193844.html",
+    "time": "21:45",
+    "summary": "STF bloqueia até R$ 6 bilhões de Willer Tomaz e PF expõe elo com Flávio Bolsonaro: O ministro Alexandre de Moraes determinou o bloqueio de R...",
+    "file": "data/editions/noticias_brasil_2026-10-23_214559.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-23_193836",
+    "id": "fatos_da_regiao_2026-10-23_214548",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-23",
-    "time": "19:38",
-    "summary": "Logística do 2º Turno e Distribuição de Urnas: O Tribunal Regional Eleitoral do Paraná (TRE-PR) iniciou nesta sexta-feira a distribuição de ...",
-    "file": "data/editions/fatos_da_regiao_2026-10-23_193836.html",
+    "time": "21:45",
+    "summary": "Praça Osório é totalmente interditada após quedas de galhos e ferimentos em pedestres: A Prefeitura de Curitiba determinou o fechamento tota...",
+    "file": "data/editions/fatos_da_regiao_2026-10-23_214548.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
