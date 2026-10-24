@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-23_214559",
+    "id": "noticias_autismo_2026-10-24",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-24",
+    "time": "09:10",
+    "summary": "[Condenação Histórica] Pastor é condenado em segunda instância a pagar R$ 50 mil por associar autismo ao diabo: A Justiça manteve a condenaç...",
+    "file": "data/editions/noticias_autismo_2026-10-24.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-24",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-23",
-    "time": "21:45",
-    "summary": "STF bloqueia até R$ 6 bilhões de Willer Tomaz e PF expõe elo com Flávio Bolsonaro: O ministro Alexandre de Moraes determinou o bloqueio de R...",
-    "file": "data/editions/noticias_brasil_2026-10-23_214559.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-24",
+    "time": "09:10",
+    "summary": "[Eleições 2026: Brasil vai às urnas no segundo turno neste domingo (25)]: Mais de 158 milhões de eleitores estão aptos a votar no segundo tu...",
+    "file": "data/editions/noticias_brasil_2026-10-24.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-24",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-24",
+    "time": "09:10",
+    "summary": "Carga Tributária em Alta para Empresas: Simulações econômicas apontam que medidas fiscais e restrições de créditos adotadas pelo governo fed...",
+    "file": "data/editions/fatos_da_regiao_2026-10-24.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-23_193844",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-23",
-    "time": "19:38",
-    "summary": "[Debate Presidencial na TV Globo]: A TV Globo realiza nesta sexta-feira (23) o último debate do segundo turno das Eleições 2026 entre os can...",
-    "file": "data/editions/noticias_brasil_2026-10-23_193844.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
