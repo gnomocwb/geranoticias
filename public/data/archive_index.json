@@ -38,6 +38,60 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-10-24_193209",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-24",
+    "time": "19:32",
+    "summary": "Condenação por capacitismo e associação indevida: Um pastor foi condenado judicialmente a pagar indenização de R$ 50 mil após vincular, de f...",
+    "file": "data/editions/noticias_autismo_2026-10-24_193209.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-24_193201",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-24",
+    "time": "19:32",
+    "summary": "[Pesquisas Finais Acirradas no 2º Turno]: Na véspera do pleito presidencial, institutos como Quaest, Datafolha e Atlas/Bloomberg apontam um ...",
+    "file": "data/editions/noticias_brasil_2026-10-24_193201.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-24_193153",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-24",
+    "time": "19:31",
+    "summary": "Chuva recorde e alertas de tempestade atingem Curitiba, Grande Curitiba e interior: Curitiba bateu o recorde de volume de precipitação em um...",
+    "file": "data/editions/fatos_da_regiao_2026-10-24_193153.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-24_154732",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
