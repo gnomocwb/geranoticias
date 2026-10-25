@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-25_160313",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "id": "noticias_autismo_2026-10-25_191831",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-25",
-    "time": "16:03",
-    "summary": "[Cobertura do 2º Turno das Eleições 2026]: O Brasil vai às urnas neste domingo para decidir o próximo presidente da República entre Luiz Iná...",
-    "file": "data/editions/noticias_brasil_2026-10-25_160313.html",
+    "time": "19:18",
+    "summary": "Justiça proíbe cobrança de copartipação em tratamento de autismo: O Tribunal de Justiça emitiu decisão vedando planos de saúde de cobrarem t...",
+    "file": "data/editions/noticias_autismo_2026-10-25_191831.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-25_191821",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-25",
+    "time": "19:18",
+    "summary": "[Decisão do STF sobre prorrogação gera confusão nacional]: Após petição da coligação de Luiz Inácio Lula da Silva (PT) apontando problemas e...",
+    "file": "data/editions/noticias_brasil_2026-10-25_191821.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-25_191812",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-25",
+    "time": "19:18",
+    "summary": "Decisão do STF sobre prorrogação da votação gera confusão e paralisação temporária na apuração: Uma liminar concedida pelo ministro Cristian...",
+    "file": "data/editions/fatos_da_regiao_2026-10-25_191812.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-25_134145",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-25",
-    "time": "13:41",
-    "summary": "Crise no transporte público em Salvador gera ordem de prisão e multa milionária: O Tribunal Regional Eleitoral da Bahia (TRE-BA) determinou ...",
-    "file": "data/editions/noticias_brasil_2026-10-25_134145.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
