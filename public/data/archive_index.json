@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-24_212142",
+    "id": "noticias_autismo_2026-10-25",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-25",
+    "time": "08:48",
+    "summary": "[Justiça proíbe cobrança de copartipação em tratamento de autismo]: Decisão judicial recente reforça a proteção aos direitos das pessoas aut...",
+    "file": "data/editions/noticias_autismo_2026-10-25.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-25",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-24",
-    "time": "21:21",
-    "summary": "[Reta Final Eletrônica e Empate Técnico na Presidência]: As pesquisas divulgadas na véspera do segundo turno mostram um cenário de acirramen...",
-    "file": "data/editions/noticias_brasil_2026-10-24_212142.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-25",
+    "time": "08:48",
+    "summary": "[Brasil vai às urnas no 2º turno presidencial]: As urnas abriram às 8h em todo o país para a decisão entre Luiz Inácio Lula da Silva (PT) e ...",
+    "file": "data/editions/noticias_brasil_2026-10-25.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-25",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-25",
+    "time": "08:48",
+    "summary": "[Urnas Abertas no Segundo Turno]: Eleitores paranaenses e de todo o país já podem comparecer às urnas desde as 8h deste domingo (25) para de...",
+    "file": "data/editions/fatos_da_regiao_2026-10-25.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-24_193201",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-24",
-    "time": "19:32",
-    "summary": "[Pesquisas Finais Acirradas no 2º Turno]: Na véspera do pleito presidencial, institutos como Quaest, Datafolha e Atlas/Bloomberg apontam um ...",
-    "file": "data/editions/noticias_brasil_2026-10-24_193201.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
