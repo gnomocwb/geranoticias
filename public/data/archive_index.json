@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-25_191831",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-25",
-    "time": "19:18",
-    "summary": "Justiça proíbe cobrança de copartipação em tratamento de autismo: O Tribunal de Justiça emitiu decisão vedando planos de saúde de cobrarem t...",
-    "file": "data/editions/noticias_autismo_2026-10-25_191831.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-25_191821",
+    "id": "noticias_brasil_2026-10-25_212526",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-25",
-    "time": "19:18",
-    "summary": "[Decisão do STF sobre prorrogação gera confusão nacional]: Após petição da coligação de Luiz Inácio Lula da Silva (PT) apontando problemas e...",
-    "file": "data/editions/noticias_brasil_2026-10-25_191821.html",
+    "time": "21:25",
+    "summary": "[Reeleição Histórica de Lula com Virada Inédita]: Luiz Inácio Lula da Silva (PT) foi reeleito para um quarto mandato presidencial em uma dis...",
+    "file": "data/editions/noticias_brasil_2026-10-25_212526.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-25_191812",
+    "id": "fatos_da_regiao_2026-10-25_212519",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-25",
-    "time": "19:18",
-    "summary": "Decisão do STF sobre prorrogação da votação gera confusão e paralisação temporária na apuração: Uma liminar concedida pelo ministro Cristian...",
-    "file": "data/editions/fatos_da_regiao_2026-10-25_191812.html",
+    "time": "21:25",
+    "summary": "Lula é reeleito presidente em virada nacional, mas Paraná vota majoritariamente em Flávio Bolsonaro: O presidente Luiz Inácio Lula da Silva ...",
+    "file": "data/editions/fatos_da_regiao_2026-10-25_212519.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
