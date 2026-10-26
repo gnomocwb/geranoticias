@@ -38,6 +38,22 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-10-26",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-26",
+    "time": "09:10",
+    "summary": "[Justiça condena operador de plano de saúde por recusa abusiva]: O Tribunal determinou que operadoras de planos de saúde não podem recusar a...",
+    "file": "data/editions/noticias_autismo_2026-10-26.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-25_212519",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
