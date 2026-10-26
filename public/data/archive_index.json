@@ -1,28 +1,12 @@
 [
   {
-    "id": "noticias_autismo_2026-10-26",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-26",
-    "time": "09:10",
-    "summary": "[Justiça condena operador de plano de saúde por recusa abusiva]: O Tribunal determinou que operadoras de planos de saúde não podem recusar a...",
-    "file": "data/editions/noticias_autismo_2026-10-26.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
     "id": "noticias_brasil_2026-10-26",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-10-26",
-    "time": "09:10",
-    "summary": "[Reeleição de Lula Surpreende e Derruba Mercados Futuros]: A vitória de Luiz Inácio Lula da Silva sobre Flávio Bolsonaro em uma virada inédi...",
+    "time": "14:20",
+    "summary": "[Mercados em forte retração pós-eleição e Circuit Breaker]: O pregão desta segunda-feira (26) registra forte volatilidade e perdas acentuada...",
     "file": "data/editions/noticias_brasil_2026-10-26.html",
     "sources": [
       "G1",
@@ -36,11 +20,11 @@
   {
     "id": "fatos_da_regiao_2026-10-26",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-26",
-    "time": "09:09",
-    "summary": "Reeleição de Lula e contestações jurídico-eleitorais: Luiz Inácio Lula da Silva (PT) foi reeleito para o seu quarto mandato presidencial em ...",
+    "time": "14:20",
+    "summary": "Repercussão da Reeleição Presidencial e Cenário Político: Luiz Inácio Lula da Silva (PT) foi reeleito presidente com 51,79% dos votos válido...",
     "file": "data/editions/fatos_da_regiao_2026-10-26.html",
     "sources": [
       "Tribuna do Paraná",
