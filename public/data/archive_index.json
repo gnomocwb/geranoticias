@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2026-10-27_130807",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-27",
+    "time": "13:08",
+    "summary": "TJ-SP valida lei estadual que exige salas sensoriais em shoppings: O Tribunal de Justiça de São Paulo confirmou a validade da legislação est...",
+    "file": "data/editions/noticias_autismo_2026-10-27_130807.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-27_130743",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-10-27",
+    "time": "13:07",
+    "summary": "[Flávio Bolsonaro descumpre prazo do STF para entrega de passaporte]: O senador Flávio Bolsonaro (PL) não entregou seu passaporte à Polícia ...",
+    "file": "data/editions/noticias_brasil_2026-10-27_130743.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-27_130722",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-27",
+    "time": "13:07",
+    "summary": "PF investiga suposta saída do país de Flávio Bolsonaro após ordem de entrega de passaportes: A Polícia Federal e órgãos de segurança monitor...",
+    "file": "data/editions/fatos_da_regiao_2026-10-27_130722.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-10-27",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +67,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-27",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-10-27",
-    "time": "08:11",
-    "summary": "Xi Jinping parabeniza Lula por reeleição: O presidente da China enviou formalmente seus cumprimentos ao presidente Luiz Inácio Lula da Silva...",
-    "file": "data/editions/noticias_brasil_2026-10-27.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -90,24 +126,6 @@
     ]
   },
   {
-    "id": "noticias_brasil_2026-10-26_233037",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-26",
-    "time": "23:30",
-    "summary": "[PL reconhece vitória de Lula, mas Flávio Bolsonaro anuncia contestação](https://g1.globo.com/politica/eleicoes/2026/noticia/2026/10/26/pl-r...",
-    "file": "data/editions/noticias_brasil_2026-10-26_233037.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
-    ]
-  },
-  {
     "id": "fatos_da_regiao_2026-10-26_223007",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
@@ -125,24 +143,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-26_223017",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-26",
-    "time": "22:30",
-    "summary": "[Reeleição Histórica de Lula e Reconhecimento do PL]: A apuração do segundo turno das eleições presidenciais confirmou a vitória de Luiz Iná...",
-    "file": "data/editions/noticias_brasil_2026-10-26_223017.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -199,24 +199,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-26_144452",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-26",
-    "time": "14:44",
-    "summary": "[Governo busca alterar regra para cumprir meta fiscal ainda em 2026](https://www.infomoney.com.br/politica/durigan-vamos-fazer-alteracoes-pa...",
-    "file": "data/editions/noticias_brasil_2026-10-26_144452.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
