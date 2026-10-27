@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-10-26_223017",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-26",
+    "time": "22:30",
+    "summary": "[Reeleição Histórica de Lula e Reconhecimento do PL]: A apuração do segundo turno das eleições presidenciais confirmou a vitória de Luiz Iná...",
+    "file": "data/editions/noticias_brasil_2026-10-26_223017.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-26_180034",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
@@ -127,6 +145,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-26_144452",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-10-26",
+    "time": "14:44",
+    "summary": "[Governo busca alterar regra para cumprir meta fiscal ainda em 2026](https://www.infomoney.com.br/politica/durigan-vamos-fazer-alteracoes-pa...",
+    "file": "data/editions/noticias_brasil_2026-10-26_144452.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
