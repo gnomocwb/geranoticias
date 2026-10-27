@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-27_130807",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-27",
-    "time": "13:08",
-    "summary": "TJ-SP valida lei estadual que exige salas sensoriais em shoppings: O Tribunal de Justiça de São Paulo confirmou a validade da legislação est...",
-    "file": "data/editions/noticias_autismo_2026-10-27_130807.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-27_130743",
+    "id": "noticias_brasil_2026-10-27_174214",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
     "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-10-27",
-    "time": "13:07",
-    "summary": "[Flávio Bolsonaro descumpre prazo do STF para entrega de passaporte]: O senador Flávio Bolsonaro (PL) não entregou seu passaporte à Polícia ...",
-    "file": "data/editions/noticias_brasil_2026-10-27_130743.html",
+    "time": "17:42",
+    "summary": "[Flávio Bolsonaro viaja para os EUA após derrota nas eleições]: Aliados confirmam que o senador embarcou para os Estados Unidos após a vitór...",
+    "file": "data/editions/noticias_brasil_2026-10-27_174214.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-27_130722",
+    "id": "fatos_da_regiao_2026-10-27_174202",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-27",
-    "time": "13:07",
-    "summary": "PF investiga suposta saída do país de Flávio Bolsonaro após ordem de entrega de passaportes: A Polícia Federal e órgãos de segurança monitor...",
-    "file": "data/editions/fatos_da_regiao_2026-10-27_130722.html",
+    "time": "17:42",
+    "summary": "Assédio eleitoral no Paraná dispara entre os turnos: Dados revelados pelo Ministério Público do Trabalho no Paraná (MPT-PR) mostram que o nú...",
+    "file": "data/editions/fatos_da_regiao_2026-10-27_174202.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
@@ -59,8 +43,8 @@
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-27",
-    "time": "08:11",
-    "summary": "TJ-SP valida lei estadual que exige salas sensoriais em shoppings: O Tribunal de Justiça de São Paulo confirmou a validade da legislação est...",
+    "time": "15:02",
+    "summary": "[TJ-SP valida lei estadual que exige sala sensorial para shoppings]: O Tribunal de Justiça de São Paulo validou a constitucionalidade da lei...",
     "file": "data/editions/noticias_autismo_2026-10-27.html",
     "sources": [
       "Canal Autismo",
@@ -72,48 +56,12 @@
   {
     "id": "fatos_da_regiao_2026-10-27",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-27",
-    "time": "08:11",
-    "summary": "Sérgio Moro anuncia Fátima Gavioli como secretária de Educação: O governador eleito do Paraná confirmou o segundo nome de sua futura gestão,...",
+    "time": "13:34",
+    "summary": "Transição de Governo no Estado: O governador Ratinho Junior assinou um decreto estabelecendo formalmente as regras e os procedimentos admini...",
     "file": "data/editions/fatos_da_regiao_2026-10-27.html",
-    "sources": [
-      "Tribuna do Paraná",
-      "Bem Paraná",
-      "Banda B",
-      "Gazeta do Povo",
-      "O Maringá",
-      "Folha de Londrina",
-      "Diário de Foz",
-      "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_autismo_2026-10-26_233046",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-26",
-    "time": "23:30",
-    "summary": "[TJ-SP valida lei estadual que exige sala sensorial para autistas em shoppings](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYk9CTXl...",
-    "file": "data/editions/noticias_autismo_2026-10-26_233046.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "fatos_da_regiao_2026-10-26_233026",
-    "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
-    "title": "Fatos da Região — Curitiba & Paraná",
-    "date": "2026-10-26",
-    "time": "23:30",
-    "summary": "Impacto Eleitoral e Repercussão no Mercado Financeiro Paranaense: A reeleição do presidente Luiz Inácio Lula da Silva gerou forte volatilida...",
-    "file": "data/editions/fatos_da_regiao_2026-10-26_233026.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
