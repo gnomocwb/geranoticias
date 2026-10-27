@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-26_223017",
+    "id": "noticias_autismo_2026-10-26_233046",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-26",
+    "time": "23:30",
+    "summary": "[TJ-SP valida lei estadual que exige sala sensorial para autistas em shoppings](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYk9CTXl...",
+    "file": "data/editions/noticias_autismo_2026-10-26_233046.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-26_233037",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-26",
-    "time": "22:30",
-    "summary": "[Reeleição Histórica de Lula e Reconhecimento do PL]: A apuração do segundo turno das eleições presidenciais confirmou a vitória de Luiz Iná...",
-    "file": "data/editions/noticias_brasil_2026-10-26_223017.html",
+    "time": "23:30",
+    "summary": "[PL reconhece vitória de Lula, mas Flávio Bolsonaro anuncia contestação](https://g1.globo.com/politica/eleicoes/2026/noticia/2026/10/26/pl-r...",
+    "file": "data/editions/noticias_brasil_2026-10-26_233037.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-26_233026",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-26",
+    "time": "23:30",
+    "summary": "Impacto Eleitoral e Repercussão no Mercado Financeiro Paranaense: A reeleição do presidente Luiz Inácio Lula da Silva gerou forte volatilida...",
+    "file": "data/editions/fatos_da_regiao_2026-10-26_233026.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -71,24 +107,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-26_144452",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-26",
-    "time": "14:44",
-    "summary": "[Governo busca alterar regra para cumprir meta fiscal ainda em 2026](https://www.infomoney.com.br/politica/durigan-vamos-fazer-alteracoes-pa...",
-    "file": "data/editions/noticias_brasil_2026-10-26_144452.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
