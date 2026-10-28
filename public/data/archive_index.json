@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2026-10-28_130519",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-28",
+    "time": "13:05",
+    "summary": "[Demissão da Mãe Não Cessa Cobertura de Plano a Criança Autista]: O Superior Tribunal de Justiça e entendimentos jurídicos recentes reforçam...",
+    "file": "data/editions/noticias_autismo_2026-10-28_130519.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-28_130501",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-10-28",
+    "time": "13:05",
+    "summary": "[Acidente Ferroviário na Espanha Deixa Dezenas de Vítimas Fatais](https://www.bbc.com/portuguese/articles/cmly074jvgglo?atmedium=RSS&atcampa...",
+    "file": "data/editions/noticias_brasil_2026-10-28_130501.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-28_130440",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-28",
+    "time": "13:04",
+    "summary": "[Fazenda autoriza garantia para empréstimo de R$ 7 bi aos Correios](https://www.tribunapr.com.br/noticias/economia/fazenda-autoriza-garantia...",
+    "file": "data/editions/fatos_da_regiao_2026-10-28_130440.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-10-28",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +67,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-28",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-10-28",
-    "time": "10:25",
-    "summary": "Tragédia Ferroviária na Espanha Deixa Dezenas de Vítimas: Uma colisão entre dois trens de alta velocidade — um da Renfe e outro da Iryo — oc...",
-    "file": "data/editions/noticias_brasil_2026-10-28.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -74,24 +110,6 @@
     ]
   },
   {
-    "id": "noticias_brasil_2026-10-27_222624",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-27",
-    "time": "22:26",
-    "summary": "[Flávio Bolsonaro deixa o Brasil rumo aos EUA após derrota eleitoral]: O senador e candidato derrotado à Presidência viajou para os Estados ...",
-    "file": "data/editions/noticias_brasil_2026-10-27_222624.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
-    ]
-  },
-  {
     "id": "noticias_autismo_2026-10-27_203707",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -105,24 +123,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-27_203700",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-27",
-    "time": "20:37",
-    "summary": "[Governo Trump autoriza vistos para Flávio Bolsonaro e família]: O Departamento de Estado dos EUA confirmou que emitirá vistos e permitirá a...",
-    "file": "data/editions/noticias_brasil_2026-10-27_203700.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
