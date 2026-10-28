@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-10-27_222624",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-27",
+    "time": "22:26",
+    "summary": "[Flávio Bolsonaro deixa o Brasil rumo aos EUA após derrota eleitoral]: O senador e candidato derrotado à Presidência viajou para os Estados ...",
+    "file": "data/editions/noticias_brasil_2026-10-27_222624.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-10-27_203707",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -87,6 +105,24 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-27_203700",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-27",
+    "time": "20:37",
+    "summary": "[Governo Trump autoriza vistos para Flávio Bolsonaro e família]: O Departamento de Estado dos EUA confirmou que emitirá vistos e permitirá a...",
+    "file": "data/editions/noticias_brasil_2026-10-27_203700.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
