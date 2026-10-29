@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-29",
+    "id": "noticias_autismo_2026-10-29_151215",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-29",
+    "time": "15:12",
+    "summary": "[Pastor é condenado a pagar R$ 50 mil por relacionar autismo à ação do diabo]: A Justiça proferiu uma importante condenação no valor de R$ 5...",
+    "file": "data/editions/noticias_autismo_2026-10-29_151215.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-29_151149",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
     "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-10-29",
-    "time": "14:25",
-    "summary": "[MPT processa Meta em R$ 50 milhões por assédio eleitoral](https://www.cnnbrasil.com.br/eleicoes/mpt-processa-meta-em-r-50-milhoes-por-publi...",
-    "file": "data/editions/noticias_brasil_2026-10-29.html",
+    "time": "15:11",
+    "summary": "[Operação do STJ afasta presidente do TCE-MT]: O Superior Tribunal de Justiça (STJ) revelou que o presidente do Tribunal de Contas de Mato G...",
+    "file": "data/editions/noticias_brasil_2026-10-29_151149.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-29_151127",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-29",
+    "time": "15:11",
+    "summary": "Investigação sobre saída de Flávio Bolsonaro e repercussão política: A Polícia Federal apura a rota e o possível uso de um avião ligado a em...",
+    "file": "data/editions/fatos_da_regiao_2026-10-29_151127.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
