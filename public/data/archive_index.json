@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-28_190044",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-28",
-    "time": "19:00",
-    "summary": "[STJ garante manutenção de plano de saúde para criança autista após demissão da mãe](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUk...",
-    "file": "data/editions/noticias_autismo_2026-10-28_190044.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-28_190035",
+    "id": "noticias_brasil_2026-10-28_225014",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-28",
-    "time": "19:00",
-    "summary": "Trump descarta envolvimento após Flávio Bolsonaro se declarar \"presidente\": O presidente dos Estados Unidos, Donald Trump, declarou nesta qu...",
-    "file": "data/editions/noticias_brasil_2026-10-28_190035.html",
+    "time": "22:50",
+    "summary": "[Tragédia Ferroviária na Espanha]: Uma colisão entre dois trens de alta velocidade perto de Toledo deixou pelo menos 68 mortos e centenas de...",
+    "file": "data/editions/noticias_brasil_2026-10-28_225014.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-28_190016",
+    "id": "fatos_da_regiao_2026-10-28_225005",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-28",
-    "time": "19:00",
-    "summary": "Licitação do transporte coletivo de Curitiba suspensa pelo TCE-PR: O Tribunal de Contas do Estado emitiu uma nova medida cautelar suspendend...",
-    "file": "data/editions/fatos_da_regiao_2026-10-28_190016.html",
+    "time": "22:50",
+    "summary": "PF Indicia Vorcaro e mais 14 no Caso Master: A Polícia Federal indiciou o empresário e outros 14 investigados no âmbito da fraude bilionária...",
+    "file": "data/editions/fatos_da_regiao_2026-10-28_225005.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
