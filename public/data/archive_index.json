@@ -38,6 +38,22 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-10-29",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-29",
+    "time": "08:50",
+    "summary": "[Projeto prevê incentivos fiscais para empresas que contratarem responsáveis por autistas]: Tramita na Câmara dos Deputados uma proposta vol...",
+    "file": "data/editions/noticias_autismo_2026-10-29.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-28_225005",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
