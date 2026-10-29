@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-28_225014",
+    "id": "noticias_autismo_2026-10-29",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-29",
+    "time": "08:50",
+    "summary": "[Projeto prevê incentivos fiscais para empresas que contratarem responsáveis por autistas]: Tramita na Câmara dos Deputados uma proposta vol...",
+    "file": "data/editions/noticias_autismo_2026-10-29.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-29",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-28",
-    "time": "22:50",
-    "summary": "[Tragédia Ferroviária na Espanha]: Uma colisão entre dois trens de alta velocidade perto de Toledo deixou pelo menos 68 mortos e centenas de...",
-    "file": "data/editions/noticias_brasil_2026-10-28_225014.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-29",
+    "time": "08:50",
+    "summary": "Ataque russo a estação de trem na Ucrânia deixa 13 mortos: Um bombardeio russo atingiu a estação ferroviária de Dnipro, resultando na morte ...",
+    "file": "data/editions/noticias_brasil_2026-10-29.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-29",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-29",
+    "time": "08:50",
+    "summary": "TCE-PR suspende novamente licitação do transporte coletivo de Curitiba: O Tribunal de Contas do Estado emitiu nova medida cautelar questiona...",
+    "file": "data/editions/fatos_da_regiao_2026-10-29.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-28_190035",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-28",
-    "time": "19:00",
-    "summary": "Trump descarta envolvimento após Flávio Bolsonaro se declarar \"presidente\": O presidente dos Estados Unidos, Donald Trump, declarou nesta qu...",
-    "file": "data/editions/noticias_brasil_2026-10-28_190035.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
