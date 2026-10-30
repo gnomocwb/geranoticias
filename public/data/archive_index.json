@@ -5,8 +5,8 @@
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-30",
-    "time": "08:51",
-    "summary": "[Relator prevê aprovação de ‘código do autismo’ na Câmara ainda este ano](https://news.google.com/rss/articles/CBMingFBVV95cUxNZlFXRVNRSXhub...",
+    "time": "15:01",
+    "summary": "[Relator prevê aprovação de ‘código do autismo’ na Câmara ainda este ano]: O relator do projeto otimiza expectativas para a votação e sanção...",
     "file": "data/editions/noticias_autismo_2026-10-30.html",
     "sources": [
       "Canal Autismo",
@@ -18,11 +18,11 @@
   {
     "id": "noticias_brasil_2026-10-30",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-10-30",
-    "time": "08:51",
-    "summary": "[Maior roubo de criptomoedas da história] Binance sofre ciberataque de US$ 6,3 bilhões: A principal corretora de criptomoedas do mundo foi a...",
+    "time": "14:00",
+    "summary": "[Ataque Hacker Bilionário à Binance]: A maior corretora de criptomoedas do mundo sofreu um ataque hacker resultando no roubo de US$ 6,3 bilh...",
     "file": "data/editions/noticias_brasil_2026-10-30.html",
     "sources": [
       "G1",
@@ -36,11 +36,11 @@
   {
     "id": "fatos_da_regiao_2026-10-30",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-30",
-    "time": "08:51",
-    "summary": "Tragédia na BR-277 em Curitiba: Um grave capotamento de caminhonete na manhã desta sexta-feira (30), no bairro da BR-277, deixou uma pessoa ...",
+    "time": "14:00",
+    "summary": "Colisão de carro com Ligeirão na Avenida Paraná: Um idoso de 86 anos bateu o automóvel contra um ônibus Ligeirão Norte/Sul após tentar atrav...",
     "file": "data/editions/fatos_da_regiao_2026-10-30.html",
     "sources": [
       "Tribuna do Paraná",
