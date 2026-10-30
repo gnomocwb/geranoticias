@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-29_225921",
+    "id": "noticias_autismo_2026-10-30",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-30",
+    "time": "08:51",
+    "summary": "[Relator prevê aprovação de ‘código do autismo’ na Câmara ainda este ano](https://news.google.com/rss/articles/CBMingFBVV95cUxNZlFXRVNRSXhub...",
+    "file": "data/editions/noticias_autismo_2026-10-30.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-30",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-29",
-    "time": "22:59",
-    "summary": "STF devolve caso INSS a Mendonça, mas retém Banco Master: O presidente do STF, ministro Fachin, determinou a devolução das investigações do ...",
-    "file": "data/editions/noticias_brasil_2026-10-29_225921.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-30",
+    "time": "08:51",
+    "summary": "[Maior roubo de criptomoedas da história] Binance sofre ciberataque de US$ 6,3 bilhões: A principal corretora de criptomoedas do mundo foi a...",
+    "file": "data/editions/noticias_brasil_2026-10-30.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-30",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-30",
+    "time": "08:51",
+    "summary": "Tragédia na BR-277 em Curitiba: Um grave capotamento de caminhonete na manhã desta sexta-feira (30), no bairro da BR-277, deixou uma pessoa ...",
+    "file": "data/editions/fatos_da_regiao_2026-10-30.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-29_212125",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-29",
-    "time": "21:21",
-    "summary": "[Fuga de Flávio Bolsonaro e Envolvimento Estrangeiro]: A imprensa americana revelou que o assessor de comunicação da Casa Branca, Jason Mill...",
-    "file": "data/editions/noticias_brasil_2026-10-29_212125.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
