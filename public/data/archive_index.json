@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-29_151215",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-29",
-    "time": "15:12",
-    "summary": "[Pastor é condenado a pagar R$ 50 mil por relacionar autismo à ação do diabo]: A Justiça proferiu uma importante condenação no valor de R$ 5...",
-    "file": "data/editions/noticias_autismo_2026-10-29_151215.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-29_151149",
+    "id": "noticias_brasil_2026-10-29_180730",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-29",
-    "time": "15:11",
-    "summary": "[Operação do STJ afasta presidente do TCE-MT]: O Superior Tribunal de Justiça (STJ) revelou que o presidente do Tribunal de Contas de Mato G...",
-    "file": "data/editions/noticias_brasil_2026-10-29_151149.html",
+    "time": "18:07",
+    "summary": "[Luto no Cinema e na TV] Morre o ator Patrick Stewart aos 86 anos: Ícone britânico mundialmente conhecido por dar vida ao Capitão Jean-Luc P...",
+    "file": "data/editions/noticias_brasil_2026-10-29_180730.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-29_151127",
+    "id": "fatos_da_regiao_2026-10-29_180717",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-29",
-    "time": "15:11",
-    "summary": "Investigação sobre saída de Flávio Bolsonaro e repercussão política: A Polícia Federal apura a rota e o possível uso de um avião ligado a em...",
-    "file": "data/editions/fatos_da_regiao_2026-10-29_151127.html",
+    "time": "18:07",
+    "summary": "Fuga de Flávio Bolsonaro e Repercussão Internacional: A saída do senador Flávio Bolsonaro do país rumo aos Estados Unidos após o resultado d...",
+    "file": "data/editions/fatos_da_regiao_2026-10-29_180717.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
@@ -51,6 +35,22 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-10-29",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-29",
+    "time": "15:29",
+    "summary": "[TJAL reduz mensalidade de plano de saúde para criança autista]: O Tribunal de Justiça de Alagoas (TJAL) determinou a redução na cobrança de...",
+    "file": "data/editions/noticias_autismo_2026-10-29.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
     ]
   },
   {
