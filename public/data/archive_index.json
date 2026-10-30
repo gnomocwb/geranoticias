@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-29_212134",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-29",
-    "time": "21:21",
-    "summary": "[TJAL reduz cobrança de plano de saúde para criança com autismo em União dos Palmares]: O Tribunal de Justiça de Alagoas determinou a revisã...",
-    "file": "data/editions/noticias_autismo_2026-10-29_212134.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-29_212125",
+    "id": "noticias_brasil_2026-10-29_225921",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-29",
-    "time": "21:21",
-    "summary": "[Fuga de Flávio Bolsonaro e Envolvimento Estrangeiro]: A imprensa americana revelou que o assessor de comunicação da Casa Branca, Jason Mill...",
-    "file": "data/editions/noticias_brasil_2026-10-29_212125.html",
+    "time": "22:59",
+    "summary": "STF devolve caso INSS a Mendonça, mas retém Banco Master: O presidente do STF, ministro Fachin, determinou a devolução das investigações do ...",
+    "file": "data/editions/noticias_brasil_2026-10-29_225921.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-29_212111",
+    "id": "fatos_da_regiao_2026-10-29_225911",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-29",
-    "time": "21:21",
-    "summary": "Paraná é o 3º estado com mais denúncias de assédio eleitoral e país registra disparada de 75%: As denúncias de assédio eleitoral no ambiente...",
-    "file": "data/editions/fatos_da_regiao_2026-10-29_212111.html",
+    "time": "22:59",
+    "summary": "Prefeitura de Curitiba altera oferta de ensino nas escolas municipais: A administração municipal anunciou que vai deixar de ofertar do 6º ao...",
+    "file": "data/editions/fatos_da_regiao_2026-10-29_225911.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
