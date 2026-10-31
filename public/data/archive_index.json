@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-31",
+    "id": "noticias_autismo_2026-10-31_134821",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-31",
+    "time": "13:48",
+    "summary": "Escola particular é proibida de cobrar taxa extra por acompanhante de aluno autista: Uma família descobriu que uma instituição de ensino par...",
+    "file": "data/editions/noticias_autismo_2026-10-31_134821.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-31_134804",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
     "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-10-31",
-    "time": "13:04",
-    "summary": "[Binance recupera 90% dos fundos após ataque hacker recorde]: A corretora de criptomoedas Binance anunciou a recuperação de 90% da quantia d...",
-    "file": "data/editions/noticias_brasil_2026-10-31.html",
+    "time": "13:48",
+    "summary": "Binance recupera 90% dos ativos após megainvasão hacker de US$ 6 bilhões: A corretora de criptomoedas anunciou ter conseguido repor a grande...",
+    "file": "data/editions/noticias_brasil_2026-10-31_134804.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-31_134731",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-31",
+    "time": "13:47",
+    "summary": "UniCesumar anuncia expulsão de estudantes de Medicina por racismo e preconceito: O Centro Universitário UniCesumar, em Maringá, concluiu sin...",
+    "file": "data/editions/fatos_da_regiao_2026-10-31_134731.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-31_084447",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-10-31",
-    "time": "08:44",
-    "summary": "Fim de uma Era: Metrô de SP Encerra Uso do Bilhete Magnético: Após mais de 50 anos de operação desde 1974, o tradicional bilhete em papel-ca...",
-    "file": "data/editions/noticias_brasil_2026-10-31_084447.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
