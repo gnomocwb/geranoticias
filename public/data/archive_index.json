@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-31_134821",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-31",
-    "time": "13:48",
-    "summary": "Escola particular é proibida de cobrar taxa extra por acompanhante de aluno autista: Uma família descobriu que uma instituição de ensino par...",
-    "file": "data/editions/noticias_autismo_2026-10-31_134821.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-31_134804",
+    "id": "noticias_brasil_2026-10-31_165850",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
     "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-10-31",
-    "time": "13:48",
-    "summary": "Binance recupera 90% dos ativos após megainvasão hacker de US$ 6 bilhões: A corretora de criptomoedas anunciou ter conseguido repor a grande...",
-    "file": "data/editions/noticias_brasil_2026-10-31_134804.html",
+    "time": "16:58",
+    "summary": "[Chilli Beans Pede Recuperação Extrajudicial]: A marca de óculos e acessórios solicitou recuperação extrajudicial para renegociar cerca de R...",
+    "file": "data/editions/noticias_brasil_2026-10-31_165850.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-31_134731",
+    "id": "fatos_da_regiao_2026-10-31_165841",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-31",
-    "time": "13:47",
-    "summary": "UniCesumar anuncia expulsão de estudantes de Medicina por racismo e preconceito: O Centro Universitário UniCesumar, em Maringá, concluiu sin...",
-    "file": "data/editions/fatos_da_regiao_2026-10-31_134731.html",
+    "time": "16:58",
+    "summary": "Alerta de Temporais para 212 Municípios do Paraná: O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta amarelo de tempestades váli...",
+    "file": "data/editions/fatos_da_regiao_2026-10-31_165841.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
@@ -51,6 +35,22 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-10-31",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-31",
+    "time": "14:16",
+    "summary": "Escola particular é denunciada por cobrança ilegal de taxa para acompanhante de aluno autista: Famílias enfrentam barreiras financeiras inde...",
+    "file": "data/editions/noticias_autismo_2026-10-31.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
     ]
   },
   {
