@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-30_152003",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-30",
-    "time": "15:20",
-    "summary": "Avanço do 'Código do Autismo' na Câmara: O relator do projeto prevê a aprovação do marco regulatório unificado na Câmara dos Deputados ainda...",
-    "file": "data/editions/noticias_autismo_2026-10-30_152003.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-30_151953",
+    "id": "noticias_brasil_2026-10-30_223737",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-30",
-    "time": "15:19",
-    "summary": "[Itamaraty Convoca Embaixada Argentina após Fuga de Flávio Bolsonaro](https://g1.globo.com/politica/noticia/2026/10/30/itamaraty-convoca-rep...",
-    "file": "data/editions/noticias_brasil_2026-10-30_151953.html",
+    "time": "22:37",
+    "summary": "Desdobramentos da fuga de Flávio Bolsonaro: O Itamaraty convocou a encarregada de negócios da Argentina no Brasil para prestar esclareciment...",
+    "file": "data/editions/noticias_brasil_2026-10-30_223737.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,34 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-30_151944",
+    "id": "fatos_da_regiao_2026-10-30_223723",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-30",
+    "time": "22:37",
+    "summary": "Dólar Dispara e Bate Recorde Anual: A moeda norte-americana fechou cotada a R$ 5,44 nesta sexta-feira, acumulando alta superior a 9% na sema...",
+    "file": "data/editions/fatos_da_regiao_2026-10-30_223723.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-30_174746",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-30",
-    "time": "15:19",
-    "summary": "Desemprego no Paraná atinge menor patamar desde 2012: A taxa de desocupação no estado recuou para 5,2% no terceiro trimestre de 2026, consol...",
-    "file": "data/editions/fatos_da_regiao_2026-10-30_151944.html",
+    "time": "17:47",
+    "summary": "Foz do Iguaçu entra na rota de repercussão política nacional: O advogado Cássio Lobato tergiversou sobre informações divulgadas pela emissor...",
+    "file": "data/editions/fatos_da_regiao_2026-10-30_174746.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
