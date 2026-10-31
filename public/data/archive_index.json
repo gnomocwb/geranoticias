@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2026-10-31_084456",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-31",
+    "time": "08:44",
+    "summary": "[Enem 2026 Garante Acomodações Importantes para Candidatos Autistas]: O Exame Nacional do Ensino Médio (Enem) de 2026 reforça diretrizes fun...",
+    "file": "data/editions/noticias_autismo_2026-10-31_084456.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-31_084447",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-31",
+    "time": "08:44",
+    "summary": "Fim de uma Era: Metrô de SP Encerra Uso do Bilhete Magnético: Após mais de 50 anos de operação desde 1974, o tradicional bilhete em papel-ca...",
+    "file": "data/editions/noticias_brasil_2026-10-31_084447.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-31_084437",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-31",
+    "time": "08:44",
+    "summary": "Conta de luz sem cobrança extra em novembro: Os consumidores paranaenses e brasileiros não pagarão taxa adicional na fatura de energia elétr...",
+    "file": "data/editions/fatos_da_regiao_2026-10-31_084437.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-10-31",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +67,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-31",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-10-31",
-    "time": "00:10",
-    "summary": "Encontro entre Mauro Vieira e Marco Rubio nos EUA: O ministro das Relações Exteriores do Brasil, Mauro Vieira, e o secretário de Estado dos ...",
-    "file": "data/editions/noticias_brasil_2026-10-31.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -71,24 +107,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-30_223737",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-30",
-    "time": "22:37",
-    "summary": "Desdobramentos da fuga de Flávio Bolsonaro: O Itamaraty convocou a encarregada de negócios da Argentina no Brasil para prestar esclareciment...",
-    "file": "data/editions/noticias_brasil_2026-10-30_223737.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -145,24 +163,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-30_151953",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-30",
-    "time": "15:19",
-    "summary": "[Itamaraty Convoca Embaixada Argentina após Fuga de Flávio Bolsonaro](https://g1.globo.com/politica/noticia/2026/10/30/itamaraty-convoca-rep...",
-    "file": "data/editions/noticias_brasil_2026-10-30_151953.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
