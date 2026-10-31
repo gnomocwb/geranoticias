@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-30_223737",
+    "id": "noticias_autismo_2026-10-31",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-10-31",
+    "time": "00:10",
+    "summary": "[Avanço no Congresso] Relator prevê aprovação de ‘Código do Autismo’ na Câmara ainda este ano: O relator da proposta na Câmara dos Deputados...",
+    "file": "data/editions/noticias_autismo_2026-10-31.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-31",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-30",
-    "time": "22:37",
-    "summary": "Desdobramentos da fuga de Flávio Bolsonaro: O Itamaraty convocou a encarregada de negócios da Argentina no Brasil para prestar esclareciment...",
-    "file": "data/editions/noticias_brasil_2026-10-30_223737.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-10-31",
+    "time": "00:10",
+    "summary": "Encontro entre Mauro Vieira e Marco Rubio nos EUA: O ministro das Relações Exteriores do Brasil, Mauro Vieira, e o secretário de Estado dos ...",
+    "file": "data/editions/noticias_brasil_2026-10-31.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-31",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-31",
+    "time": "00:10",
+    "summary": "Conta de Luz Mais Barata em Novembro: A Aneel decidiu manter a bandeira tarifária verde para o mês de novembro, garantindo o segundo mês con...",
+    "file": "data/editions/fatos_da_regiao_2026-10-31.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -71,24 +107,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-30_151953",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-30",
-    "time": "15:19",
-    "summary": "[Itamaraty Convoca Embaixada Argentina após Fuga de Flávio Bolsonaro](https://g1.globo.com/politica/noticia/2026/10/30/itamaraty-convoca-rep...",
-    "file": "data/editions/noticias_brasil_2026-10-30_151953.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
