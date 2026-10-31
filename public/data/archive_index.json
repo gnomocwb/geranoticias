@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-10-30_223737",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-30",
+    "time": "22:37",
+    "summary": "Desdobramentos da fuga de Flávio Bolsonaro: O Itamaraty convocou a encarregada de negócios da Argentina no Brasil para prestar esclareciment...",
+    "file": "data/editions/noticias_brasil_2026-10-30_223737.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-30_174746",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
@@ -127,6 +145,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-30_151953",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-10-30",
+    "time": "15:19",
+    "summary": "[Itamaraty Convoca Embaixada Argentina após Fuga de Flávio Bolsonaro](https://g1.globo.com/politica/noticia/2026/10/30/itamaraty-convoca-rep...",
+    "file": "data/editions/noticias_brasil_2026-10-30_151953.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
