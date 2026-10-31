@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-31_165850",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "id": "noticias_autismo_2026-10-31_190825",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-10-31",
-    "time": "16:58",
-    "summary": "[Chilli Beans Pede Recuperação Extrajudicial]: A marca de óculos e acessórios solicitou recuperação extrajudicial para renegociar cerca de R...",
-    "file": "data/editions/noticias_brasil_2026-10-31_165850.html",
+    "time": "19:08",
+    "summary": "[UFSM Promove Grupo de Conversação para Estudantes Autistas Adultos](https://www.canalautismo.com.br/noticia/ufsm-promove-grupo-para-autista...",
+    "file": "data/editions/noticias_autismo_2026-10-31_190825.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-10-31_190817",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-10-31",
+    "time": "19:08",
+    "summary": "[França tomada por protestos massivos]: Mais de 300 mil pessoas (500 mil segundo sindicatos) tomaram as ruas da França neste sábado contra o...",
+    "file": "data/editions/noticias_brasil_2026-10-31_190817.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-10-31_190806",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-10-31",
+    "time": "19:08",
+    "summary": "Alerta de Tempestades para 212 Municípios: O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta amarelo abrangendo 212 cidades para...",
+    "file": "data/editions/fatos_da_regiao_2026-10-31_190806.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-31_134804",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-10-31",
-    "time": "13:48",
-    "summary": "Binance recupera 90% dos ativos após megainvasão hacker de US$ 6 bilhões: A corretora de criptomoedas anunciou ter conseguido repor a grande...",
-    "file": "data/editions/noticias_brasil_2026-10-31_134804.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
