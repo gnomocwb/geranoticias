@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-11-01",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-01",
+    "time": "09:37",
+    "summary": "[FBI acusa Coreia do Norte por roubo histórico de US$ 6,3 bi na Binance]: O FBI apontou o governo norte-coreano como responsável pelo furto ...",
+    "file": "data/editions/noticias_brasil_2026-11-01.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-10-31_221444",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
