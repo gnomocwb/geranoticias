@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-10-31_190825",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-10-31",
-    "time": "19:08",
-    "summary": "[UFSM Promove Grupo de Conversação para Estudantes Autistas Adultos](https://www.canalautismo.com.br/noticia/ufsm-promove-grupo-para-autista...",
-    "file": "data/editions/noticias_autismo_2026-10-31_190825.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-31_190817",
+    "id": "noticias_brasil_2026-10-31_221453",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-10-31",
-    "time": "19:08",
-    "summary": "[França tomada por protestos massivos]: Mais de 300 mil pessoas (500 mil segundo sindicatos) tomaram as ruas da França neste sábado contra o...",
-    "file": "data/editions/noticias_brasil_2026-10-31_190817.html",
+    "time": "22:14",
+    "summary": "[FBI acusa Coreia do Norte de roubar US$ 6 bilhões da Binance]: O Federal Bureau of Investigation (FBI) atribuiu formalmente a Pyongyang a a...",
+    "file": "data/editions/noticias_brasil_2026-10-31_221453.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-10-31_190806",
+    "id": "fatos_da_regiao_2026-10-31_221444",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-10-31",
-    "time": "19:08",
-    "summary": "Alerta de Tempestades para 212 Municípios: O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta amarelo abrangendo 212 cidades para...",
-    "file": "data/editions/fatos_da_regiao_2026-10-31_190806.html",
+    "time": "22:14",
+    "summary": "Universidade expulsa alunos de Medicina por ataques e apologia ao nazismo: A UniCesumar concluiu sindicância interna e expulsou estudantes d...",
+    "file": "data/editions/fatos_da_regiao_2026-10-31_221444.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
