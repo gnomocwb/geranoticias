@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-11-01",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-11-01",
-    "time": "09:37",
-    "summary": "Justiça garante inclusão familiar em planos de saúde: Decisão judicial recente obriga operadoras de planos de saúde a aceitarem a inclusão d...",
-    "file": "data/editions/noticias_autismo_2026-11-01.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-01",
+    "id": "noticias_brasil_2026-11-01_173106",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-11-01",
-    "time": "09:37",
-    "summary": "[FBI acusa Coreia do Norte por roubo histórico de US$ 6,3 bi na Binance]: O FBI apontou o governo norte-coreano como responsável pelo furto ...",
-    "file": "data/editions/noticias_brasil_2026-11-01.html",
+    "time": "17:31",
+    "summary": "[Letônia Relata Invasão Aérea Breve]: Forças Armadas da Letônia confirmaram que um objeto não identificado invadiu brevemente o espaço aéreo...",
+    "file": "data/editions/noticias_brasil_2026-11-01_173106.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,13 +18,49 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-01",
+    "id": "fatos_da_regiao_2026-11-01_173031",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-01",
-    "time": "09:37",
-    "summary": "Idoso desaparecido é encontrado enterrado e enrolado em cobertor em Ponta Grossa: Um homem de 65 anos, que estava desaparecido desde 18 de o...",
+    "time": "17:30",
+    "summary": "Alerta de temporais severos com ventos de até 100 km/h no Paraná: O mês de novembro começou sob forte instabilidade climática em todo o esta...",
+    "file": "data/editions/fatos_da_regiao_2026-11-01_173031.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-01",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-01",
+    "time": "14:56",
+    "summary": "[Segurança em Blitz e Acesso à Justiça]: Pessoas autistas têm manifestado preocupação legítima e acionado a Justiça pelo receio de terem car...",
+    "file": "data/editions/noticias_autismo_2026-11-01.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-01",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-01",
+    "time": "14:06",
+    "summary": "Vés",
     "file": "data/editions/fatos_da_regiao_2026-11-01.html",
     "sources": [
       "Tribuna do Paraná",
