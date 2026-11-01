@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-10-31_221453",
+    "id": "noticias_autismo_2026-11-01",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-01",
+    "time": "09:37",
+    "summary": "Justiça garante inclusão familiar em planos de saúde: Decisão judicial recente obriga operadoras de planos de saúde a aceitarem a inclusão d...",
+    "file": "data/editions/noticias_autismo_2026-11-01.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-01",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-31",
-    "time": "22:14",
-    "summary": "[FBI acusa Coreia do Norte de roubar US$ 6 bilhões da Binance]: O Federal Bureau of Investigation (FBI) atribuiu formalmente a Pyongyang a a...",
-    "file": "data/editions/noticias_brasil_2026-10-31_221453.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-01",
+    "time": "09:37",
+    "summary": "[FBI acusa Coreia do Norte por roubo histórico de US$ 6,3 bi na Binance]: O FBI apontou o governo norte-coreano como responsável pelo furto ...",
+    "file": "data/editions/noticias_brasil_2026-11-01.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-01",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-01",
+    "time": "09:37",
+    "summary": "Idoso desaparecido é encontrado enterrado e enrolado em cobertor em Ponta Grossa: Um homem de 65 anos, que estava desaparecido desde 18 de o...",
+    "file": "data/editions/fatos_da_regiao_2026-11-01.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-10-31_190817",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-10-31",
-    "time": "19:08",
-    "summary": "[França tomada por protestos massivos]: Mais de 300 mil pessoas (500 mil segundo sindicatos) tomaram as ruas da França neste sábado contra o...",
-    "file": "data/editions/noticias_brasil_2026-10-31_190817.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
