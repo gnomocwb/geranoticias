@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2026-11-02_094255",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-02",
+    "time": "09:42",
+    "summary": "[Candidato Autista que Concorreu em Vaga para PcD Tomará Posse no Cargo](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzB0dGVLVUFKVF...",
+    "file": "data/editions/noticias_autismo_2026-11-02_094255.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-02_094244",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-02",
+    "time": "09:42",
+    "summary": "[EUA] Expectativa de 'Onda Azul' nas eleições de meio de mandato: Pesquisas de opinião apontam vantagem do Partido Democrata para conquistar...",
+    "file": "data/editions/noticias_brasil_2026-11-02_094244.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-02_094230",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-02",
+    "time": "09:42",
+    "summary": "Temporais severos atingem municípios do Paraná e Maringá decreta calamidade pública: A madrugada e as primeiras horas desta segunda-feira (2...",
+    "file": "data/editions/fatos_da_regiao_2026-11-02_094230.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-02",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +67,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-02",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-02",
-    "time": "03:32",
-    "summary": "Tragédia aérea na Flórida: Um jato particular (modelo Learjet 60) caiu em um bairro residencial na Flórida (EUA), a apenas 14 km do resort M...",
-    "file": "data/editions/noticias_brasil_2026-11-02.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -74,24 +110,6 @@
     ]
   },
   {
-    "id": "noticias_brasil_2026-11-01_223213",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-01",
-    "time": "22:32",
-    "summary": "[Flávio Bolsonaro nos EUA e Bastidores da Fuga]: Investigações do Fantástico revelaram que a fuga do senador Flávio Bolsonaro (PL) para os E...",
-    "file": "data/editions/noticias_brasil_2026-11-01_223213.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
-    ]
-  },
-  {
     "id": "noticias_autismo_2026-11-01_175040",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -125,24 +143,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-01_175027",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-11-01",
-    "time": "17:50",
-    "summary": "[Tensão geopolítica na Europa] Letônia relata invasão de espaço aéreo perto da fronteira com Rússia e Belarus: Drones militares ucranianos t...",
-    "file": "data/editions/noticias_brasil_2026-11-01_175027.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
