@@ -38,6 +38,60 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-11-01_175040",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-01",
+    "time": "17:50",
+    "summary": "[Inclusão Litorânea] Shoppings de Santos e São Vicente inauguram espaços sensoriais dedicados: Os centros de compras do litoral paulista pas...",
+    "file": "data/editions/noticias_autismo_2026-11-01_175040.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-01_175027",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-11-01",
+    "time": "17:50",
+    "summary": "[Tensão geopolítica na Europa] Letônia relata invasão de espaço aéreo perto da fronteira com Rússia e Belarus: Drones militares ucranianos t...",
+    "file": "data/editions/noticias_brasil_2026-11-01_175027.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-01_175017",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-01",
+    "time": "17:50",
+    "summary": "Paraná sob alerta de temporais severos com ventos de até 100 km/h: O estado enfrenta uma forte frente de instabilidade climática neste domin...",
+    "file": "data/editions/fatos_da_regiao_2026-11-01_175017.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-11-01_173031",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
