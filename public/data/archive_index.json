@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2026-11-03_084205",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-03",
+    "time": "08:42",
+    "summary": "Estudo de Yale aponta diferenças no processamento de rostos por crianças autistas: Pesquisa recente conduzida pela Universidade de Yale deta...",
+    "file": "data/editions/noticias_autismo_2026-11-03_084205.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-03_084156",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-03",
+    "time": "08:41",
+    "summary": "Eleições nos EUA e Disputas Decisivas no Senado: As urnas abriram nesta terça-feira em 12 estados da Costa Leste para as eleições de meio de...",
+    "file": "data/editions/noticias_brasil_2026-11-03_084156.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-03_084145",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-03",
+    "time": "08:41",
+    "summary": "Paraná sob novo alerta de temporais e ciclone extratropical: Após temporais severos que atingiram 17 cidades e afetaram mais de 1,2 mil pess...",
+    "file": "data/editions/fatos_da_regiao_2026-11-03_084145.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-03",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +67,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-03_042320",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-03",
-    "time": "04:23",
-    "summary": "[EUA x Irã] Operação militar defensiva dos EUA atinge a Ilha de Qeshm: Forças militares americanas realizaram ataques contra a Ilha de Qeshm...",
-    "file": "data/editions/noticias_brasil_2026-11-03_042320.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -71,24 +107,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-03",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-03",
-    "time": "00:29",
-    "summary": "Eleições de Meio de Mandato (Midterms) nos EUA: Milhões de eleitores vão às urnas nesta terça-feira (3) para renovar toda a Câmara dos Repre...",
-    "file": "data/editions/noticias_brasil_2026-11-03.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -181,24 +199,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-02_130549",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-11-02",
-    "time": "13:05",
-    "summary": "[Irã propõe reabrir Estreito de Hormuz sob condições]: Teerã sinalizou que pode reabrir a rota estratégica em dois dias caso os Estados Unid...",
-    "file": "data/editions/noticias_brasil_2026-11-02_130549.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
