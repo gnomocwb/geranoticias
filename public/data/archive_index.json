@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-11-03",
+    "id": "noticias_autismo_2026-11-03",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-03",
+    "time": "04:23",
+    "summary": "[Taguatinga (DF) ganha centro de referência para estudantes autistas](https://www.canalautismo.com.br/noticia/taguatinga-no-df-recebe-centro...",
+    "file": "data/editions/noticias_autismo_2026-11-03.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-03_042320",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
     "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
     "date": "2026-11-03",
-    "time": "00:29",
-    "summary": "Eleições de Meio de Mandato (Midterms) nos EUA: Milhões de eleitores vão às urnas nesta terça-feira (3) para renovar toda a Câmara dos Repre...",
-    "file": "data/editions/noticias_brasil_2026-11-03.html",
+    "time": "04:23",
+    "summary": "[EUA x Irã] Operação militar defensiva dos EUA atinge a Ilha de Qeshm: Forças militares americanas realizaram ataques contra a Ilha de Qeshm...",
+    "file": "data/editions/noticias_brasil_2026-11-03_042320.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-03_042312",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-03",
+    "time": "04:23",
+    "summary": "Ciclone extratropical coloca Paraná em alerta após tempestades severas: A formação de um ciclone extratropical na costa da Região Sul traz n...",
+    "file": "data/editions/fatos_da_regiao_2026-11-03_042312.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -107,24 +143,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-02_130549",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-11-02",
-    "time": "13:05",
-    "summary": "[Irã propõe reabrir Estreito de Hormuz sob condições]: Teerã sinalizou que pode reabrir a rota estratégica em dois dias caso os Estados Unid...",
-    "file": "data/editions/noticias_brasil_2026-11-02_130549.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
