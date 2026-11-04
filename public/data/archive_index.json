@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2026-11-04_080948",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-04",
+    "time": "08:09",
+    "summary": "[Criação da Secretaria do Autismo em Cuiabá]: A gestão municipal anunciou a criação de uma pasta voltada especificamente para o autismo e a ...",
+    "file": "data/editions/noticias_autismo_2026-11-04_080948.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-04_080940",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-04",
+    "time": "08:09",
+    "summary": "Onda Democrata e Derrota de Trump nas Midterms: O Partido Democrata conquistou o controle tanto do Senado quanto da Câmara dos Deputados dos...",
+    "file": "data/editions/noticias_brasil_2026-11-04_080940.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-04_080931",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-04",
+    "time": "08:09",
+    "summary": "Simepar confirma tornado de categoria F2 em Maringá: O Sistema de Tecnologia e Monitoramento Ambiental do Paraná confirmou que um tornado de...",
+    "file": "data/editions/fatos_da_regiao_2026-11-04_080931.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-04_030234",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -29,24 +83,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-04_030225",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-04",
-    "time": "03:02",
-    "summary": "[EUA] \"Onda Azul\" Surpreende e Democratas Conquistam Controle do Congresso: Em uma reviravolta expressiva nas eleições de meio de mandato (m...",
-    "file": "data/editions/noticias_brasil_2026-11-04_030225.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
