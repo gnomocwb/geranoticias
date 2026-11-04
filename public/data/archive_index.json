@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-11-04_185250",
+    "id": "noticias_autismo_2026-11-04_194406",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-04",
+    "time": "19:44",
+    "summary": "[Justiça garante gratuidade no transporte intermunicipal para pessoas autistas na Paraíba](https://news.google.com/rss/articles/CBMi5gFBVV95...",
+    "file": "data/editions/noticias_autismo_2026-11-04_194406.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-04_194352",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-11-04",
-    "time": "18:52",
-    "summary": "Banco Central mantém Selic em 13,75% e interrompe ciclo de cortes: Em decisão unânime do Copom na primeira reunião após a reeleição de Lula,...",
-    "file": "data/editions/noticias_brasil_2026-11-04_185250.html",
+    "time": "19:43",
+    "summary": "[Brasil mantém o maior juro real do mundo após Copom segurar Selic em 13,75%]: O Banco Central manteve a taxa básica de juros inalterada, in...",
+    "file": "data/editions/noticias_brasil_2026-11-04_194352.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-04_194340",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-04",
+    "time": "19:43",
+    "summary": "Copom mantém taxa Selic em 13,75% ao ano: O Banco Central surpreendeu o mercado ao interromper o ciclo de cortes e manter a taxa básica de j...",
+    "file": "data/editions/fatos_da_regiao_2026-11-04_194340.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -87,24 +123,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-04_132419",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-11-04",
-    "time": "13:24",
-    "summary": "[EUA] Vice-presidente atribui derrota republicana a conflito no Oriente Médio: O vice-presidente dos Estados Unidos, JD Vance, declarou publ...",
-    "file": "data/editions/noticias_brasil_2026-11-04_132419.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
