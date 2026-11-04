@@ -1,5 +1,21 @@
 [
   {
+    "id": "noticias_autismo_2026-11-04_030234",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-04",
+    "time": "03:02",
+    "summary": "[Avanço na Gestão Pública e Atendimento] Abilio anuncia criação da Secretaria do Autismo e Neurodiversidade: O anúncio projeta a expansão de...",
+    "file": "data/editions/noticias_autismo_2026-11-04_030234.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-04",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
