@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-11-03_084205",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-11-03",
-    "time": "08:42",
-    "summary": "Estudo de Yale aponta diferenças no processamento de rostos por crianças autistas: Pesquisa recente conduzida pela Universidade de Yale deta...",
-    "file": "data/editions/noticias_autismo_2026-11-03_084205.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-03_084156",
+    "id": "noticias_brasil_2026-11-03_232323",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-11-03",
-    "time": "08:41",
-    "summary": "Eleições nos EUA e Disputas Decisivas no Senado: As urnas abriram nesta terça-feira em 12 estados da Costa Leste para as eleições de meio de...",
-    "file": "data/editions/noticias_brasil_2026-11-03_084156.html",
+    "time": "23:23",
+    "summary": "[Senado Aprova PEC da Segurança]: O plenário do Senado aprovou, por unanimidade (75 a 0) e em dois turnos, a PEC da Segurança Pública, que a...",
+    "file": "data/editions/noticias_brasil_2026-11-03_232323.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,34 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-03_084145",
+    "id": "fatos_da_regiao_2026-11-03_232307",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-03",
-    "time": "08:41",
-    "summary": "Paraná sob novo alerta de temporais e ciclone extratropical: Após temporais severos que atingiram 17 cidades e afetaram mais de 1,2 mil pess...",
-    "file": "data/editions/fatos_da_regiao_2026-11-03_084145.html",
+    "time": "23:23",
+    "summary": "Simepar confirma passagem de tornado categoria F2 em Maringá: Técnicos do Simepar confirmaram, após avaliação de campo nesta terça-feira, qu...",
+    "file": "data/editions/fatos_da_regiao_2026-11-03_232307.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-03_184642",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-03",
+    "time": "18:46",
+    "summary": "Alep destina R$ 6 milhões para municípios atingidos por temporais: A Assembleia Legislativa do Paraná anunciou nesta terça-feira (3) o repas...",
+    "file": "data/editions/fatos_da_regiao_2026-11-03_184642.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
@@ -59,8 +63,8 @@
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-11-03",
-    "time": "04:23",
-    "summary": "[Taguatinga (DF) ganha centro de referência para estudantes autistas](https://www.canalautismo.com.br/noticia/taguatinga-no-df-recebe-centro...",
+    "time": "16:30",
+    "summary": "[Taguatinga, no DF, recebe centro de referência para estudantes autistas](https://news.google.com/rss/articles/CBMirwFBVV95cUxPa0x2YU1CTVNYe...",
     "file": "data/editions/noticias_autismo_2026-11-03.html",
     "sources": [
       "Canal Autismo",
@@ -70,14 +74,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-03_042312",
+    "id": "fatos_da_regiao_2026-11-03_152428",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-03",
-    "time": "04:23",
-    "summary": "Ciclone extratropical coloca Paraná em alerta após tempestades severas: A formação de um ciclone extratropical na costa da Região Sul traz n...",
-    "file": "data/editions/fatos_da_regiao_2026-11-03_042312.html",
+    "time": "15:24",
+    "summary": "Alerta Máximo para Tempestades no Paraná: O estado enfrenta risco de temporais severos com chuvas intensas e rajadas de vento após devastaçã...",
+    "file": "data/editions/fatos_da_regiao_2026-11-03_152428.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
