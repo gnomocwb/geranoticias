@@ -74,6 +74,132 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-11-04_132452",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-04",
+    "time": "13:24",
+    "summary": "Criação de Secretaria voltada ao Autismo em Cuiabá: O prefeito Abilio anunciou a criação de uma secretaria municipal dedicada exclusivamente...",
+    "file": "data/editions/noticias_autismo_2026-11-04_132452.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-04_132419",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-11-04",
+    "time": "13:24",
+    "summary": "[EUA] Vice-presidente atribui derrota republicana a conflito no Oriente Médio: O vice-presidente dos Estados Unidos, JD Vance, declarou publ...",
+    "file": "data/editions/noticias_brasil_2026-11-04_132419.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-04_132354",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-04",
+    "time": "13:23",
+    "summary": "Curitiba inicia transição da Guarda Municipal para Polícia Municipal: Após a aprovação da PEC da Segurança Pública — medida endossada por un...",
+    "file": "data/editions/fatos_da_regiao_2026-11-04_132354.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-04_080948",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-04",
+    "time": "08:09",
+    "summary": "[Criação da Secretaria do Autismo em Cuiabá]: A gestão municipal anunciou a criação de uma pasta voltada especificamente para o autismo e a ...",
+    "file": "data/editions/noticias_autismo_2026-11-04_080948.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-04_080931",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-04",
+    "time": "08:09",
+    "summary": "Simepar confirma tornado de categoria F2 em Maringá: O Sistema de Tecnologia e Monitoramento Ambiental do Paraná confirmou que um tornado de...",
+    "file": "data/editions/fatos_da_regiao_2026-11-04_080931.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-04_030234",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-04",
+    "time": "03:02",
+    "summary": "[Avanço na Gestão Pública e Atendimento] Abilio anuncia criação da Secretaria do Autismo e Neurodiversidade: O anúncio projeta a expansão de...",
+    "file": "data/editions/noticias_autismo_2026-11-04_030234.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-04_030215",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-04",
+    "time": "03:02",
+    "summary": "Confirmação de tornado e estragos em Maringá: A passagem de um tornado na região de Maringá foi oficialmente confirmada após severos tempora...",
+    "file": "data/editions/fatos_da_regiao_2026-11-04_030215.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-11-03_232307",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
