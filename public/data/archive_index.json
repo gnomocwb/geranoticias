@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-11-04_194406",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-11-04",
-    "time": "19:44",
-    "summary": "[Justiça garante gratuidade no transporte intermunicipal para pessoas autistas na Paraíba](https://news.google.com/rss/articles/CBMi5gFBVV95...",
-    "file": "data/editions/noticias_autismo_2026-11-04_194406.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-04_194352",
+    "id": "noticias_brasil_2026-11-04_233126",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-11-04",
-    "time": "19:43",
-    "summary": "[Brasil mantém o maior juro real do mundo após Copom segurar Selic em 13,75%]: O Banco Central manteve a taxa básica de juros inalterada, in...",
-    "file": "data/editions/noticias_brasil_2026-11-04_194352.html",
+    "time": "23:31",
+    "summary": "[Linha 5-Lilás tem circulação interrompida em SP após descarga elétrica](https://www.cnnbrasil.com.br/nacional/sudeste/sp/linha-5-lilas-tem-...",
+    "file": "data/editions/noticias_brasil_2026-11-04_233126.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-04_194340",
+    "id": "fatos_da_regiao_2026-11-04_233119",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-04",
-    "time": "19:43",
-    "summary": "Copom mantém taxa Selic em 13,75% ao ano: O Banco Central surpreendeu o mercado ao interromper o ciclo de cortes e manter a taxa básica de j...",
-    "file": "data/editions/fatos_da_regiao_2026-11-04_194340.html",
+    "time": "23:31",
+    "summary": "[Papa Leão XIV recebe Bob Dylan no Vaticano e ganha autobiografia do cantor](https://www.gazetadopovo.com.br/mundo/papa-leao-xiv-recebe-bob-...",
+    "file": "data/editions/fatos_da_regiao_2026-11-04_233119.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
