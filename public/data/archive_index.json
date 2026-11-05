@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-11-04_233126",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-04",
+    "time": "23:31",
+    "summary": "[Linha 5-Lilás tem circulação interrompida em SP após descarga elétrica](https://www.cnnbrasil.com.br/nacional/sudeste/sp/linha-5-lilas-tem-...",
+    "file": "data/editions/noticias_brasil_2026-11-04_233126.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-04_194406",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -107,6 +125,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-04_194352",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-04",
+    "time": "19:43",
+    "summary": "[Brasil mantém o maior juro real do mundo após Copom segurar Selic em 13,75%]: O Banco Central manteve a taxa básica de juros inalterada, in...",
+    "file": "data/editions/noticias_brasil_2026-11-04_194352.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
