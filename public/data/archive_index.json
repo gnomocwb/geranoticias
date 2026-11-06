@@ -38,6 +38,60 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-11-05_195358",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-05",
+    "time": "19:53",
+    "summary": "[Decisão do TRT15 garante jornada reduzida sem corte salarial para mãe de pessoa autista]: O Tribunal Regional do Trabalho da 15ª Região ass...",
+    "file": "data/editions/noticias_autismo_2026-11-05_195358.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-05_195320",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-05",
+    "time": "19:53",
+    "summary": "[Localiza lucra R$ 1,1 bi no 3º tri, alta de 29%, em resultado dentro das expectativas](https://www.infomoney.com.br/mercados/localiza-rent3...",
+    "file": "data/editions/noticias_brasil_2026-11-05_195320.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-05_195222",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-05",
+    "time": "19:52",
+    "summary": "Governo define alíquotas do Imposto Seletivo para 2027: O chamado “Imposto do Pecado” teve suas alíquotas temporárias definidas para começar...",
+    "file": "data/editions/fatos_da_regiao_2026-11-05_195222.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-11-05_185903",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
