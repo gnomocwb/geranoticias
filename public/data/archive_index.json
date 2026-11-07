@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-11-06_225810",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-06",
+    "time": "22:58",
+    "summary": "Crise institucional e prisão no Paraguai: O Senado do Paraguai aprovou por unanimidade o impeachment do presidente Santiago Peña, em meio a ...",
+    "file": "data/editions/noticias_brasil_2026-11-06_225810.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-11-06_182918",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
@@ -163,6 +181,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-06_132620",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-11-06",
+    "time": "13:26",
+    "summary": "[INSS Altera Regras de Auxílio-Doença]: Portaria publicada nesta sexta-feira (6) estabelece o prazo de 10 dias para reanálise de documentos ...",
+    "file": "data/editions/noticias_brasil_2026-11-06_132620.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
