@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-11-06_132630",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-11-06",
-    "time": "13:26",
-    "summary": "[Decisão inédita do TRT15 garante jornada reduzida sem corte salarial para mãe de pessoa autista]: O Tribunal Regional do Trabalho da 15ª Re...",
-    "file": "data/editions/noticias_autismo_2026-11-06_132630.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-06_132620",
+    "id": "noticias_brasil_2026-11-06_225810",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-11-06",
-    "time": "13:26",
-    "summary": "[INSS Altera Regras de Auxílio-Doença]: Portaria publicada nesta sexta-feira (6) estabelece o prazo de 10 dias para reanálise de documentos ...",
-    "file": "data/editions/noticias_brasil_2026-11-06_132620.html",
+    "time": "22:58",
+    "summary": "Crise institucional e prisão no Paraguai: O Senado do Paraguai aprovou por unanimidade o impeachment do presidente Santiago Peña, em meio a ...",
+    "file": "data/editions/noticias_brasil_2026-11-06_225810.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,34 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-06_132609",
+    "id": "fatos_da_regiao_2026-11-06_225803",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-06",
-    "time": "13:26",
-    "summary": "Prefeitura de Curitiba envia à Câmara projeto de reajuste salarial de 4,58% para servidores: O Executivo municipal encaminhou dois projetos ...",
-    "file": "data/editions/fatos_da_regiao_2026-11-06_132609.html",
+    "time": "22:58",
+    "summary": "Crise Política no Paraguai com Reflexos na Fronteira: O Congresso do Paraguai aprovou o impeachment e destituiu o presidente Santiago Peña n...",
+    "file": "data/editions/fatos_da_regiao_2026-11-06_225803.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-06_182918",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-06",
+    "time": "18:29",
+    "summary": "MPT pede multa milionária contra vereadora de Londrina por assédio eleitoral: O Ministério Público do Trabalho no Paraná (MPT-PR) ingressou ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-06_182918.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
@@ -59,8 +63,8 @@
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-11-06",
-    "time": "09:32",
-    "summary": "[TRT15 garante jornada reduzida sem corte salarial para mãe de pessoa autista]: Em decisão de grande relevância para a rede de apoio familia...",
+    "time": "16:26",
+    "summary": "Avanços na aprendizagem de alunos com deficiência no Brasil: Dados consolidados apontam progressos significativos na inclusão educacional e ...",
     "file": "data/editions/noticias_autismo_2026-11-06.html",
     "sources": [
       "Canal Autismo",
@@ -72,11 +76,11 @@
   {
     "id": "fatos_da_regiao_2026-11-06",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-06",
-    "time": "09:32",
-    "summary": "Alerta de Tempo Severo e Ciclone: O Paraná registra alertas de tempo severo e chuvas intensas devido à influência de um ciclone na Argentina...",
+    "time": "14:55",
+    "summary": "Alerta de Animais Peçonhentos com Altas Temperaturas: A Secretaria de Estado da Saúde emitiu alerta devido ao aumento de chuvas e calor, ele...",
     "file": "data/editions/fatos_da_regiao_2026-11-06.html",
     "sources": [
       "Tribuna do Paraná",
