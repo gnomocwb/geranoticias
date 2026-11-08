@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-11-08_172845",
+    "id": "noticias_autismo_2026-11-08_173628",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-08",
+    "time": "17:36",
+    "summary": "[Planos de Saúde e Diagnóstico Tardo]: Pais incluíram o filho em proposta de plano de saúde, mas a criança recebeu o diagnóstico de autismo ...",
+    "file": "data/editions/noticias_autismo_2026-11-08_173628.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-08_173620",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
     "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-11-08",
-    "time": "17:28",
-    "summary": "[Mercedes Conquista 9º Título de Construtores da F1]: Com Kimi Antonelli já coroado entre os pilotos, a escuderia alemã garantiu matematicam...",
-    "file": "data/editions/noticias_brasil_2026-11-08_172845.html",
+    "time": "17:36",
+    "summary": "Mercedes conquista nono título mundial de construtores na F1 e Norris vence GP de São Paulo: A equipe Mercedes garantiu matematicamente o tí...",
+    "file": "data/editions/noticias_brasil_2026-11-08_173620.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-08_173609",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-08",
+    "time": "17:36",
+    "summary": "Milhares de paranaenses sem energia após fortes temporais: A passagem de uma forte tempestade pelo Paraná deixou cerca de 87 mil consumidore...",
+    "file": "data/editions/fatos_da_regiao_2026-11-08_173609.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -166,24 +202,6 @@
     ]
   },
   {
-    "id": "noticias_brasil_2026-11-07_090645",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-07",
-    "time": "09:06",
-    "summary": "Crise Política e Financeira no Paraguai: Presidente destituído e corrida a depósitos bancários: Milhares de manifestantes ocuparam as ruas d...",
-    "file": "data/editions/noticias_brasil_2026-11-07_090645.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
-    ]
-  },
-  {
     "id": "fatos_da_regiao_2026-11-07_090620",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
@@ -204,24 +222,6 @@
     ]
   },
   {
-    "id": "noticias_brasil_2026-11-07",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-07",
-    "time": "04:42",
-    "summary": "[Paraguai] Impeachment relâmpago e prisão do ex-presidente Santiago Peña: O Senado paraguaio aprovou por unanimidade o impeachment de Santia...",
-    "file": "data/editions/noticias_brasil_2026-11-07.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
-    ]
-  },
-  {
     "id": "fatos_da_regiao_2026-11-06_225803",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
@@ -239,24 +239,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-06_225810",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-06",
-    "time": "22:58",
-    "summary": "Crise institucional e prisão no Paraguai: O Senado do Paraguai aprovou por unanimidade o impeachment do presidente Santiago Peña, em meio a ...",
-    "file": "data/editions/noticias_brasil_2026-11-06_225810.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -349,24 +331,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-06_132620",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-11-06",
-    "time": "13:26",
-    "summary": "[INSS Altera Regras de Auxílio-Doença]: Portaria publicada nesta sexta-feira (6) estabelece o prazo de 10 dias para reanálise de documentos ...",
-    "file": "data/editions/noticias_brasil_2026-11-06_132620.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
