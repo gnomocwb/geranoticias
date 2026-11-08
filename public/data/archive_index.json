@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-11-07_090655",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-11-07",
-    "time": "09:06",
-    "summary": "[Avanço na Transparência do SUS]: Comissões da Câmara aprovaram propostas que obrigam o SUS a fornecer dados claros, transparentes e acessív...",
-    "file": "data/editions/noticias_autismo_2026-11-07_090655.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-07_090645",
+    "id": "noticias_brasil_2026-11-08_172845",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-07",
-    "time": "09:06",
-    "summary": "Crise Política e Financeira no Paraguai: Presidente destituído e corrida a depósitos bancários: Milhares de manifestantes ocuparam as ruas d...",
-    "file": "data/editions/noticias_brasil_2026-11-07_090645.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-11-08",
+    "time": "17:28",
+    "summary": "[Mercedes Conquista 9º Título de Construtores da F1]: Com Kimi Antonelli já coroado entre os pilotos, a escuderia alemã garantiu matematicam...",
+    "file": "data/editions/noticias_brasil_2026-11-08_172845.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,90 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-07_090620",
+    "id": "fatos_da_regiao_2026-11-08_172836",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-08",
+    "time": "17:28",
+    "summary": "Tempestades deixam 87 mil imóveis sem luz no Paraná e provocam estragos na capital e interior: A forte instabilidade climática registrada em...",
+    "file": "data/editions/fatos_da_regiao_2026-11-08_172836.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-08",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-08",
+    "time": "14:56",
+    "summary": "Justiça determina indenização a menino autista humilhado por colegas: O Tribunal de Justiça de São Paulo estabeleceu que o Estado deve inden...",
+    "file": "data/editions/noticias_autismo_2026-11-08.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-08",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-08",
+    "time": "14:01",
+    "summary": "[Temporal e Quedas de Árvores em Curitiba]: A Prefeitura de Curitiba contabilizou 563 chamados de quedas de árvores e galhos entre o sábado ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-08.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-07_222822",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-07",
-    "time": "09:06",
-    "summary": "Paraná lidera exportações de carne de frango e fatura bilhões em 2026: O estado ampliou de forma expressiva sua liderança nacional nas expor...",
-    "file": "data/editions/fatos_da_regiao_2026-11-07_090620.html",
+    "time": "22:28",
+    "summary": "Copel classifica este sábado como o pior dia do ano em quedas de energia devido a temporais: Uma forte tempestade com vendavais que alcançar...",
+    "file": "data/editions/fatos_da_regiao_2026-11-07_222822.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-07_171333",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-07",
+    "time": "17:13",
+    "summary": "Tempestades severas deixam centenas de milhares sem luz no Paraná: Fortes temporais atingiram Curitiba e diversas regiões paranaenses neste ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-07_171333.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
@@ -59,8 +119,8 @@
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-11-07",
-    "time": "04:43",
-    "summary": "Comissão da Câmara aprova transparência e dados claros sobre atendimento a autistas no SUS: Proposta legislativa garante o direito do cidadã...",
+    "time": "14:45",
+    "summary": "[Transparência no SUS] Comissão aprova direito a dados claros sobre atendimento a pessoas autistas: Comissões da Câmara dos Deputados aprova...",
     "file": "data/editions/noticias_autismo_2026-11-07.html",
     "sources": [
       "Canal Autismo",
@@ -72,11 +132,11 @@
   {
     "id": "fatos_da_regiao_2026-11-07",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-07",
-    "time": "04:42",
-    "summary": "Maringá soma 10,2 mil imóveis sem energia cinco dias após tornado: Cerca de 10,2 mil unidades consumidoras seguem sem fornecimento de energi...",
+    "time": "13:50",
+    "summary": "Alerta vermelho de tempestade e temporais no PR: O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta vermelho para o Paraná preven...",
     "file": "data/editions/fatos_da_regiao_2026-11-07.html",
     "sources": [
       "Tribuna do Paraná",
@@ -87,24 +147,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-07",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-07",
-    "time": "04:42",
-    "summary": "[Paraguai] Impeachment relâmpago e prisão do ex-presidente Santiago Peña: O Senado paraguaio aprovou por unanimidade o impeachment de Santia...",
-    "file": "data/editions/noticias_brasil_2026-11-07.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
