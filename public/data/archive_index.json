@@ -38,6 +38,96 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-11-08_192151",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-08",
+    "time": "19:21",
+    "summary": "[Justiça determina indenização por bullying escolar contra estudante autista](https://news.google.com/rss/articles/CBMitAFBVV95cUxQMzN2NmdpW...",
+    "file": "data/editions/noticias_autismo_2026-11-08_192151.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-08_192137",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-08",
+    "time": "19:21",
+    "summary": "Mercedes conquista título de construtores e Lando Norris vence GP de São Paulo: A escuderia alemã garantiu o nono mundial de construtores da...",
+    "file": "data/editions/noticias_brasil_2026-11-08_192137.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-08_192124",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-08",
+    "time": "19:21",
+    "summary": "Temporal deixa milhares sem luz e causa estragos estruturais: A forte tempestade que atingiu o Paraná deixou cerca de 87 mil unidades consum...",
+    "file": "data/editions/fatos_da_regiao_2026-11-08_192124.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-08_173628",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-08",
+    "time": "17:36",
+    "summary": "[Planos de Saúde e Diagnóstico Tardo]: Pais incluíram o filho em proposta de plano de saúde, mas a criança recebeu o diagnóstico de autismo ...",
+    "file": "data/editions/noticias_autismo_2026-11-08_173628.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-08_173609",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-08",
+    "time": "17:36",
+    "summary": "Milhares de paranaenses sem energia após fortes temporais: A passagem de uma forte tempestade pelo Paraná deixou cerca de 87 mil consumidore...",
+    "file": "data/editions/fatos_da_regiao_2026-11-08_173609.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-11-08_172836",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
