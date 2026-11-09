@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-11-08_224525",
+    "id": "noticias_autismo_2026-11-09",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-09",
+    "time": "11:14",
+    "summary": "Justiça condena Estado de SP a indenizar estudante autista por episódio de intimidação: O Tribunal de Justiça condenou o Estado de São Paulo...",
+    "file": "data/editions/noticias_autismo_2026-11-09.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-09",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-08",
-    "time": "22:45",
-    "summary": "[Pronunciamento de Lula em Rede Nacional]: O presidente reeleito realizou seu primeiro pronunciamento na TV e rádio neste domingo (8), defen...",
-    "file": "data/editions/noticias_brasil_2026-11-08_224525.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-11-09",
+    "time": "11:14",
+    "summary": "[Crise Política e Institucional no Paraguai]: O presidente interino Pedro Alliana indicou o economista Jorge Schreiner para comandar o Banco...",
+    "file": "data/editions/noticias_brasil_2026-11-09.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-09",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-09",
+    "time": "11:13",
+    "summary": "Sergio Moro anuncia novos secretários de Infraestrutura e Segurança Pública: O governador eleito do Paraná, Sergio Moro, definiu mais dois n...",
+    "file": "data/editions/fatos_da_regiao_2026-11-09.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-08_192137",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-08",
-    "time": "19:21",
-    "summary": "Mercedes conquista título de construtores e Lando Norris vence GP de São Paulo: A escuderia alemã garantiu o nono mundial de construtores da...",
-    "file": "data/editions/noticias_brasil_2026-11-08_192137.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
