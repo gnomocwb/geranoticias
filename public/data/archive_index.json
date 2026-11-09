@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-11-08_224525",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-08",
+    "time": "22:45",
+    "summary": "[Pronunciamento de Lula em Rede Nacional]: O presidente reeleito realizou seu primeiro pronunciamento na TV e rádio neste domingo (8), defen...",
+    "file": "data/editions/noticias_brasil_2026-11-08_224525.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-08_192151",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -107,6 +125,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-08_192137",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-08",
+    "time": "19:21",
+    "summary": "Mercedes conquista título de construtores e Lando Norris vence GP de São Paulo: A escuderia alemã garantiu o nono mundial de construtores da...",
+    "file": "data/editions/noticias_brasil_2026-11-08_192137.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
