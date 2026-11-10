@@ -58,6 +58,60 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-11-09_204855",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-09",
+    "time": "20:48",
+    "summary": "[Justiça condena Estado de SP a pagar indenização por episódio de intimidação escolar]: A Justiça determinou que o Estado de São Paulo e ins...",
+    "file": "data/editions/noticias_autismo_2026-11-09_204855.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-09_204846",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-09",
+    "time": "20:48",
+    "summary": "STF determina o arquivamento do \"Inquérito das Fake News\" após mais de 7 anos: O presidente do Supremo Tribunal Federal, ministro Edson Fach...",
+    "file": "data/editions/noticias_brasil_2026-11-09_204846.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-09_204834",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-09",
+    "time": "20:48",
+    "summary": "Arquivamento do Inquérito das Fake News: O presidente do STF, Edson Fachin, arquivou formalmente o chamado \"inquérito das fake news\" após ma...",
+    "file": "data/editions/fatos_da_regiao_2026-11-09_204834.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-09",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
