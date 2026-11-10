@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-11-10",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-10",
+    "time": "01:09",
+    "summary": "Governo prorroga desoneração de combustíveis por 30 dias: Decreto assinado pelo presidente em exercício, Geraldo Alckmin, estende os benefíc...",
+    "file": "data/editions/noticias_brasil_2026-11-10.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-11-09_211457",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
@@ -127,6 +145,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-09_204846",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-09",
+    "time": "20:48",
+    "summary": "STF determina o arquivamento do \"Inquérito das Fake News\" após mais de 7 anos: O presidente do Supremo Tribunal Federal, ministro Edson Fach...",
+    "file": "data/editions/noticias_brasil_2026-11-09_204846.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
