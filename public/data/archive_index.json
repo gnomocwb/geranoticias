@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-11-10_184825",
+    "id": "noticias_autismo_2026-11-10_220707",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-10",
+    "time": "22:07",
+    "summary": "[Governo de SP é condenado por violência contra estudante autista](https://news.google.com/rss/articles/CBMigAJBVV95cUxOLUs5cmxtZkdvczdhaXc5...",
+    "file": "data/editions/noticias_autismo_2026-11-10_220707.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-10_220650",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-11-10",
-    "time": "18:48",
-    "summary": "Escândalo na Nvidia derrete R$ 2,5 trilhões em valor de mercado: Ações da gigante de chips despencaram após denúncias de que o CEO, Jensen H...",
-    "file": "data/editions/noticias_brasil_2026-11-10_184825.html",
+    "time": "22:06",
+    "summary": "[Ajuste Fiscal para 2027] Governo acerta com o Congresso projeto de corte de gastos: Fontes em Brasília apontam que o Executivo alinhou com ...",
+    "file": "data/editions/noticias_brasil_2026-11-10_220650.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-10_220641",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-10",
+    "time": "22:06",
+    "summary": "Tragédia no Litoral do Paraná: Motorista gravou um vídeo a 180 km/h momentos antes de provocar um grave acidente na PR-508 (Rodovia Alexandr...",
+    "file": "data/editions/fatos_da_regiao_2026-11-10_220641.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -87,24 +123,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-10_151739",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-11-10",
-    "time": "15:17",
-    "summary": "[Polícia investiga vazamento de vídeos de FHC]: A Polícia Civil de São Paulo abriu inquérito para apurar a gravação e divulgação de vídeos d...",
-    "file": "data/editions/noticias_brasil_2026-11-10_151739.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
