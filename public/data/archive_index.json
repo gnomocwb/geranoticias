@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-11-10_220707",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-11-10",
-    "time": "22:07",
-    "summary": "[Governo de SP é condenado por violência contra estudante autista](https://news.google.com/rss/articles/CBMigAJBVV95cUxOLUs5cmxtZkdvczdhaXc5...",
-    "file": "data/editions/noticias_autismo_2026-11-10_220707.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-10_220650",
+    "id": "noticias_brasil_2026-11-10_225759",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-11-10",
-    "time": "22:06",
-    "summary": "[Ajuste Fiscal para 2027] Governo acerta com o Congresso projeto de corte de gastos: Fontes em Brasília apontam que o Executivo alinhou com ...",
-    "file": "data/editions/noticias_brasil_2026-11-10_220650.html",
+    "time": "22:57",
+    "summary": "[Ajuste Fiscal de R$ 80 Bilhões]: Governo federal e Congresso alinharam o projeto de ajuste fiscal para 2027, com impacto estimado entre R$ ...",
+    "file": "data/editions/noticias_brasil_2026-11-10_225759.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-10_220641",
+    "id": "fatos_da_regiao_2026-11-10_225743",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-10",
-    "time": "22:06",
-    "summary": "Tragédia no Litoral do Paraná: Motorista gravou um vídeo a 180 km/h momentos antes de provocar um grave acidente na PR-508 (Rodovia Alexandr...",
-    "file": "data/editions/fatos_da_regiao_2026-11-10_220641.html",
+    "time": "22:57",
+    "summary": "Tragédia na Rodovia Alexandra-Matinhos: Novas informações revelam que o motorista suspeito de provocar o grave acidente na PR-508 (Litoral d...",
+    "file": "data/editions/fatos_da_regiao_2026-11-10_225743.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
