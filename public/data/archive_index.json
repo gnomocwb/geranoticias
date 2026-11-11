@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2026-11-11_190044",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-11",
+    "time": "19:00",
+    "summary": "Denúncia de agressão a criança autista em escola municipal na Bahia: Uma professora foi denunciada por uma mãe após supostamente agredir uma...",
+    "file": "data/editions/noticias_autismo_2026-11-11_190044.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-11_190037",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-11",
+    "time": "19:00",
+    "summary": "PGR defende manutenção da prisão de Daniel Vorcaro: O procurador-geral da República, Paulo Gonet, manifestou-se a favor de manter a prisão p...",
+    "file": "data/editions/noticias_brasil_2026-11-11_190037.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-11_190028",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-11",
+    "time": "19:00",
+    "summary": "Pacote Fiscal de Ajuste em 2027: O governo federal apresentou, em audiência pública no Congresso, uma proposta de pacote de medidas fiscais ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-11_190028.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-11",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +67,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-11",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-11-11",
-    "time": "15:39",
-    "summary": "[Ajuste Fiscal em Negociação]: O ministro do Planejamento e Orçamento, Bruno Moretti, afirmou que o pacote de ajuste fiscal articulado com o...",
-    "file": "data/editions/noticias_brasil_2026-11-11.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
