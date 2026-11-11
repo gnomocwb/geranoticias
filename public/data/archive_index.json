@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-11-10_151813",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-11-10",
-    "time": "15:18",
-    "summary": "Projeto no SUS obriga divulgação de filas e vagas: Comissão aprovou projeto que torna obrigatória a divulgação transparente de filas e vagas...",
-    "file": "data/editions/noticias_autismo_2026-11-10_151813.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-10_151739",
+    "id": "noticias_brasil_2026-11-10_184825",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-11-10",
-    "time": "15:17",
-    "summary": "[Polícia investiga vazamento de vídeos de FHC]: A Polícia Civil de São Paulo abriu inquérito para apurar a gravação e divulgação de vídeos d...",
-    "file": "data/editions/noticias_brasil_2026-11-10_151739.html",
+    "time": "18:48",
+    "summary": "Escândalo na Nvidia derrete R$ 2,5 trilhões em valor de mercado: Ações da gigante de chips despencaram após denúncias de que o CEO, Jensen H...",
+    "file": "data/editions/noticias_brasil_2026-11-10_184825.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-10_151724",
+    "id": "fatos_da_regiao_2026-11-10_184755",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-10",
-    "time": "15:17",
-    "summary": "Grave acidente na PR-508 deixa três mortos e interdita acesso ao Litoral: Uma colisão violenta envolvendo quatro veículos ocorreu na manhã d...",
-    "file": "data/editions/fatos_da_regiao_2026-11-10_151724.html",
+    "time": "18:47",
+    "summary": "Crise no Abastecimento de Água na Grande Curitiba: Mesmo dias após o forte temporal que atingiu o estado, cerca de 660 mil pessoas ainda con...",
+    "file": "data/editions/fatos_da_regiao_2026-11-10_184755.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
@@ -59,8 +43,8 @@
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-11-10",
-    "time": "08:35",
-    "summary": "Justiça condena o Estado de São Paulo por caso grave de intimidação escolar: A Justiça determinou a condenação do governo estadual após um e...",
+    "time": "16:45",
+    "summary": "Transparência no SUS: Comissão aprova divulgação obrigatória de filas e vagas para atendimento TEA: Projeto de lei aprovado estabelece a tra...",
     "file": "data/editions/noticias_autismo_2026-11-10.html",
     "sources": [
       "Canal Autismo",
@@ -70,14 +54,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-10_083447",
+    "id": "fatos_da_regiao_2026-11-10_153928",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-10",
-    "time": "08:34",
-    "summary": "Crise no Abastecimento de Água após Temporais: Cerca de 660 mil pessoas permanecem sem água em Curitiba e Região Metropolitana desde o forte...",
-    "file": "data/editions/fatos_da_regiao_2026-11-10_083447.html",
+    "time": "15:39",
+    "summary": "Tragédia na BR-116 em Mandirituba e Acidente Grave na PR-508: Um casal de idosos morreu na manhã desta terça-feira após o carro em que viaja...",
+    "file": "data/editions/fatos_da_regiao_2026-11-10_153928.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
