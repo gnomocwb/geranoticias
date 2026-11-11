@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-11-10_225759",
+    "id": "noticias_autismo_2026-11-11",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-11",
+    "time": "13:35",
+    "summary": "Caso de agressão em escola da Bahia escancara urgência na capacitação docente e segurança escolar: A denúncia de agressão cometida por uma p...",
+    "file": "data/editions/noticias_autismo_2026-11-11.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-11",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-10",
-    "time": "22:57",
-    "summary": "[Ajuste Fiscal de R$ 80 Bilhões]: Governo federal e Congresso alinharam o projeto de ajuste fiscal para 2027, com impacto estimado entre R$ ...",
-    "file": "data/editions/noticias_brasil_2026-11-10_225759.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-11-11",
+    "time": "13:35",
+    "summary": "Senado aprova convites a ministro da Justiça e diretor da PF para esclarecer trocas de delegados: A Comissão de Segurança Pública (CSP) e a ...",
+    "file": "data/editions/noticias_brasil_2026-11-11.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-11",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-11",
+    "time": "13:34",
+    "summary": "ALEP aprova prioridade escolar para filhos de vítimas de violência doméstica: A Assembleia Legislativa do Paraná aprovou projeto que garante...",
+    "file": "data/editions/fatos_da_regiao_2026-11-11.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-10_220650",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-10",
-    "time": "22:06",
-    "summary": "[Ajuste Fiscal para 2027] Governo acerta com o Congresso projeto de corte de gastos: Fontes em Brasília apontam que o Executivo alinhou com ...",
-    "file": "data/editions/noticias_brasil_2026-11-10_220650.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
