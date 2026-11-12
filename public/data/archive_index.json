@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-11-12",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "id": "noticias_autismo_2026-11-12",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-11-12",
-    "time": "00:04",
-    "summary": "[Banco do Brasil registra queda de 65,6% no lucro do 3º trimestre]: O Banco do Brasil reportou lucro líquido ajustado de R$ 1,3 bilhão no 3T...",
-    "file": "data/editions/noticias_brasil_2026-11-12.html",
+    "time": "13:02",
+    "summary": "[Rio de Janeiro cria programa de gameterapia para pessoas com autismo e deficiência. Entenda como funcionam os atendimentos previstos na lei...",
+    "file": "data/editions/noticias_autismo_2026-11-12.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-12_130226",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-11-12",
+    "time": "13:02",
+    "summary": "Crise na Nvidia: Renúncia de CEO mobiliza mercado global e atrai comentário polêmico de Trump: Após a renúncia de Jensen Huang, a diretora f...",
+    "file": "data/editions/noticias_brasil_2026-11-12_130226.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-12_130031",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-12",
+    "time": "13:00",
+    "summary": "[Alimentos sobem 1,04% em outubro e pressionam inflação, apesar de desaceleração do IPCA - Gazeta do Povo](https://news.google.com/rss/artic...",
+    "file": "data/editions/fatos_da_regiao_2026-11-12_130031.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -71,24 +107,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-11_190037",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-11",
-    "time": "19:00",
-    "summary": "PGR defende manutenção da prisão de Daniel Vorcaro: O procurador-geral da República, Paulo Gonet, manifestou-se a favor de manter a prisão p...",
-    "file": "data/editions/noticias_brasil_2026-11-11_190037.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
