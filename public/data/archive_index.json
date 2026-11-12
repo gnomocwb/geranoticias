@@ -5,8 +5,8 @@
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-11-12",
-    "time": "13:02",
-    "summary": "[Rio de Janeiro cria programa de gameterapia para pessoas com autismo e deficiência. Entenda como funcionam os atendimentos previstos na lei...",
+    "time": "16:56",
+    "summary": "Despreparo docente e os desafios para a inclusão escolar: Um levantamento recente repercutido por portais de notícias reforça que a falta de...",
     "file": "data/editions/noticias_autismo_2026-11-12.html",
     "sources": [
       "Canal Autismo",
@@ -16,14 +16,14 @@
     ]
   },
   {
-    "id": "noticias_brasil_2026-11-12_130226",
+    "id": "noticias_brasil_2026-11-12_155635",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
     "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-11-12",
-    "time": "13:02",
-    "summary": "Crise na Nvidia: Renúncia de CEO mobiliza mercado global e atrai comentário polêmico de Trump: Após a renúncia de Jensen Huang, a diretora f...",
-    "file": "data/editions/noticias_brasil_2026-11-12_130226.html",
+    "time": "15:56",
+    "summary": "Terremoto no Setor de IA: Renúncia do CEO da Nvidia e Investigações nos EUA: Jensen Huang deixou a liderança da Nvidia após revelações de es...",
+    "file": "data/editions/noticias_brasil_2026-11-12_155635.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +34,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-12_130031",
+    "id": "fatos_da_regiao_2026-11-12_155306",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-12",
-    "time": "13:00",
-    "summary": "[Alimentos sobem 1,04% em outubro e pressionam inflação, apesar de desaceleração do IPCA - Gazeta do Povo](https://news.google.com/rss/artic...",
-    "file": "data/editions/fatos_da_regiao_2026-11-12_130031.html",
+    "time": "15:53",
+    "summary": "Cooperativa Lar anuncia investimento bilionário de R$ 500 milhões em Laranjeiras do Sul: O aporte financeiro robusto promete transformar a e...",
+    "file": "data/editions/fatos_da_regiao_2026-11-12_155306.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
