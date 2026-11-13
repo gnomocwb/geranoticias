@@ -58,6 +58,60 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-11-12_190037",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-12",
+    "time": "19:00",
+    "summary": "Prisão em flagrante por agressão a criança autista em SP: Um caso de extrema gravidade repercutiu nacionalmente após uma câmera de segurança...",
+    "file": "data/editions/noticias_autismo_2026-11-12_190037.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-12_190028",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-12",
+    "time": "19:00",
+    "summary": "[Nvidia Envolve-se em Crise e Perde US$ 493 Bilhões]: A fabricante de chips sofre forte desvalorização de mercado em meio à crise que culmin...",
+    "file": "data/editions/noticias_brasil_2026-11-12_190028.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-12_190021",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-12",
+    "time": "19:00",
+    "summary": "Impacto fiscal no Paraná: O senador e governador eleito Sergio Moro criticou duramente trechos de um Projeto de Lei ligado a medidas de ajus...",
+    "file": "data/editions/fatos_da_regiao_2026-11-12_190021.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-12",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
