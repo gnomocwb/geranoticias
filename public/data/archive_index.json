@@ -74,6 +74,40 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-11-14_102141",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-14",
+    "time": "10:21",
+    "summary": "Enem 2026 registra 86 mil pedidos de suporte especializado por autismo e TDAH: O Instituto Nacional de Estudos e Pesquisas Educacionais Anís...",
+    "file": "data/editions/noticias_autismo_2026-11-14_102141.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-14_102129",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-14",
+    "time": "10:21",
+    "summary": "[EUA] Caos aéreo global e reflexos no Brasil após pane de sistemas: Uma falha nos sistemas de comunicação da Administração Federal de Aviaçã...",
+    "file": "data/editions/noticias_brasil_2026-11-14_102129.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-11-13_232855",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
@@ -82,6 +116,26 @@
     "time": "23:28",
     "summary": "Leilão do Transporte Coletivo de Curitiba é Adiado: A Prefeitura de Curitiba suspendeu temporariamente as datas previstas para a apresentaçã...",
     "file": "data/editions/fatos_da_regiao_2026-11-13_232855.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-13_190020",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-13",
+    "time": "19:00",
+    "summary": "Governo Federal reconhece situação de emergência em Maringá: O Ministério da Integração e do Desenvolvimento Regional oficializou, por meio ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-13_190020.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
