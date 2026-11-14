@@ -54,6 +54,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-11-14_174306",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-11-14",
+    "time": "17:43",
+    "summary": "[Fux interrompe julgamento sobre o fim da escala 6x1](https://www.cnnbrasil.com.br/politica/fux-interrompe-julgamento-sobre-fim-da-escala-6x...",
+    "file": "data/editions/noticias_brasil_2026-11-14_174306.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-11-14_174255",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
@@ -123,6 +141,24 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-14_102129",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-14",
+    "time": "10:21",
+    "summary": "[EUA] Caos aéreo global e reflexos no Brasil após pane de sistemas: Uma falha nos sistemas de comunicação da Administração Federal de Aviaçã...",
+    "file": "data/editions/noticias_brasil_2026-11-14_102129.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
