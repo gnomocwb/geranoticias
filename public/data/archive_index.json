@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-11-13_185859",
+    "id": "noticias_brasil_2026-11-14_102129",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-13",
-    "time": "18:58",
-    "summary": "[EUA suspendem decolagens e voos em todo o país após falha de comunicação]: A Administração Federal de Aviação (FAA) determinou a paralisaçã...",
-    "file": "data/editions/noticias_brasil_2026-11-13_185859.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-14",
+    "time": "10:21",
+    "summary": "[EUA] Caos aéreo global e reflexos no Brasil após pane de sistemas: Uma falha nos sistemas de comunicação da Administração Federal de Aviaçã...",
+    "file": "data/editions/noticias_brasil_2026-11-14_102129.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,42 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-14",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-14",
+    "time": "10:21",
+    "summary": "Enem 2026 registra 86 mil pedidos de suporte especializado por autismo e TDAH: O Exame Nacional do Ensino Médio deste ano contabilizou uma e...",
+    "file": "data/editions/noticias_autismo_2026-11-14.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-13_190020",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-13",
+    "time": "19:00",
+    "summary": "Governo Federal reconhece situação de emergência em Maringá: O Ministério da Integração e do Desenvolvimento Regional oficializou, por meio ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-13_190020.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -71,24 +107,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-13",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-11-13",
-    "time": "13:04",
-    "summary": "OAB pede suspensão de prazos processuais após apagar tecnológico da Microsoft: Uma falha nos sistemas da Microsoft afetou a rotina de instân...",
-    "file": "data/editions/noticias_brasil_2026-11-13.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
