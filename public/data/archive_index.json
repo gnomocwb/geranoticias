@@ -1,5 +1,21 @@
 [
   {
+    "id": "noticias_autismo_2026-11-14_102141",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-14",
+    "time": "10:21",
+    "summary": "Enem 2026 registra 86 mil pedidos de suporte especializado por autismo e TDAH: O Instituto Nacional de Estudos e Pesquisas Educacionais Anís...",
+    "file": "data/editions/noticias_autismo_2026-11-14_102141.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "noticias_brasil_2026-11-14_102129",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
