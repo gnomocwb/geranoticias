@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-11-14_174306",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "id": "noticias_autismo_2026-11-14_180131",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-11-14",
-    "time": "17:43",
-    "summary": "[Fux interrompe julgamento sobre o fim da escala 6x1](https://www.cnnbrasil.com.br/politica/fux-interrompe-julgamento-sobre-fim-da-escala-6x...",
-    "file": "data/editions/noticias_brasil_2026-11-14_174306.html",
+    "time": "18:01",
+    "summary": "[Enem 2026 registra 86 mil pedidos de suporte especializado para autismo e TDAH](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTGhrS3...",
+    "file": "data/editions/noticias_autismo_2026-11-14_180131.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-14_180115",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-14",
+    "time": "18:01",
+    "summary": "STF: Fux interrompe e anula placar sobre transição da escala 6x1: O ministro Luiz Fux pediu destaque no julgamento virtual da liminar de Flá...",
+    "file": "data/editions/noticias_brasil_2026-11-14_180115.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-14_180100",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-14",
+    "time": "18:01",
+    "summary": "PEC na Alep busca dar status de polícia às Guardas Municipais: A Assembleia Legislativa do Paraná recebeu a protocolação da PEC das Polícias...",
+    "file": "data/editions/fatos_da_regiao_2026-11-14_180100.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -87,24 +123,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-14_102129",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-14",
-    "time": "10:21",
-    "summary": "[EUA] Caos aéreo global e reflexos no Brasil após pane de sistemas: Uma falha nos sistemas de comunicação da Administração Federal de Aviaçã...",
-    "file": "data/editions/noticias_brasil_2026-11-14_102129.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
