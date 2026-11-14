@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-11-14_102141",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-11-14",
-    "time": "10:21",
-    "summary": "Enem 2026 registra 86 mil pedidos de suporte especializado por autismo e TDAH: O Instituto Nacional de Estudos e Pesquisas Educacionais Anís...",
-    "file": "data/editions/noticias_autismo_2026-11-14_102141.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-14_102129",
+    "id": "noticias_brasil_2026-11-14_174306",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-11-14",
-    "time": "10:21",
-    "summary": "[EUA] Caos aéreo global e reflexos no Brasil após pane de sistemas: Uma falha nos sistemas de comunicação da Administração Federal de Aviaçã...",
-    "file": "data/editions/noticias_brasil_2026-11-14_102129.html",
+    "time": "17:43",
+    "summary": "[Fux interrompe julgamento sobre o fim da escala 6x1](https://www.cnnbrasil.com.br/politica/fux-interrompe-julgamento-sobre-fim-da-escala-6x...",
+    "file": "data/editions/noticias_brasil_2026-11-14_174306.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,13 +18,33 @@
     ]
   },
   {
+    "id": "fatos_da_regiao_2026-11-14_174255",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-14",
+    "time": "17:42",
+    "summary": "Confronto e prisão envolvendo policiais militares no Paraná: Uma operação do BPRONE resultou na morte de um policial militar em confronto e ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-14_174255.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-14",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-11-14",
-    "time": "10:21",
-    "summary": "Enem 2026 registra 86 mil pedidos de suporte especializado por autismo e TDAH: O Exame Nacional do Ensino Médio deste ano contabilizou uma e...",
+    "time": "15:05",
+    "summary": "Enem 2026 registra 86 mil pedidos de atendimento especializado: O Exame Nacional do Ensino Médio deste ano contabilizou 86 mil solicitações ...",
     "file": "data/editions/noticias_autismo_2026-11-14.html",
     "sources": [
       "Canal Autismo",
@@ -50,14 +54,34 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-13_190020",
+    "id": "fatos_da_regiao_2026-11-14",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-14",
+    "time": "14:01",
+    "summary": "Demissões em massa nos Campos Gerais: As fábricas da madeireira BrasPine em Jaguariaíva e Telêmaco Borba demitiram cerca de 180 funcionários...",
+    "file": "data/editions/fatos_da_regiao_2026-11-14.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-13_232855",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-13",
-    "time": "19:00",
-    "summary": "Governo Federal reconhece situação de emergência em Maringá: O Ministério da Integração e do Desenvolvimento Regional oficializou, por meio ...",
-    "file": "data/editions/fatos_da_regiao_2026-11-13_190020.html",
+    "time": "23:28",
+    "summary": "Leilão do Transporte Coletivo de Curitiba é Adiado: A Prefeitura de Curitiba suspendeu temporariamente as datas previstas para a apresentaçã...",
+    "file": "data/editions/fatos_da_regiao_2026-11-13_232855.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
