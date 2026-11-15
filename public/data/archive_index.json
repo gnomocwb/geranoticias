@@ -74,6 +74,60 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-11-15_135245",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-15",
+    "time": "13:52",
+    "summary": "[Inclusão e Determinação] Candidato autista de 29 anos realiza o Enem no Acre com o sonho de cursar Psicologia: Aos 29 anos, um estudante no...",
+    "file": "data/editions/noticias_autismo_2026-11-15_135245.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-15_135237",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-11-15",
+    "time": "13:52",
+    "summary": "Segundo dia do Enem 2026 mobiliza mais de 5 milhões de estudantes em todo o país: Com portões fechados às 13h (horário de Brasília), os cand...",
+    "file": "data/editions/noticias_brasil_2026-11-15_135237.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-15_135226",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-15",
+    "time": "13:52",
+    "summary": "Tragédia nas rodovias paranaenses deixa quatro mortos na PR-280: Um grave acidente envolvendo a colisão de uma Kombi contra um caminhão resu...",
+    "file": "data/editions/fatos_da_regiao_2026-11-15_135226.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-11-14_225739",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
