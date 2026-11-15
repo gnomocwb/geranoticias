@@ -38,6 +38,96 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-11-14_190048",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-14",
+    "time": "19:00",
+    "summary": "Enem 2026 registra 86 mil pedidos de suporte especializado: O Exame Nacional do Ensino Médio contabilizou dezenas de milhares de solicitaçõe...",
+    "file": "data/editions/noticias_autismo_2026-11-14_190048.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-14_190040",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-14",
+    "time": "19:00",
+    "summary": "Fux paralisa julgamento sobre escala 5x2 no STF e transfere caso para o plenário físico: O ministro Luiz Fux pediu destaque na ação que anal...",
+    "file": "data/editions/noticias_brasil_2026-11-14_190040.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-14_190017",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-14",
+    "time": "19:00",
+    "summary": "Confronto e prisão envolvendo policiais militares: Uma operação do BPRONE resultou na morte de um policial militar e na prisão de outro agen...",
+    "file": "data/editions/fatos_da_regiao_2026-11-14_190017.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-14_180131",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-14",
+    "time": "18:01",
+    "summary": "[Enem 2026 registra 86 mil pedidos de suporte especializado para autismo e TDAH](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTGhrS3...",
+    "file": "data/editions/noticias_autismo_2026-11-14_180131.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-14_180100",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-14",
+    "time": "18:01",
+    "summary": "PEC na Alep busca dar status de polícia às Guardas Municipais: A Assembleia Legislativa do Paraná recebeu a protocolação da PEC das Polícias...",
+    "file": "data/editions/fatos_da_regiao_2026-11-14_180100.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-11-14_174255",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
