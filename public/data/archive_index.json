@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-11-14_225752",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-14",
+    "time": "22:57",
+    "summary": "Ministério da Saúde confirma a primeira morte por Mpox no Brasil: O caso ocorreu no Rio de Janeiro e envolveu um paciente entre 40 e 49 anos...",
+    "file": "data/editions/noticias_brasil_2026-11-14_225752.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-14_190048",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -107,6 +125,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-14_190040",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-14",
+    "time": "19:00",
+    "summary": "Fux paralisa julgamento sobre escala 5x2 no STF e transfere caso para o plenário físico: O ministro Luiz Fux pediu destaque na ação que anal...",
+    "file": "data/editions/noticias_brasil_2026-11-14_190040.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
