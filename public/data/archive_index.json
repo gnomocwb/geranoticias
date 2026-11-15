@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-11-15_135245",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-11-15",
-    "time": "13:52",
-    "summary": "[Inclusão e Determinação] Candidato autista de 29 anos realiza o Enem no Acre com o sonho de cursar Psicologia: Aos 29 anos, um estudante no...",
-    "file": "data/editions/noticias_autismo_2026-11-15_135245.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-15_135237",
+    "id": "noticias_brasil_2026-11-15_180201",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-11-15",
-    "time": "13:52",
-    "summary": "Segundo dia do Enem 2026 mobiliza mais de 5 milhões de estudantes em todo o país: Com portões fechados às 13h (horário de Brasília), os cand...",
-    "file": "data/editions/noticias_brasil_2026-11-15_135237.html",
+    "time": "18:02",
+    "summary": "[Enem 2026 Conclui Segundo Dia de Provas]: Estudantes em todo o país enfrentaram questões de Matemática e Ciências da Natureza neste domingo...",
+    "file": "data/editions/noticias_brasil_2026-11-15_180201.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-15_135226",
+    "id": "fatos_da_regiao_2026-11-15_180152",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-15",
-    "time": "13:52",
-    "summary": "Tragédia nas rodovias paranaenses deixa quatro mortos na PR-280: Um grave acidente envolvendo a colisão de uma Kombi contra um caminhão resu...",
-    "file": "data/editions/fatos_da_regiao_2026-11-15_135226.html",
+    "time": "18:01",
+    "summary": "Temporal repentino e alerta vermelho em Curitiba: Moradores da capital e região metropolitana foram surpreendidos no meio da tarde deste dom...",
+    "file": "data/editions/fatos_da_regiao_2026-11-15_180152.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
@@ -59,8 +43,8 @@
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-11-15",
-    "time": "10:13",
-    "summary": "[Enem 2026 registra expressiva marca de 86 mil pedidos de atendimento especializado]: O Exame Nacional do Ensino Médio deste ano contabilizo...",
+    "time": "15:52",
+    "summary": "Garantia de Isenção de IPVA para Motoristas e Não-Motoristas no MS: O Ministério Público do Mato Grosso do Sul (MPMS) obteve uma importante ...",
     "file": "data/editions/noticias_autismo_2026-11-15.html",
     "sources": [
       "Canal Autismo",
@@ -72,11 +56,11 @@
   {
     "id": "fatos_da_regiao_2026-11-15",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-15",
-    "time": "10:13",
-    "summary": "Maratona de Curitiba reúne 16 mil atletas e registra recorde: A Santander Maratona de Curitiba movimentou a capital paranaense neste domingo...",
+    "time": "14:41",
+    "summary": "Tragédia Rodoviária no Sudoeste do Paraná: Um grave acidente na PR-280, em Mariópolis, envolveu uma Kombi e um caminhão, resultando na morte...",
     "file": "data/editions/fatos_da_regiao_2026-11-15.html",
     "sources": [
       "Tribuna do Paraná",
