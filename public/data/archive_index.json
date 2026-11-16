@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-11-15_231254",
+    "id": "noticias_autismo_2026-11-16",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-16",
+    "time": "09:24",
+    "summary": "TRT-RS eleva indenização de trabalhadora autista vítima de agressão e discriminação em telemarketing: A Segunda Turma do Tribunal Regional d...",
+    "file": "data/editions/noticias_autismo_2026-11-16.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-16",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-15",
-    "time": "23:12",
-    "summary": "Esquema de venda de passaportes brasileiros para estrangeiros ligados ao terrorismo: Uma investigação da Polícia Civil do Distrito Federal r...",
-    "file": "data/editions/noticias_brasil_2026-11-15_231254.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-16",
+    "time": "09:23",
+    "summary": "PIB do 3º Trimestre e Relatório Focus apontam desaceleração da economia e inflação persistente: O Índice de Atividade Econômica do Banco Cen...",
+    "file": "data/editions/noticias_brasil_2026-11-16.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-16",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-16",
+    "time": "09:22",
+    "summary": "Trânsito e Obras Afetam Capital e Litoral: Motoristas enfrentam uma semana de alterações severas no tráfego de Curitiba, com bloqueio total ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-16.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-15_204946",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-15",
-    "time": "20:49",
-    "summary": "[Crise na Nvidia e Articulação de Retorno]: Jensen Huang avalia retornar ao cargo de CEO da Nvidia dias após renunciar devido a escândalos d...",
-    "file": "data/editions/noticias_brasil_2026-11-15_204946.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
