@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-11-15_204953",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-11-15",
-    "time": "20:49",
-    "summary": "Reforma administrativa cria pasta dedicada ao Autismo: O executivo anunciou uma reestruturação para 2027 que prevê a divisão da pasta da Edu...",
-    "file": "data/editions/noticias_autismo_2026-11-15_204953.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-15_204946",
+    "id": "noticias_brasil_2026-11-15_231254",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-11-15",
-    "time": "20:49",
-    "summary": "[Crise na Nvidia e Articulação de Retorno]: Jensen Huang avalia retornar ao cargo de CEO da Nvidia dias após renunciar devido a escândalos d...",
-    "file": "data/editions/noticias_brasil_2026-11-15_204946.html",
+    "time": "23:12",
+    "summary": "Esquema de venda de passaportes brasileiros para estrangeiros ligados ao terrorismo: Uma investigação da Polícia Civil do Distrito Federal r...",
+    "file": "data/editions/noticias_brasil_2026-11-15_231254.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-15_204935",
+    "id": "fatos_da_regiao_2026-11-15_231244",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-15",
-    "time": "20:49",
-    "summary": "Tragédia em rodovia do Sudoeste do Paraná mobiliza luto oficial: Um grave acidente na PR-280 resultou na morte de quatro moradores de Dois V...",
-    "file": "data/editions/fatos_da_regiao_2026-11-15_204935.html",
+    "time": "23:12",
+    "summary": "Rodovias concessionadas lideram avaliação de qualidade no estado: Pesquisa da CNT aponta que as estradas paranaenses sob administração da in...",
+    "file": "data/editions/fatos_da_regiao_2026-11-15_231244.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
