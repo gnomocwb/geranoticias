@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-11-15_231254",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-15",
+    "time": "23:12",
+    "summary": "Esquema de venda de passaportes brasileiros para estrangeiros ligados ao terrorismo: Uma investigação da Polícia Civil do Distrito Federal r...",
+    "file": "data/editions/noticias_brasil_2026-11-15_231254.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-15_204953",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -107,6 +125,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-15_204946",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-15",
+    "time": "20:49",
+    "summary": "[Crise na Nvidia e Articulação de Retorno]: Jensen Huang avalia retornar ao cargo de CEO da Nvidia dias após renunciar devido a escândalos d...",
+    "file": "data/editions/noticias_brasil_2026-11-15_204946.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
