@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2026-11-16_130151",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-16",
+    "time": "13:01",
+    "summary": "Justiça aumenta indenização após supervisora dar choque elétrico em funcionária autista: O Tribunal Regional do Trabalho da 4ª Região (TRT-R...",
+    "file": "data/editions/noticias_autismo_2026-11-16_130151.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-16_130133",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-11-16",
+    "time": "13:01",
+    "summary": "[Justiça dos EUA marca novo julgamento de mãe acusada de matar os três filhos](https://g1.globo.com/mundo/noticia/2026/11/16/justica-dos-eua...",
+    "file": "data/editions/noticias_brasil_2026-11-16_130133.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-16_130104",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-16",
+    "time": "13:01",
+    "summary": "Curitiba inicia transição da Guarda Municipal para Polícia Municipal: O prefeito Eduardo Pimentel (PSD) assinou o decreto que estabelece o p...",
+    "file": "data/editions/fatos_da_regiao_2026-11-16_130104.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-16",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +67,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-16",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-16",
-    "time": "09:23",
-    "summary": "PIB do 3º Trimestre e Relatório Focus apontam desaceleração da economia e inflação persistente: O Índice de Atividade Econômica do Banco Cen...",
-    "file": "data/editions/noticias_brasil_2026-11-16.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -74,24 +110,6 @@
     ]
   },
   {
-    "id": "noticias_brasil_2026-11-15_231254",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-15",
-    "time": "23:12",
-    "summary": "Esquema de venda de passaportes brasileiros para estrangeiros ligados ao terrorismo: Uma investigação da Polícia Civil do Distrito Federal r...",
-    "file": "data/editions/noticias_brasil_2026-11-15_231254.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
-    ]
-  },
-  {
     "id": "noticias_autismo_2026-11-15_204953",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -125,24 +143,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-15_204946",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-15",
-    "time": "20:49",
-    "summary": "[Crise na Nvidia e Articulação de Retorno]: Jensen Huang avalia retornar ao cargo de CEO da Nvidia dias após renunciar devido a escândalos d...",
-    "file": "data/editions/noticias_brasil_2026-11-15_204946.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
