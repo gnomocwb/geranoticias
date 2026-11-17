@@ -54,6 +54,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-11-17",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-17",
+    "time": "01:32",
+    "summary": "[Caso Master Completa Um Ano]: As investigações sobre as fraudes bilionárias no Banco Master chegam a um ano nesta terça-feira (17) com o ba...",
+    "file": "data/editions/noticias_brasil_2026-11-17.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-11-17",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
@@ -163,6 +181,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-16_130133",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-11-16",
+    "time": "13:01",
+    "summary": "[Justiça dos EUA marca novo julgamento de mãe acusada de matar os três filhos](https://g1.globo.com/mundo/noticia/2026/11/16/justica-dos-eua...",
+    "file": "data/editions/noticias_brasil_2026-11-16_130133.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
