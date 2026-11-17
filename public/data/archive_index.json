@@ -38,6 +38,96 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-11-17_080846",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-17",
+    "time": "08:08",
+    "summary": "[TRT-18 Garante Trabalho Remoto a Pai de Criança Autista]: O Tribunal Regional do Trabalho da 18ª Região determinou que o Banco do Brasil as...",
+    "file": "data/editions/noticias_autismo_2026-11-17_080846.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-17_080834",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-17",
+    "time": "08:08",
+    "summary": "[EUA perdem status de país livre do sarampo após 26 anos]: A Organização Pan-Americana da Saúde (OPAS) comunicou formalmente o governo ameri...",
+    "file": "data/editions/noticias_brasil_2026-11-17_080834.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-17_080823",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-17",
+    "time": "08:08",
+    "summary": "Violência em clássico e condenação expressiva por infanticídio no estado: Uma briga generalizada entre torcedores de Athletico e Paraná Club...",
+    "file": "data/editions/fatos_da_regiao_2026-11-17_080823.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-17",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-17",
+    "time": "03:05",
+    "summary": "[Congresso Internacional de Autismo em Olinda]: Começa nesta terça-feira (17), em Pernambuco, o Congresso Internacional de Autismo, reunindo...",
+    "file": "data/editions/noticias_autismo_2026-11-17.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-17_030445",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-17",
+    "time": "03:04",
+    "summary": "Paraná ultrapassa o Rio Grande do Sul e assume a 4ª maior economia do país: O estado galgou mais um degrau no cenário nacional e consolida s...",
+    "file": "data/editions/fatos_da_regiao_2026-11-17_030445.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-11-17",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
