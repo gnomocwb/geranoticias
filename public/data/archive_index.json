@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-11-17",
+    "id": "noticias_autismo_2026-11-17",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-17",
+    "time": "03:05",
+    "summary": "[Congresso Internacional de Autismo em Olinda]: Começa nesta terça-feira (17), em Pernambuco, o Congresso Internacional de Autismo, reunindo...",
+    "file": "data/editions/noticias_autismo_2026-11-17.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-17_030458",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
     "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
     "date": "2026-11-17",
-    "time": "01:32",
-    "summary": "[Caso Master Completa Um Ano]: As investigações sobre as fraudes bilionárias no Banco Master chegam a um ano nesta terça-feira (17) com o ba...",
-    "file": "data/editions/noticias_brasil_2026-11-17.html",
+    "time": "03:04",
+    "summary": "[Espanha e UE avançam em plano para centros de deportação em Ruanda](https://g1.globo.com/jornal-nacional/noticia/2026/11/16/paises-da-europ...",
+    "file": "data/editions/noticias_brasil_2026-11-17_030458.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-17_030445",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-17",
+    "time": "03:04",
+    "summary": "Paraná ultrapassa o Rio Grande do Sul e assume a 4ª maior economia do país: O estado galgou mais um degrau no cenário nacional e consolida s...",
+    "file": "data/editions/fatos_da_regiao_2026-11-17_030445.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -107,24 +143,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-16_130133",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-11-16",
-    "time": "13:01",
-    "summary": "[Justiça dos EUA marca novo julgamento de mãe acusada de matar os três filhos](https://g1.globo.com/mundo/noticia/2026/11/16/justica-dos-eua...",
-    "file": "data/editions/noticias_brasil_2026-11-16_130133.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
