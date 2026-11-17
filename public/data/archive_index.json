@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-11-16_130151",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-11-16",
-    "time": "13:01",
-    "summary": "Justiça aumenta indenização após supervisora dar choque elétrico em funcionária autista: O Tribunal Regional do Trabalho da 4ª Região (TRT-R...",
-    "file": "data/editions/noticias_autismo_2026-11-16_130151.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-16_130133",
+    "id": "noticias_brasil_2026-11-17",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-11-16",
-    "time": "13:01",
-    "summary": "[Justiça dos EUA marca novo julgamento de mãe acusada de matar os três filhos](https://g1.globo.com/mundo/noticia/2026/11/16/justica-dos-eua...",
-    "file": "data/editions/noticias_brasil_2026-11-16_130133.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-17",
+    "time": "01:32",
+    "summary": "[Caso Master Completa Um Ano]: As investigações sobre as fraudes bilionárias no Banco Master chegam a um ano nesta terça-feira (17) com o ba...",
+    "file": "data/editions/noticias_brasil_2026-11-17.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,34 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-16_130104",
+    "id": "fatos_da_regiao_2026-11-17",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-17",
+    "time": "01:31",
+    "summary": "Paraná supera o Rio Grande do Sul e assume o posto de 4ª maior economia do país: O estado registrou avanço expressivo no cenário nacional, u...",
+    "file": "data/editions/fatos_da_regiao_2026-11-17.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-16_211436",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-16",
-    "time": "13:01",
-    "summary": "Curitiba inicia transição da Guarda Municipal para Polícia Municipal: O prefeito Eduardo Pimentel (PSD) assinou o decreto que estabelece o p...",
-    "file": "data/editions/fatos_da_regiao_2026-11-16_130104.html",
+    "time": "21:14",
+    "summary": "Paraná supera o Rio Grande do Sul e alcança a 4ª maior economia do país: O estado registrou avanço expressivo em seus indicadores econômicos...",
+    "file": "data/editions/fatos_da_regiao_2026-11-16_211436.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
@@ -59,8 +63,8 @@
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-11-16",
-    "time": "09:24",
-    "summary": "TRT-RS eleva indenização de trabalhadora autista vítima de agressão e discriminação em telemarketing: A Segunda Turma do Tribunal Regional d...",
+    "time": "19:06",
+    "summary": "Justiça do Trabalho garante teletrabalho integral a pai de criança autista para acompanhamento terapêutico: A 1ª Turma do TRT-18 (GO) determ...",
     "file": "data/editions/noticias_autismo_2026-11-16.html",
     "sources": [
       "Canal Autismo",
@@ -72,11 +76,11 @@
   {
     "id": "fatos_da_regiao_2026-11-16",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-16",
-    "time": "09:22",
-    "summary": "Trânsito e Obras Afetam Capital e Litoral: Motoristas enfrentam uma semana de alterações severas no tráfego de Curitiba, com bloqueio total ...",
+    "time": "17:59",
+    "summary": "Câmara de Curitiba reajusta salários de servidores e dos próprios vereadores: Por 20 votos a 11, a Câmara Municipal aprovou nesta segunda-fe...",
     "file": "data/editions/fatos_da_regiao_2026-11-16.html",
     "sources": [
       "Tribuna do Paraná",
