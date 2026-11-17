@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-11-17_164858",
+    "id": "noticias_autismo_2026-11-17_165827",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-17",
+    "time": "16:58",
+    "summary": "[Empresa deve garantir teletrabalho integral a pai de criança com autismo, decide Justiça - CSB Central dos Sindicatos Brasileiros](https://...",
+    "file": "data/editions/noticias_autismo_2026-11-17_165827.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-17_165454",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
     "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-11-17",
-    "time": "16:48",
-    "summary": "[Geopolítica] Putin desembarca na China para cúpula com Trump e Xi: O presidente russo Vladimir Putin chegou à China para participar da cúpu...",
-    "file": "data/editions/noticias_brasil_2026-11-17_164858.html",
+    "time": "16:54",
+    "summary": "[Putin na China e Cúpula Trilateral Histórica](https://g1.globo.com/mundo/noticia/2026/11/17/vladimir-putin-chega-a-china-para-reuniao-trila...",
+    "file": "data/editions/noticias_brasil_2026-11-17_165454.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-17_165444",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-17",
+    "time": "16:54",
+    "summary": "STF julgará em definitivo regras de transição da escala 5x2: O ministro Flávio Dino determinou que as ações sobre as regras de transição da ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-17_165444.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-17_080834",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-17",
-    "time": "08:08",
-    "summary": "[EUA perdem status de país livre do sarampo após 26 anos]: A Organização Pan-Americana da Saúde (OPAS) comunicou formalmente o governo ameri...",
-    "file": "data/editions/noticias_brasil_2026-11-17_080834.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
