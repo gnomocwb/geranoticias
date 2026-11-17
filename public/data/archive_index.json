@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-11-17_164858",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-11-17",
+    "time": "16:48",
+    "summary": "[Geopolítica] Putin desembarca na China para cúpula com Trump e Xi: O presidente russo Vladimir Putin chegou à China para participar da cúpu...",
+    "file": "data/editions/noticias_brasil_2026-11-17_164858.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-17_080846",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -107,6 +125,24 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-17_080834",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-17",
+    "time": "08:08",
+    "summary": "[EUA perdem status de país livre do sarampo após 26 anos]: A Organização Pan-Americana da Saúde (OPAS) comunicou formalmente o governo ameri...",
+    "file": "data/editions/noticias_brasil_2026-11-17_080834.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
     ]
   },
   {
