@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-11-18",
+    "id": "noticias_autismo_2026-11-18",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-18",
+    "time": "08:31",
+    "summary": "[Justiça garante teletrabalho integral a pai de autista]: A 1ª Turma do Tribunal Regional do Trabalho manteve decisão que assegura a um trab...",
+    "file": "data/editions/noticias_autismo_2026-11-18.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-18_083134",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
     "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
     "date": "2026-11-18",
-    "time": "00:44",
-    "summary": "[Geopolítica Global] Trump, Putin e Xi Jinping realizam cúpula trilateral histórica em Shenzhen: Os chefes de Estado dos EUA, Rússia e China...",
-    "file": "data/editions/noticias_brasil_2026-11-18.html",
+    "time": "08:31",
+    "summary": "[PF bloqueia mais de R$ 2,3 bilhões em operação contra apostas ilegais]: A Polícia Federal deflagrou a \"Operação Cash Out\", mirando um grupo...",
+    "file": "data/editions/noticias_brasil_2026-11-18_083134.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-18_083119",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-18",
+    "time": "08:31",
+    "summary": "Alerta Máximo para Temporais e Feriadão nas Rodovias: O Inmet colocou 118 municípios paranaenses em área de perigo devido a temporais que já...",
+    "file": "data/editions/fatos_da_regiao_2026-11-18_083119.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -71,24 +107,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-17_191816",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-17",
-    "time": "19:18",
-    "summary": "[Aneel Forma Maioria pela Caducidade da Enel SP, mas Decisão é Suspensa]: A diretoria da Agência Nacional de Energia Elétrica formou maioria...",
-    "file": "data/editions/noticias_brasil_2026-11-17_191816.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
