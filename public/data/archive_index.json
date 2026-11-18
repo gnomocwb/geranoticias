@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2026-11-18_130258",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "id": "noticias_autismo_2026-11-18_190058",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-11-18",
-    "time": "13:02",
-    "summary": "[Democratas indicam Jeffries como primeiro presidente negro da Câmara dos Representantes dos EUA (mídia)](https://noticias.uol.com.br/ultima...",
-    "file": "data/editions/noticias_brasil_2026-11-18_130258.html",
+    "time": "19:00",
+    "summary": "[Justiça determina que Hapvida garanta terapias sem restrições na Paraíba](https://news.google.com/rss/articles/CBMikwJBVV95cUxOcVVNeXgwajZG...",
+    "file": "data/editions/noticias_autismo_2026-11-18_190058.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-18_190037",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-18",
+    "time": "19:00",
+    "summary": "[PF investiga vazamento de relatórios sobre ministros do STF]: O diretor-geral da Polícia Federal, Andrei Rodrigues, confirmou durante audiê...",
+    "file": "data/editions/noticias_brasil_2026-11-18_190037.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-18_190025",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-18",
+    "time": "19:00",
+    "summary": "Recursos extras para a temporada de verão: O Governo do Paraná repassou R$ 9,9 milhões para 16 municípios litorâneos e com balneários reforç...",
+    "file": "data/editions/fatos_da_regiao_2026-11-18_190025.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -54,24 +90,6 @@
     ]
   },
   {
-    "id": "noticias_brasil_2026-11-18_083134",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-18",
-    "time": "08:31",
-    "summary": "[PF bloqueia mais de R$ 2,3 bilhões em operação contra apostas ilegais]: A Polícia Federal deflagrou a \"Operação Cash Out\", mirando um grupo...",
-    "file": "data/editions/noticias_brasil_2026-11-18_083134.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
-    ]
-  },
-  {
     "id": "fatos_da_regiao_2026-11-18_083119",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
@@ -89,24 +107,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-18",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-18",
-    "time": "00:44",
-    "summary": "[Geopolítica Global] Trump, Putin e Xi Jinping realizam cúpula trilateral histórica em Shenzhen: Os chefes de Estado dos EUA, Rússia e China...",
-    "file": "data/editions/noticias_brasil_2026-11-18.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -183,24 +183,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-17_191816",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-17",
-    "time": "19:18",
-    "summary": "[Aneel Forma Maioria pela Caducidade da Enel SP, mas Decisão é Suspensa]: A diretoria da Agência Nacional de Energia Elétrica formou maioria...",
-    "file": "data/editions/noticias_brasil_2026-11-17_191816.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
