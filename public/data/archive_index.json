@@ -58,6 +58,96 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-11-17_191830",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-17",
+    "time": "19:18",
+    "summary": "Garantia de Teletrabalho Integral a Pais de Pessoas Autistas: Decisões recentes da Justiça do Trabalho reafirmaram o direito de pais de cria...",
+    "file": "data/editions/noticias_autismo_2026-11-17_191830.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-17_191816",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-17",
+    "time": "19:18",
+    "summary": "[Aneel Forma Maioria pela Caducidade da Enel SP, mas Decisão é Suspensa]: A diretoria da Agência Nacional de Energia Elétrica formou maioria...",
+    "file": "data/editions/noticias_brasil_2026-11-17_191816.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-17_191804",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-17",
+    "time": "19:18",
+    "summary": "Projeto bilionário amplia geração de energia na Usina de Foz do Areia em 50%: A Usina de Foz do Areia, situada no Rio Iguaçu na cidade de Pi...",
+    "file": "data/editions/fatos_da_regiao_2026-11-17_191804.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-17_165827",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-17",
+    "time": "16:58",
+    "summary": "[Empresa deve garantir teletrabalho integral a pai de criança com autismo, decide Justiça - CSB Central dos Sindicatos Brasileiros](https://...",
+    "file": "data/editions/noticias_autismo_2026-11-17_165827.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-17_165444",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-17",
+    "time": "16:54",
+    "summary": "STF julgará em definitivo regras de transição da escala 5x2: O ministro Flávio Dino determinou que as ações sobre as regras de transição da ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-17_165444.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-11-17_164850",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
