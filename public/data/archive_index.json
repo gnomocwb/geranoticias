@@ -1,29 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-11-18_190058",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-11-18",
-    "time": "19:00",
-    "summary": "[Justiça determina que Hapvida garanta terapias sem restrições na Paraíba](https://news.google.com/rss/articles/CBMikwJBVV95cUxOcVVNeXgwajZG...",
-    "file": "data/editions/noticias_autismo_2026-11-18_190058.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-18_190037",
+    "id": "noticias_brasil_2026-11-19",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-18",
-    "time": "19:00",
-    "summary": "[PF investiga vazamento de relatórios sobre ministros do STF]: O diretor-geral da Polícia Federal, Andrei Rodrigues, confirmou durante audiê...",
-    "file": "data/editions/noticias_brasil_2026-11-18_190037.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-19",
+    "time": "00:34",
+    "summary": "Cúpula Histórica na China: Os presidentes Donald Trump (EUA), Vladimir Putin (Rússia) e Xi Jinping (China) realizam um encontro trilateral i...",
+    "file": "data/editions/noticias_brasil_2026-11-19.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +18,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-18_190025",
+    "id": "fatos_da_regiao_2026-11-19",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
     "title": "Fatos da Região — Curitiba & Paraná",
-    "date": "2026-11-18",
-    "time": "19:00",
-    "summary": "Recursos extras para a temporada de verão: O Governo do Paraná repassou R$ 9,9 milhões para 16 municípios litorâneos e com balneários reforç...",
-    "file": "data/editions/fatos_da_regiao_2026-11-18_190025.html",
+    "date": "2026-11-19",
+    "time": "00:33",
+    "summary": "Sérgio Moro anuncia ex-integrante da Lava Jato para Secretaria Anticorrupção: O ex-juiz e senador anunciou a escolha de um ex-procurador da ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-19.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
@@ -54,14 +38,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-18_130231",
+    "id": "fatos_da_regiao_2026-11-18_195705",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-18",
-    "time": "13:02",
-    "summary": "[Janones reage a críticas em meio a racha no PT por ajuste fiscal - Gazeta do Povo](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR1A...",
-    "file": "data/editions/fatos_da_regiao_2026-11-18_130231.html",
+    "time": "19:57",
+    "summary": "Alta expressiva do dólar e impacto no orçamento: O dólar disparou e fechou cotado a R$ 5,86, acumulando uma alta de quase 15% desde a vitóri...",
+    "file": "data/editions/fatos_da_regiao_2026-11-18_195705.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
@@ -79,8 +63,8 @@
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-11-18",
-    "time": "08:31",
-    "summary": "[Justiça garante teletrabalho integral a pai de autista]: A 1ª Turma do Tribunal Regional do Trabalho manteve decisão que assegura a um trab...",
+    "time": "17:33",
+    "summary": "Escola particular sob investigação em Palmas por cobrar taxa de apoio: O Ministério Público e órgãos competentes investigam uma instituição ...",
     "file": "data/editions/noticias_autismo_2026-11-18.html",
     "sources": [
       "Canal Autismo",
@@ -90,14 +74,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-18_083119",
+    "id": "fatos_da_regiao_2026-11-18_162348",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-18",
-    "time": "08:31",
-    "summary": "Alerta Máximo para Temporais e Feriadão nas Rodovias: O Inmet colocou 118 municípios paranaenses em área de perigo devido a temporais que já...",
-    "file": "data/editions/fatos_da_regiao_2026-11-18_083119.html",
+    "time": "16:23",
+    "summary": "Transição e Segurança Institucional: O governador eleito do Paraná, Sergio Moro (PL), anunciou Carlos Fernando dos Santos Lima, ex-integrant...",
+    "file": "data/editions/fatos_da_regiao_2026-11-18_162348.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
