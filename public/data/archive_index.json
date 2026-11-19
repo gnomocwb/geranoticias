@@ -5,8 +5,8 @@
     "type_label": "🧩 Notícias Autismo (09h)",
     "title": "Notícias Autismo Brasil — Edição Diária (09h)",
     "date": "2026-11-19",
-    "time": "08:00",
-    "summary": "[TJDFT e Debates Jurídicos] Reconhecimento do TEA na Concorrência de Votas para PCD em Concursos Públicos: Decisões e debates recentes refor...",
+    "time": "17:39",
+    "summary": "[Estudo aponta que até 56,9% dos conteúdos sobre autismo e TDAH nas redes têm desinformação]: Pesquisa recente divulgada na mídia alerta que...",
     "file": "data/editions/noticias_autismo_2026-11-19.html",
     "sources": [
       "Canal Autismo",
@@ -16,14 +16,14 @@
     ]
   },
   {
-    "id": "noticias_brasil_2026-11-19_080032",
+    "id": "noticias_brasil_2026-11-19_163010",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-11-19",
-    "time": "08:00",
-    "summary": "[IPO Histórico da Anthropic]: A criadora do modelo de IA Claude estreou na Nasdaq com a maior Oferta Pública Inicial (IPO) da história da bo...",
-    "file": "data/editions/noticias_brasil_2026-11-19_080032.html",
+    "time": "16:30",
+    "summary": "Cúpula Trump-Xi-Putin na China abre impasse geopolítico com a Europa: Após um encontro tripartite histórico em Shenzhen focado em segurança ...",
+    "file": "data/editions/noticias_brasil_2026-11-19_163010.html",
     "sources": [
       "G1",
       "UOL",
@@ -34,14 +34,14 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-19_080020",
+    "id": "fatos_da_regiao_2026-11-19_162817",
     "type": "regional",
-    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-19",
-    "time": "08:00",
-    "summary": "Confronto em São José dos Pinhais durante operação do Gaeco: Uma operação conjunta resultou em intensa troca de tiros e na morte de um homem...",
-    "file": "data/editions/fatos_da_regiao_2026-11-19_080020.html",
+    "time": "16:28",
+    "summary": "Ajuste Fiscal e Votação no Senado: O projeto de ajuste fiscal do Governo Federal foi aprovado pelo Senado nesta quarta-feira (18), com 69 vo...",
+    "file": "data/editions/fatos_da_regiao_2026-11-19_162817.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
