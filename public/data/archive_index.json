@@ -58,6 +58,60 @@
     ]
   },
   {
+    "id": "noticias_autismo_2026-11-18_190058",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-18",
+    "time": "19:00",
+    "summary": "[Justiça determina que Hapvida garanta terapias sem restrições na Paraíba](https://news.google.com/rss/articles/CBMikwJBVV95cUxOcVVNeXgwajZG...",
+    "file": "data/editions/noticias_autismo_2026-11-18_190058.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-18_190037",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-18",
+    "time": "19:00",
+    "summary": "[PF investiga vazamento de relatórios sobre ministros do STF]: O diretor-geral da Polícia Federal, Andrei Rodrigues, confirmou durante audiê...",
+    "file": "data/editions/noticias_brasil_2026-11-18_190037.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-18_190025",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-18",
+    "time": "19:00",
+    "summary": "Recursos extras para a temporada de verão: O Governo do Paraná repassou R$ 9,9 milhões para 16 municípios litorâneos e com balneários reforç...",
+    "file": "data/editions/fatos_da_regiao_2026-11-18_190025.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-18",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -82,6 +136,46 @@
     "time": "16:23",
     "summary": "Transição e Segurança Institucional: O governador eleito do Paraná, Sergio Moro (PL), anunciou Carlos Fernando dos Santos Lima, ex-integrant...",
     "file": "data/editions/fatos_da_regiao_2026-11-18_162348.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-18_130231",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-18",
+    "time": "13:02",
+    "summary": "[Janones reage a críticas em meio a racha no PT por ajuste fiscal - Gazeta do Povo](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR1A...",
+    "file": "data/editions/fatos_da_regiao_2026-11-18_130231.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-18_083119",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-18",
+    "time": "08:31",
+    "summary": "Alerta Máximo para Temporais e Feriadão nas Rodovias: O Inmet colocou 118 municípios paranaenses em área de perigo devido a temporais que já...",
+    "file": "data/editions/fatos_da_regiao_2026-11-18_083119.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
