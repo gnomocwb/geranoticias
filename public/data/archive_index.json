@@ -54,6 +54,44 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-11-19_080032",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-19",
+    "time": "08:00",
+    "summary": "[IPO Histórico da Anthropic]: A criadora do modelo de IA Claude estreou na Nasdaq com a maior Oferta Pública Inicial (IPO) da história da bo...",
+    "file": "data/editions/noticias_brasil_2026-11-19_080032.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-19_080020",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-19",
+    "time": "08:00",
+    "summary": "Confronto em São José dos Pinhais durante operação do Gaeco: Uma operação conjunta resultou em intensa troca de tiros e na morte de um homem...",
+    "file": "data/editions/fatos_da_regiao_2026-11-19_080020.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-11-19",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
