@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2026-11-19_190040",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-19",
+    "time": "19:00",
+    "summary": "[Estudo aponta desinformação massiva sobre autismo e TDAH nas redes sociais]: Uma nova pesquisa revelou que até 56,9% dos conteúdos circulan...",
+    "file": "data/editions/noticias_autismo_2026-11-19_190040.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-19_190032",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-19",
+    "time": "19:00",
+    "summary": "[STF Arquiva Relatórios do Caso Master]: O presidente do STF, Edson Fachin, recebeu dez relatórios sobre ministros citados no material do Ba...",
+    "file": "data/editions/noticias_brasil_2026-11-19_190032.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-19_190022",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-19",
+    "time": "19:00",
+    "summary": "iFood e Banco do Brasil confirmam vazamento de dados: Grandes corporações relataram exposições de informações cadastrais de clientes, entreg...",
+    "file": "data/editions/fatos_da_regiao_2026-11-19_190022.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-19",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +67,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-19_163010",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-11-19",
-    "time": "16:30",
-    "summary": "Cúpula Trump-Xi-Putin na China abre impasse geopolítico com a Europa: Após um encontro tripartite histórico em Shenzhen focado em segurança ...",
-    "file": "data/editions/noticias_brasil_2026-11-19_163010.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -51,24 +87,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-19_080032",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-19",
-    "time": "08:00",
-    "summary": "[IPO Histórico da Anthropic]: A criadora do modelo de IA Claude estreou na Nasdaq com a maior Oferta Pública Inicial (IPO) da história da bo...",
-    "file": "data/editions/noticias_brasil_2026-11-19_080032.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
