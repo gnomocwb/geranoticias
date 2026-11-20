@@ -1,5 +1,21 @@
 [
   {
+    "id": "noticias_autismo_2026-11-20",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-20",
+    "time": "06:39",
+    "summary": "[Empresa deve garantir teletrabalho integral a pai de criança com autismo, decide Justiça - CSB Central dos Sindicatos Brasileiros](https://...",
+    "file": "data/editions/noticias_autismo_2026-11-20.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "noticias_brasil_2026-11-20",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
@@ -46,6 +62,60 @@
     "time": "20:02",
     "summary": "Supremo Tribunal Federal pauta julgamento da Lei da Dosimetria: Após forte pressão vinda do Congresso Nacional, o ministro Alexandre de Mora...",
     "file": "data/editions/fatos_da_regiao_2026-11-19_200259.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-19_190040",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-19",
+    "time": "19:00",
+    "summary": "[Estudo aponta desinformação massiva sobre autismo e TDAH nas redes sociais]: Uma nova pesquisa revelou que até 56,9% dos conteúdos circulan...",
+    "file": "data/editions/noticias_autismo_2026-11-19_190040.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-19_190032",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-19",
+    "time": "19:00",
+    "summary": "[STF Arquiva Relatórios do Caso Master]: O presidente do STF, Edson Fachin, recebeu dez relatórios sobre ministros citados no material do Ba...",
+    "file": "data/editions/noticias_brasil_2026-11-19_190032.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-19_190022",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-19",
+    "time": "19:00",
+    "summary": "iFood e Banco do Brasil confirmam vazamento de dados: Grandes corporações relataram exposições de informações cadastrais de clientes, entreg...",
+    "file": "data/editions/fatos_da_regiao_2026-11-19_190022.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
