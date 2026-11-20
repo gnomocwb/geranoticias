@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2026-11-20_081123",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-20",
+    "time": "08:11",
+    "summary": "[TJMS proíbe limitação de terapias por planos de saúde para crianças autistas]: O Tribunal de Justiça de Mato Grosso do Sul (TJMS) emitiu de...",
+    "file": "data/editions/noticias_autismo_2026-11-20_081123.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-20_081109",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-20",
+    "time": "08:11",
+    "summary": "[Polônia denuncia violação e investiga queda de míssil russo]: O governo polonês condenou o que classificou como \"provocação\" após registrar...",
+    "file": "data/editions/noticias_brasil_2026-11-20_081109.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-20_081100",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-20",
+    "time": "08:11",
+    "summary": "Acidente grave bloqueia BR-376 e gera filas quilométricas: Um grave acidente na rodovia exigiu o bloqueio total do tráfego sentido Santa Cat...",
+    "file": "data/editions/fatos_da_regiao_2026-11-20_081100.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-20",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +67,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-20",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-20",
-    "time": "00:23",
-    "summary": "[Trama Golpista] STF pauta Lei da Dosimetria para dezembro: O ministro Alexandre de Moraes liberou para julgamento no plenário virtual, entr...",
-    "file": "data/editions/noticias_brasil_2026-11-20.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -87,24 +123,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-19_190032",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-19",
-    "time": "19:00",
-    "summary": "[STF Arquiva Relatórios do Caso Master]: O presidente do STF, Edson Fachin, recebeu dez relatórios sobre ministros citados no material do Ba...",
-    "file": "data/editions/noticias_brasil_2026-11-19_190032.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
