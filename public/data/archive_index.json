@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2026-11-20_190034",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-20",
+    "time": "19:00",
+    "summary": "[Entendimento Jurídico Consolidado] Autistas têm direito a concorrer em vagas reservadas para pessoas com deficiência em concursos públicos:...",
+    "file": "data/editions/noticias_autismo_2026-11-20_190034.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-20_190026",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-20",
+    "time": "19:00",
+    "summary": "[Mísseis russos violam espaço aéreo da Polônia]: Em meio a um dos ataques mais violentos da Rússia na Ucrânia, o governo polonês informou qu...",
+    "file": "data/editions/noticias_brasil_2026-11-20_190026.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-20_190018",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-20",
+    "time": "19:00",
+    "summary": "Alerta vermelho e temporais severos no Paraná e Litoral: Curitiba, a Região Metropolitana e o litoral paranaense foram atingidos por tempora...",
+    "file": "data/editions/fatos_da_regiao_2026-11-20_190018.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-20",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +67,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-20_160503",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-11-20",
-    "time": "16:05",
-    "summary": "[Nvidia e Anthropic derrubam o Nasdaq]: As ações da Nvidia encaminham a pior sequência de quedas semanais desde 2008, com recuo superior a 7...",
-    "file": "data/editions/noticias_brasil_2026-11-20_160503.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -67,24 +103,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-20_131743",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-11-20",
-    "time": "13:17",
-    "summary": "Pílula contra câncer de pâncreas apresenta resultados inéditos em ensaios clínicos: Médicos e cientistas classificam o medicamento daraxonra...",
-    "file": "data/editions/noticias_brasil_2026-11-20_131743.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
