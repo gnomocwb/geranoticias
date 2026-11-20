@@ -1,45 +1,13 @@
 [
   {
-    "id": "noticias_autismo_2026-11-20",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-11-20",
-    "time": "06:39",
-    "summary": "[Empresa deve garantir teletrabalho integral a pai de criança com autismo, decide Justiça - CSB Central dos Sindicatos Brasileiros](https://...",
-    "file": "data/editions/noticias_autismo_2026-11-20.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_autismo_2026-11-19_190040",
-    "type": "autismo",
-    "type_label": "🧩 Notícias Autismo (09h)",
-    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
-    "date": "2026-11-19",
-    "time": "19:00",
-    "summary": "[Estudo aponta desinformação massiva sobre autismo e TDAH nas redes sociais]: Uma nova pesquisa revelou que até 56,9% dos conteúdos circulan...",
-    "file": "data/editions/noticias_autismo_2026-11-19_190040.html",
-    "sources": [
-      "Canal Autismo",
-      "Revista Autismo",
-      "Google News Brasil",
-      "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-19_190032",
+    "id": "noticias_brasil_2026-11-20",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-19",
-    "time": "19:00",
-    "summary": "[STF Arquiva Relatórios do Caso Master]: O presidente do STF, Edson Fachin, recebeu dez relatórios sobre ministros citados no material do Ba...",
-    "file": "data/editions/noticias_brasil_2026-11-19_190032.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-20",
+    "time": "00:23",
+    "summary": "[Trama Golpista] STF pauta Lei da Dosimetria para dezembro: O ministro Alexandre de Moraes liberou para julgamento no plenário virtual, entr...",
+    "file": "data/editions/noticias_brasil_2026-11-20.html",
     "sources": [
       "G1",
       "UOL",
@@ -50,14 +18,34 @@
     ]
   },
   {
-    "id": "fatos_da_regiao_2026-11-19_190022",
+    "id": "fatos_da_regiao_2026-11-20",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-20",
+    "time": "00:23",
+    "summary": "Apreensão de Tonelada de Maconha em Carga de Milho: Uma operação da Delegacia da Receita Federal de Ponta Grossa reteve cerca de uma tonelad...",
+    "file": "data/editions/fatos_da_regiao_2026-11-20.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-19_200259",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
     "title": "Fatos da Região — Curitiba & Paraná",
     "date": "2026-11-19",
-    "time": "19:00",
-    "summary": "iFood e Banco do Brasil confirmam vazamento de dados: Grandes corporações relataram exposições de informações cadastrais de clientes, entreg...",
-    "file": "data/editions/fatos_da_regiao_2026-11-19_190022.html",
+    "time": "20:02",
+    "summary": "Supremo Tribunal Federal pauta julgamento da Lei da Dosimetria: Após forte pressão vinda do Congresso Nacional, o ministro Alexandre de Mora...",
+    "file": "data/editions/fatos_da_regiao_2026-11-19_200259.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
