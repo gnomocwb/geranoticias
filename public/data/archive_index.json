@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2026-11-20_131852",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-20",
+    "time": "13:18",
+    "summary": "[Gerente da Casa do Autista assina capítulo de livro sobre autismo e participa de lançamento em São Paulo - Correio dos Municípios](https://...",
+    "file": "data/editions/noticias_autismo_2026-11-20_131852.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2026-11-20_131743",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-11-20",
+    "time": "13:17",
+    "summary": "Pílula contra câncer de pâncreas apresenta resultados inéditos em ensaios clínicos: Médicos e cientistas classificam o medicamento daraxonra...",
+    "file": "data/editions/noticias_brasil_2026-11-20_131743.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-20_131510",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-20",
+    "time": "13:15",
+    "summary": "Alerta laranja para temporais severos atinge os 399 municípios do Paraná: A Defesa Civil e institutos meteorológicos emitiram aviso de risco...",
+    "file": "data/editions/fatos_da_regiao_2026-11-20_131510.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-20_081123",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +67,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-20_081109",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-20",
-    "time": "08:11",
-    "summary": "[Polônia denuncia violação e investiga queda de míssil russo]: O governo polonês condenou o que classificou como \"provocação\" após registrar...",
-    "file": "data/editions/noticias_brasil_2026-11-20_081109.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -90,24 +126,6 @@
     ]
   },
   {
-    "id": "noticias_brasil_2026-11-20",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-11-20",
-    "time": "00:23",
-    "summary": "[Trama Golpista] STF pauta Lei da Dosimetria para dezembro: O ministro Alexandre de Moraes liberou para julgamento no plenário virtual, entr...",
-    "file": "data/editions/noticias_brasil_2026-11-20.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
-    ]
-  },
-  {
     "id": "fatos_da_regiao_2026-11-19_200259",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
@@ -161,24 +179,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-19_190032",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-19",
-    "time": "19:00",
-    "summary": "[STF Arquiva Relatórios do Caso Master]: O presidente do STF, Edson Fachin, recebeu dez relatórios sobre ministros citados no material do Ba...",
-    "file": "data/editions/noticias_brasil_2026-11-19_190032.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
