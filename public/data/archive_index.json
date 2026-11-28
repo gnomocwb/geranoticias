@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-11-28_192959",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-28",
+    "time": "19:29",
+    "summary": "Palmeiras é Tetracampeão da Libertadores: O clube paulista venceu o Estudiantes e voltou ao topo do continente após cinco anos, garantindo o...",
+    "file": "data/editions/noticias_brasil_2026-11-28_192959.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-28_192940",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-28",
+    "time": "19:29",
+    "summary": "Crise de abastecimento no Hauer completa mais de 50 horas sem água: Moradores e comerciantes do bairro Hauer, em Curitiba, enfrentam caixas-...",
+    "file": "data/editions/fatos_da_regiao_2026-11-28_192940.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-28",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-28_155322",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-11-28",
-    "time": "15:53",
-    "summary": "[Operação 'A Tropa'] Jogadores de futebol são presos por ligação com facções e armas pesadas: A Polícia Civil do Espírito Santo divulgou ima...",
-    "file": "data/editions/noticias_brasil_2026-11-28_155322.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
