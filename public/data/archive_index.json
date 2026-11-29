@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-11-28_192959",
+    "id": "noticias_brasil_2026-11-29",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-28",
-    "time": "19:29",
-    "summary": "Palmeiras é Tetracampeão da Libertadores: O clube paulista venceu o Estudiantes e voltou ao topo do continente após cinco anos, garantindo o...",
-    "file": "data/editions/noticias_brasil_2026-11-28_192959.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-29",
+    "time": "00:03",
+    "summary": "Prisão de Augusto Lima (ex-sócio do Banco Master) pela PF: A Polícia Federal prendeu o empresário em Brasília no âmbito de uma nova fase da ...",
+    "file": "data/editions/noticias_brasil_2026-11-29.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-29",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-29",
+    "time": "00:03",
+    "summary": "Crise de abastecimento de água afeta moradores e comércios no Hauer: Moradores e comerciantes do bairro Hauer, em Curitiba, enfrentam mais d...",
+    "file": "data/editions/fatos_da_regiao_2026-11-29.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
