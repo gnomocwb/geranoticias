@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-11-29_194043",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-11-29",
+    "time": "19:40",
+    "summary": "[Eleições na Espanha] Fim da era Sánchez com vitória da direita e risco histórico da extrema direita: O Partido Popular (PP), de centro-dire...",
+    "file": "data/editions/noticias_brasil_2026-11-29_194043.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-29_194034",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-29",
+    "time": "19:40",
+    "summary": "Curitiba e Região Metropolitana contam com mais de 7 mil vagas de emprego disponíveis: Agências de emprego da capital e cidades vizinhas abr...",
+    "file": "data/editions/fatos_da_regiao_2026-11-29_194034.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-29",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-29_161240",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-11-29",
-    "time": "16:12",
-    "summary": "Eleições Gerais na Espanha com Comparecimento Recorde: O pleito legislativo antecipado convocado por Pedro Sánchez registra alta histórica —...",
-    "file": "data/editions/noticias_brasil_2026-11-29_161240.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
