@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-11-29_194043",
+    "id": "noticias_brasil_2026-11-30",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-29",
-    "time": "19:40",
-    "summary": "[Eleições na Espanha] Fim da era Sánchez com vitória da direita e risco histórico da extrema direita: O Partido Popular (PP), de centro-dire...",
-    "file": "data/editions/noticias_brasil_2026-11-29_194043.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-11-30",
+    "time": "00:28",
+    "summary": "Direita vence eleições na Espanha, mas depende da ultradireita: O Partido Popular (PP), liderado por Alberto Núñez Feijóo, venceu as eleiçõe...",
+    "file": "data/editions/noticias_brasil_2026-11-30.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-30",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-30",
+    "time": "00:28",
+    "summary": "Acidente em competição off-road deixa feridos em Maringá: Um carro de competição perdeu o controle e atingiu a arquibancada durante uma prov...",
+    "file": "data/editions/fatos_da_regiao_2026-11-30.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
