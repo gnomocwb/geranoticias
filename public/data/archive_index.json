@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-01",
+    "id": "noticias_brasil_2026-12-01_075803",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
     "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
     "date": "2026-12-01",
-    "time": "03:52",
-    "summary": "Estônia fecha fronteira com a Rússia após acusações de sabotagem: A Estônia determinou o fechamento por tempo indeterminado de suas cinco pa...",
-    "file": "data/editions/noticias_brasil_2026-12-01.html",
+    "time": "07:58",
+    "summary": "[Israel acusado de crimes de guerra]: Investigação da ONU aponta que Israel cometeu crimes de guerra, incluindo homicídio e transferência fo...",
+    "file": "data/editions/noticias_brasil_2026-12-01_075803.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-01_075746",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-01",
+    "time": "07:57",
+    "summary": "Feminicídio seguido de tentativa de suicídio no Xaxim: Uma mulher de 30 anos, identificada como Jhenifer, foi morta a tiros na cabeça pelo p...",
+    "file": "data/editions/fatos_da_regiao_2026-12-01_075746.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
