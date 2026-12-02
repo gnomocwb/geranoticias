@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-02_105231",
+    "id": "noticias_brasil_2026-12-02_142848",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-12-02",
-    "time": "10:52",
-    "summary": "Governo negocia \"porteira fechada\" e oferece dois ministérios por partido do Centrão: Em busca de assegurar base sólida no Congresso para o ...",
-    "file": "data/editions/noticias_brasil_2026-12-02_105231.html",
+    "time": "14:28",
+    "summary": "[GCM de SP usa spray de pimenta contra Padre Júlio Lancellotti]: A Guarda Civil Metropolitana (GCM) de São Paulo foi filmada utilizando spra...",
+    "file": "data/editions/noticias_brasil_2026-12-02_142848.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-02_142838",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-02",
+    "time": "14:28",
+    "summary": "Três rodovias do Paraná terão novas tarifas de pedágio a partir desta sexta-feira: Motoristas que circulam pelo estado devem se preparar par...",
+    "file": "data/editions/fatos_da_regiao_2026-12-02_142838.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
