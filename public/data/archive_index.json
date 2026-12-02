@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-12-02_105231",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-12-02",
+    "time": "10:52",
+    "summary": "Governo negocia \"porteira fechada\" e oferece dois ministérios por partido do Centrão: Em busca de assegurar base sólida no Congresso para o ...",
+    "file": "data/editions/noticias_brasil_2026-12-02_105231.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-02_105222",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-02",
+    "time": "10:52",
+    "summary": "Tribunal de Justiça mantém multa milionária a pais que recusaram vacina contra Covid: O TJPR manteve, por unanimidade, a condenação de uma f...",
+    "file": "data/editions/fatos_da_regiao_2026-12-02_105222.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-02",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-02",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-12-02",
-    "time": "05:55",
-    "summary": "[Luto Global] Morre aos 96 anos Warren Buffett, o \"Oráculo de Omaha\": O lendário investidor e magnata da Berkshire Hathaway faleceu \"em paz\"...",
-    "file": "data/editions/noticias_brasil_2026-12-02.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
