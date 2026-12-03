@@ -1,5 +1,21 @@
 [
   {
+    "id": "noticias_autismo_2026-12-03",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-03",
+    "time": "12:05",
+    "summary": "[Defensoria Pública garante limite de coparticipação em tratamentos de TEA em Alagoas]: A Defensoria Pública do Estado de Alagoas garantiu j...",
+    "file": "data/editions/noticias_autismo_2026-12-03.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "noticias_brasil_2026-12-03",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
