@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-12-03_150934",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-12-03",
+    "time": "15:09",
+    "summary": "STF: Fachin cobra aprofundamento de relatórios sobre menções a ministros: O presidente do STF, Edson Fachin, determinou que a Polícia Federa...",
+    "file": "data/editions/noticias_brasil_2026-12-03_150934.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-03_150920",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-03",
+    "time": "15:09",
+    "summary": "Congresso promulga PEC da Segurança Pública: Em sessão solene nesta quinta-feira (3), o Congresso Nacional promulgou a Proposta de Emenda à ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-03_150920.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-03",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-03",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-12-03",
-    "time": "10:19",
-    "summary": "[Congresso promulga PEC da Segurança Pública]: O Congresso Nacional promulga nesta quinta-feira (3) a PEC da Segurança Pública em cerimônia ...",
-    "file": "data/editions/noticias_brasil_2026-12-03.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
