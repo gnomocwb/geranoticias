@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-04",
+    "id": "noticias_brasil_2026-12-04_164400",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-12-04",
-    "time": "08:04",
-    "summary": "Governo cria Ministério da Segurança Pública e transfere Abin para a Justiça: O presidente Luiz Inácio Lula da Silva publicou medida provisó...",
-    "file": "data/editions/noticias_brasil_2026-12-04.html",
+    "time": "16:44",
+    "summary": "Christine Lagarde é eleita presidente do Fórum Econômico Mundial: O conselho da entidade aprovou por unanimidade a indicação da atual presid...",
+    "file": "data/editions/noticias_brasil_2026-12-04_164400.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-04_164249",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-04",
+    "time": "16:42",
+    "summary": "Curitiba é a 3ª capital com menor pobreza do Brasil e vira modelo urbano em Nova York: Levantamento da Síntese de Indicadores Sociais do IBG...",
+    "file": "data/editions/fatos_da_regiao_2026-12-04_164249.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
