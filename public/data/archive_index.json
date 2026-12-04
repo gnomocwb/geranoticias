@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-12-04_201529",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-12-04",
+    "time": "20:15",
+    "summary": "Martelo do Mercosul quebrado e atritos regionais: Durante o encerramento da cúpula do bloco em Montevidéu, o presidente argentino Javier Mil...",
+    "file": "data/editions/noticias_brasil_2026-12-04_201529.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-04_201518",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-04",
+    "time": "20:15",
+    "summary": "Paraná dispara em ranking nacional do ensino superior: O estado registrou um salto expressivo e subiu da 8ª para a 2ª posição no ranking nac...",
+    "file": "data/editions/fatos_da_regiao_2026-12-04_201518.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-04",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-04_164400",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-12-04",
-    "time": "16:44",
-    "summary": "Christine Lagarde é eleita presidente do Fórum Econômico Mundial: O conselho da entidade aprovou por unanimidade a indicação da atual presid...",
-    "file": "data/editions/noticias_brasil_2026-12-04_164400.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
