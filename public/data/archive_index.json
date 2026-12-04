@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-03_183507",
+    "id": "noticias_brasil_2026-12-04",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-03",
-    "time": "18:35",
-    "summary": "[Câmara aprova regulação econômica das big techs]: A Câmara dos Deputados aprovou um projeto de lei que estabelece regras de concorrência pa...",
-    "file": "data/editions/noticias_brasil_2026-12-03_183507.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-12-04",
+    "time": "08:04",
+    "summary": "Governo cria Ministério da Segurança Pública e transfere Abin para a Justiça: O presidente Luiz Inácio Lula da Silva publicou medida provisó...",
+    "file": "data/editions/noticias_brasil_2026-12-04.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-04",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-04",
+    "time": "08:04",
+    "summary": "IPVA mais barato amplia frota pagante, mas arrecadação do Paraná recua R$ 2,1 bilhões: A redução da alíquota do imposto de 3,5% para 1,9% no...",
+    "file": "data/editions/fatos_da_regiao_2026-12-04.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
