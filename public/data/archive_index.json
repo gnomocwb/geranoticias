@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-12-05_194257",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-12-05",
+    "time": "19:42",
+    "summary": "Lula passa por cirurgias em SP e remove lesão no braço: O presidente Luiz Inácio Lula da Silva foi submetido a procedimentos no Hospital Sír...",
+    "file": "data/editions/noticias_brasil_2026-12-05_194257.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-05_194244",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-05",
+    "time": "19:42",
+    "summary": "Queda histórica na pobreza no Paraná contrasta com alta da extrema pobreza em Curitiba: Dados recentes indicam que o estado registrou uma re...",
+    "file": "data/editions/fatos_da_regiao_2026-12-05_194244.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-05",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-05_161426",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-12-05",
-    "time": "16:14",
-    "summary": "Crise na Criptografia Global após Alerta da NSA: Google, Mozilla e autoridades de segurança (como a agência de cibersegurança da Itália) anu...",
-    "file": "data/editions/noticias_brasil_2026-12-05_161426.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
