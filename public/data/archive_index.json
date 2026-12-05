@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-04_201529",
+    "id": "noticias_brasil_2026-12-05",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-04",
-    "time": "20:15",
-    "summary": "Martelo do Mercosul quebrado e atritos regionais: Durante o encerramento da cúpula do bloco em Montevidéu, o presidente argentino Javier Mil...",
-    "file": "data/editions/noticias_brasil_2026-12-04_201529.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-12-05",
+    "time": "00:40",
+    "summary": "STF avança para manter Lei da Dosimetria com potencial de reduzir pena de Bolsonaro: O Supremo Tribunal Federal já soma cinco votos a favor ...",
+    "file": "data/editions/noticias_brasil_2026-12-05.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-05",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-05",
+    "time": "00:39",
+    "summary": "Porto de Paranaguá registra salto de 53% na movimentação de cargas de outros estados em uma década: A Unidade da Receita Federal no litoral ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-05.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
