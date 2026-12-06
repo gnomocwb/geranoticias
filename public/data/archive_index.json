@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-06",
+    "id": "noticias_brasil_2026-12-06_161531",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-12-06",
-    "time": "00:17",
-    "summary": "Execução militar histórica por fuzilamento nos EUA: O ex-major Nidal Hasan foi executado por fuzilamento na base militar de Fort Hood (Texas...",
-    "file": "data/editions/noticias_brasil_2026-12-06.html",
+    "time": "16:15",
+    "summary": "Lula cobra a Fazenda para reforçar Segurança Pública e critica vizinhos: O presidente Luiz Inácio Lula da Silva afirmou que a equipe econômi...",
+    "file": "data/editions/noticias_brasil_2026-12-06_161531.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-06_161520",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-06",
+    "time": "16:15",
+    "summary": "[Procons Notificam Copel por Quedas de Energia]: Órgãos de defesa do consumidor de Londrina e de mais de 50 cidades paranaenses notificaram ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-06_161520.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
