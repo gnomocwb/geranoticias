@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-12-08",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-12-08",
+    "time": "02:00",
+    "summary": "Novo Pacote de Ajuste Fiscal do Governo Lula: O governo apresentou um ambicioso pacote econômico com impacto projetado de R$ 645,9 bilhões a...",
+    "file": "data/editions/noticias_brasil_2026-12-08.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-08",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-08",
+    "time": "02:00",
+    "summary": "Novo Ajuste Fiscal e Impacto no Bolso do Paranaense: O governo federal anunciou um novo pacote fiscal que tenta taxar títulos incentivados (...",
+    "file": "data/editions/fatos_da_regiao_2026-12-08.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-07",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-07_212854",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-07",
-    "time": "21:28",
-    "summary": "Governo Anuncia Pacote de Ajuste Fiscal de R$ 100 Bilhões para 2027: A equipe econômica apresentou um conjunto de medidas divididas entre PE...",
-    "file": "data/editions/noticias_brasil_2026-12-07_212854.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
