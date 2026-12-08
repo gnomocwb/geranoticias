@@ -1,5 +1,21 @@
 [
   {
+    "id": "noticias_autismo_2026-12-07",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-07",
+    "time": "23:03",
+    "summary": "Escola Particular é Denunciada por Condicionar Bolsa de Mérito ao Diagnóstico de Autismo: Uma instituição particular de ensino em Pirassunun...",
+    "file": "data/editions/noticias_autismo_2026-12-07.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "noticias_brasil_2026-12-07_212854",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
