@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-08",
+    "id": "noticias_brasil_2026-12-08_044929",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
     "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
     "date": "2026-12-08",
-    "time": "02:00",
-    "summary": "Novo Pacote de Ajuste Fiscal do Governo Lula: O governo apresentou um ambicioso pacote econômico com impacto projetado de R$ 645,9 bilhões a...",
-    "file": "data/editions/noticias_brasil_2026-12-08.html",
+    "time": "04:49",
+    "summary": "The New York Times processa império de Elon Musk por uso de dados no Grok: O jornal norte-americano ingressou com uma ação judicial acusando...",
+    "file": "data/editions/noticias_brasil_2026-12-08_044929.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-08_044439",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-08",
+    "time": "04:44",
+    "summary": "Cesta de Natal mais cara e impactos econômicos: O custo da cesta de Natal no Paraná registra sua maior alta dos últimos três anos, com o Índ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-08_044439.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
