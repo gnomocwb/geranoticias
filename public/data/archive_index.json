@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-07",
+    "id": "noticias_brasil_2026-12-07_212854",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-12-07",
-    "time": "00:33",
-    "summary": "Renúncia inesperada em Alagoas: O governador Paulo Dantas deixou o cargo neste domingo (6), a apenas um mês do término de seu mandato. O pre...",
-    "file": "data/editions/noticias_brasil_2026-12-07.html",
+    "time": "21:28",
+    "summary": "Governo Anuncia Pacote de Ajuste Fiscal de R$ 100 Bilhões para 2027: A equipe econômica apresentou um conjunto de medidas divididas entre PE...",
+    "file": "data/editions/noticias_brasil_2026-12-07_212854.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-07_212843",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-07",
+    "time": "21:28",
+    "summary": "Impacto do Pacote Fiscal na Economia: O dólar comercial encerrou esta segunda-feira (7) cotado a R$ 5,69, registrando queda de 0,24% após o ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-07_212843.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
