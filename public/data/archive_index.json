@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-12-08_225121",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-12-08",
+    "time": "22:51",
+    "summary": "Ataque com míssil atinge a Kingdom Centre Tower na Arábia Saudita: Um míssil atingiu o icônico arranha-céu em Riade na madrugada de quarta-f...",
+    "file": "data/editions/noticias_brasil_2026-12-08_225121.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-08_225113",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-08",
+    "time": "22:51",
+    "summary": "Alep aprova Reforma Administrativa para a gestão Moro: A Assembleia Legislativa do Paraná aprovou o projeto que reorganiza a estrutura do Ex...",
+    "file": "data/editions/fatos_da_regiao_2026-12-08_225113.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-08",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-08_192118",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-08",
-    "time": "19:21",
-    "summary": "Acordo sobre corte de emendas parlamentares: Governo e Congresso fecharam acordo para reduzir o corte nas emendas de R$ 17 bilhões para cerc...",
-    "file": "data/editions/noticias_brasil_2026-12-08_192118.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
