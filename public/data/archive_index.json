@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-09",
+    "id": "noticias_brasil_2026-12-09_222754",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-12-09",
-    "time": "03:47",
-    "summary": "[EUA Preveem Novas Restrições à China em Chips de IA]: Após o caso envolvendo a Nvidia, o governo dos Estados Unidos prepara novas barreiras...",
-    "file": "data/editions/noticias_brasil_2026-12-09.html",
+    "time": "22:27",
+    "summary": "Câmara aprova texto-base do pacote de ajuste fiscal com taxação de big techs e vapes: A Câmara dos Deputados aprovou, por 361 votos a 122, o...",
+    "file": "data/editions/noticias_brasil_2026-12-09_222754.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-09_222747",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-09",
+    "time": "22:27",
+    "summary": "Aprovada por unanimidade a PEC das Polícias Municipais na Alep: A Assembleia Legislativa do Paraná aprovou por unanimidade a Proposta de Eme...",
+    "file": "data/editions/fatos_da_regiao_2026-12-09_222747.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
