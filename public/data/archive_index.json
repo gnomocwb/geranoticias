@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-10_072742",
+    "id": "noticias_brasil_2026-12-11",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
     "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-12-10",
-    "time": "07:27",
-    "summary": "Impasse no Senado e avanço na Câmara marcam articulação do pacote fiscal: O Senado adiou na madrugada desta quinta-feira a votação da PEC do...",
-    "file": "data/editions/noticias_brasil_2026-12-10_072742.html",
+    "date": "2026-12-11",
+    "time": "01:21",
+    "summary": "Congresso avança e conclui votações do pacote de ajuste fiscal: A Câmara e o Senado aprovaram os textos-base do pacote de ajuste fiscal envi...",
+    "file": "data/editions/noticias_brasil_2026-12-11.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-11",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-11",
+    "time": "01:21",
+    "summary": "Impacto Fiscal e Bolsas em Queda: A aprovação do pacote fiscal e de alterações tributárias no Congresso repercutiu fortemente nos mercados. ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-11.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
