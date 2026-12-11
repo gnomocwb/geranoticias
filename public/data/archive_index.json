@@ -1,5 +1,21 @@
 [
   {
+    "id": "noticias_autismo_2026-12-11",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-11",
+    "time": "02:53",
+    "summary": "MPF investiga Aeroporto de Manaus por ausência de sala multissensorial: O Ministério Público Federal instaurou procedimento para apurar a fa...",
+    "file": "data/editions/noticias_autismo_2026-12-11.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "noticias_brasil_2026-12-11",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
