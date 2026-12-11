@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-12-11_050508",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-12-11",
+    "time": "05:05",
+    "summary": "Avanço do Ajuste Fiscal e Taxação das Big Techs no Congresso: O Senado aprovou o projeto de lei (PL) do pacote de ajuste fiscal do governo, ...",
+    "file": "data/editions/noticias_brasil_2026-12-11_050508.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-11_050444",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-11",
+    "time": "05:04",
+    "summary": "Gasolina no Paraná é a mais cara do Sul e apresenta variação superior a R$ 1 por litro: Levantamento aponta que o Paraná lidera os preços do...",
+    "file": "data/editions/fatos_da_regiao_2026-12-11_050444.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-11",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-11",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-12-11",
-    "time": "01:21",
-    "summary": "Congresso avança e conclui votações do pacote de ajuste fiscal: A Câmara e o Senado aprovaram os textos-base do pacote de ajuste fiscal envi...",
-    "file": "data/editions/noticias_brasil_2026-12-11.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
