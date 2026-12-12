@@ -1,5 +1,21 @@
 [
   {
+    "id": "noticias_autismo_2026-12-12",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-12",
+    "time": "02:54",
+    "summary": "[Alerta sobre Desinformação] TikTok: 73% dos vídeos informativos sobre autismo contêm desinformação: Estudo recente apontou que quase três q...",
+    "file": "data/editions/noticias_autismo_2026-12-12.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "noticias_brasil_2026-12-12",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
