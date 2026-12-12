@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-12_051309",
+    "id": "noticias_brasil_2026-12-12_085218",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
     "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
     "date": "2026-12-12",
-    "time": "05:13",
-    "summary": "[Sérvia] Explosão em complexo industrial deixa centenas de feridos: Uma forte explosão atingiu um complexo industrial na cidade de Baric, pr...",
-    "file": "data/editions/noticias_brasil_2026-12-12_051309.html",
+    "time": "08:52",
+    "summary": "[Sérvia: Explosão em Fábrica de Defesa Deixa Centenas de Feridos]: Uma forte explosão em um complexo industrial de fabricação de explosivos ...",
+    "file": "data/editions/noticias_brasil_2026-12-12_085218.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-12_085207",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-12",
+    "time": "08:52",
+    "summary": "PGR pede adiamento da transição para o fim da escala 6x1: O procurador-geral da República, Paulo Gonet, enviou parecer ao Supremo Tribunal F...",
+    "file": "data/editions/fatos_da_regiao_2026-12-12_085207.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
