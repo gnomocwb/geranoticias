@@ -1,5 +1,21 @@
 [
   {
+    "id": "noticias_autismo_2026-12-13",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-13",
+    "time": "01:29",
+    "summary": "Programa Encantar em Curitiba amplia capacidade de atendimento: A iniciativa municipal mais que triplicou suas vagas, alcançando a marca de ...",
+    "file": "data/editions/noticias_autismo_2026-12-13.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "noticias_brasil_2026-12-12_234928",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
