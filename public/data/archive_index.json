@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-12_085218",
+    "id": "noticias_brasil_2026-12-12_234928",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-12-12",
-    "time": "08:52",
-    "summary": "[Sérvia: Explosão em Fábrica de Defesa Deixa Centenas de Feridos]: Uma forte explosão em um complexo industrial de fabricação de explosivos ...",
-    "file": "data/editions/noticias_brasil_2026-12-12_085218.html",
+    "time": "23:49",
+    "summary": "[Ajuste Fiscal na mira do STF]: A OAB protocolou uma ação no Supremo Tribunal Federal questionando trechos da emenda constitucional do ajust...",
+    "file": "data/editions/noticias_brasil_2026-12-12_234928.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-12_234919",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-12",
+    "time": "23:49",
+    "summary": "Acordo histórico destina mais de 5 mil hectares à reforma agrária no Paraná: Após 18 anos de impasses judiciais e disputas, um acordo homolo...",
+    "file": "data/editions/fatos_da_regiao_2026-12-12_234919.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
