@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-13",
+    "id": "noticias_brasil_2026-12-13_064125",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
     "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
     "date": "2026-12-13",
-    "time": "03:25",
-    "summary": "[STF Dividido e Reta Final Sob Pressão do 'Caso Master']: O Supremo Tribunal Federal encerra o ano em meio a intensas turbulências internas,...",
-    "file": "data/editions/noticias_brasil_2026-12-13.html",
+    "time": "06:41",
+    "summary": "[Crise Migratória e Deportações] Cubanos deportados dos EUA para a África vivem em limbo jurídico e temem por suas vidas: Sob o programa de ...",
+    "file": "data/editions/noticias_brasil_2026-12-13_064125.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-13_064111",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-13",
+    "time": "06:41",
+    "summary": "Acordo histórico destina mais de 5 mil hectares à reforma agrária: Após 18 anos de disputa judicial, um acordo homologado em Curitiba prevê ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-13_064111.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
