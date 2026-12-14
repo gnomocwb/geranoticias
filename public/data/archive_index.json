@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-12-14",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-12-14",
+    "time": "03:26",
+    "summary": "[Cúpula do G20 na Flórida e Chegada de Lula]: O presidente Luiz Inácio Lula da Silva desembarcou em Miami para participar da Cúpula do G20, ...",
+    "file": "data/editions/noticias_brasil_2026-12-14.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-14",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-14",
+    "time": "03:26",
+    "summary": "Curitiba avança para transformar Guarda Municipal em Polícia Municipal: A Prefeitura iniciou o processo de alteração da Lei Orgânica do muni...",
+    "file": "data/editions/fatos_da_regiao_2026-12-14.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-14",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-13_232707",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-13",
-    "time": "23:27",
-    "summary": "[Lula em Miami para a Cúpula do G20]: O presidente Luiz Inácio Lula da Lula chegou a Miami, nos Estados Unidos, para participar da Cúpula do...",
-    "file": "data/editions/noticias_brasil_2026-12-13_232707.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
