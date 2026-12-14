@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-13_064125",
+    "id": "noticias_brasil_2026-12-13_232707",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-12-13",
-    "time": "06:41",
-    "summary": "[Crise Migratória e Deportações] Cubanos deportados dos EUA para a África vivem em limbo jurídico e temem por suas vidas: Sob o programa de ...",
-    "file": "data/editions/noticias_brasil_2026-12-13_064125.html",
+    "time": "23:27",
+    "summary": "[Lula em Miami para a Cúpula do G20]: O presidente Luiz Inácio Lula da Lula chegou a Miami, nos Estados Unidos, para participar da Cúpula do...",
+    "file": "data/editions/noticias_brasil_2026-12-13_232707.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-13_232658",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-13",
+    "time": "23:26",
+    "summary": "Tragédia e Interdição Total na BR-116 após Colisão com Morte: Um grave acidente envolvendo dois caminhões e um automóvel Chevrolet Celta res...",
+    "file": "data/editions/fatos_da_regiao_2026-12-13_232658.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
