@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-12-15_094001",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-12-15",
+    "time": "09:40",
+    "summary": "[PF mira ex-governador Ibaneis Rocha em operação sobre fraudes no BRB e Banco Master]: A Polícia Federal cumpre mandados de busca e apreensã...",
+    "file": "data/editions/noticias_brasil_2026-12-15_094001.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-15_093949",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-15",
+    "time": "09:39",
+    "summary": "Frota policial reforçada com blindados de guerra: O Paraná incorporou à frota de suas forças de segurança seis veículos blindados do mesmo m...",
+    "file": "data/editions/fatos_da_regiao_2026-12-15_093949.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-15",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-15",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2026-12-15",
-    "time": "05:35",
-    "summary": "[Luto Oficial pela Morte do Cacique Raoni]: O presidente Lula decretou luto oficial de três dias pela morte do líder indígena Raoni Metuktir...",
-    "file": "data/editions/noticias_brasil_2026-12-15.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
