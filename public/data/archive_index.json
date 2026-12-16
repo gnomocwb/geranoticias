@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-16_044235",
+    "id": "noticias_brasil_2026-12-16_065213",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
     "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
     "date": "2026-12-16",
-    "time": "04:42",
-    "summary": "[Jornada 5x2 entra em vigor com críticas e alerta de inflação]: A nova escala de trabalho semanal de 44 para 42 horas começa a valer sob for...",
-    "file": "data/editions/noticias_brasil_2026-12-16_044235.html",
+    "time": "06:52",
+    "summary": "[G20 na Flórida e Distanciamento Diplomático]: Pela primeira vez na história, a declaração final da cúpula do G20 — realizada na Flórida sob...",
+    "file": "data/editions/noticias_brasil_2026-12-16_065213.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-16_065154",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-16",
+    "time": "06:51",
+    "summary": "[Escala 5x2] STF forma maioria e mantém início da nova escala de trabalho para esta quarta-feira: O Supremo Tribunal Federal formou maioria ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-16_065154.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
