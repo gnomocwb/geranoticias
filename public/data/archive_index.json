@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-12-16_200530",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-12-16",
+    "time": "20:05",
+    "summary": "[Argentina Entra em Recessão Técnica]: Dados oficiais divulgados nesta quarta-feira (16) confirmam que a Argentina entrou formalmente em rec...",
+    "file": "data/editions/noticias_brasil_2026-12-16_200530.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-16_200519",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-16",
+    "time": "20:05",
+    "summary": "Reviravolta jurídica mantém diplomação de Deltan Dallagnol no Paraná: O ministro Luiz Fux, do STF, suspendeu monocraticamente a decisão ante...",
+    "file": "data/editions/fatos_da_regiao_2026-12-16_200519.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-16_180702",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-16_171709",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-12-16",
-    "time": "17:17",
-    "summary": "[Cenário de Câmbio e Juros] Dólar fecha estável, a R$ 5,77 e R$ 5,78, impulsionado por juros elevados no Brasil: Operadores buscaram a segur...",
-    "file": "data/editions/noticias_brasil_2026-12-16_171709.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
