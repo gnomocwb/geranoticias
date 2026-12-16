@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-16_065213",
+    "id": "noticias_brasil_2026-12-16_171709",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-12-16",
-    "time": "06:52",
-    "summary": "[G20 na Flórida e Distanciamento Diplomático]: Pela primeira vez na história, a declaração final da cúpula do G20 — realizada na Flórida sob...",
-    "file": "data/editions/noticias_brasil_2026-12-16_065213.html",
+    "time": "17:17",
+    "summary": "[Cenário de Câmbio e Juros] Dólar fecha estável, a R$ 5,77 e R$ 5,78, impulsionado por juros elevados no Brasil: Operadores buscaram a segur...",
+    "file": "data/editions/noticias_brasil_2026-12-16_171709.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-16_171646",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-16",
+    "time": "17:16",
+    "summary": "Batalha jurídica no STF sobre diplomação de Deltan Dallagnol ao Senado: O ministro Luiz Fux suspendeu a liminar concedida por Flávio Dino e ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-16_171646.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
