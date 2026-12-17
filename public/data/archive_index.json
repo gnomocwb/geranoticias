@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-16_200530",
+    "id": "noticias_brasil_2026-12-16_232950",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-12-16",
-    "time": "20:05",
-    "summary": "[Argentina Entra em Recessão Técnica]: Dados oficiais divulgados nesta quarta-feira (16) confirmam que a Argentina entrou formalmente em rec...",
-    "file": "data/editions/noticias_brasil_2026-12-16_200530.html",
+    "time": "23:29",
+    "summary": "[Congresso aprova marco regulatório econômico para Big Techs]: O Senado aprovou o projeto de lei que estabelece regras voltadas à livre conc...",
+    "file": "data/editions/noticias_brasil_2026-12-16_232950.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-16_232942",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-16",
+    "time": "23:29",
+    "summary": "[Decisão Histórica no Interior]: A Câmara de Londrina rejeitou o orçamento municipal previsto para 2027 por constatar que a proposta não con...",
+    "file": "data/editions/fatos_da_regiao_2026-12-16_232942.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
