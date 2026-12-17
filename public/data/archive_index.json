@@ -1,5 +1,21 @@
 [
   {
+    "id": "noticias_autismo_2026-12-17",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-17",
+    "time": "14:56",
+    "summary": "Câmara aprova Política Nacional de Educação Inclusiva sem exigência de laudo para matrícula: O Projeto de Lei garante a matrícula e o Atendi...",
+    "file": "data/editions/noticias_autismo_2026-12-17.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "noticias_brasil_2026-12-17",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
