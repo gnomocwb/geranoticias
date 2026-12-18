@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-17_223021",
+    "id": "noticias_brasil_2026-12-18",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-17",
-    "time": "22:30",
-    "summary": "Fux suspende decisão e restabelece diplomação de Deltan Dallagnol: O ministro do STF Luiz Fux suspendeu a decisão do relator do TSE que havi...",
-    "file": "data/editions/noticias_brasil_2026-12-17_223021.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-12-18",
+    "time": "13:51",
+    "summary": "[Japão anuncia maior expansão militar do pós-guerra](https://www.infomoney.com.br/mundo/japao-acelera-maior-expansao-militar-desde-pos-guerr...",
+    "file": "data/editions/noticias_brasil_2026-12-18.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-18",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-18",
+    "time": "13:51",
+    "summary": "Pedágio da BR-116 terá alta de 18,6%, mas trará isenção a motos e desconto para frequentes: A tarifa do trecho entre Curitiba e São Paulo (R...",
+    "file": "data/editions/fatos_da_regiao_2026-12-18.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
