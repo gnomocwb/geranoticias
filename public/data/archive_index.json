@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-12-18_173257",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-12-18",
+    "time": "17:32",
+    "summary": "[STF valida acordo para salvar o BRB]: O ministro Luiz Fux validou o acordo entre a União e o governo do Distrito Federal para assegurar a s...",
+    "file": "data/editions/noticias_brasil_2026-12-18_173257.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-18_173245",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-18",
+    "time": "17:32",
+    "summary": "[SEGUNDA-FEIRA, A FOLHA É MAIS DIGITAL DO QUE NUNCA](https://www.folhadelondrina.com.br/geral/segunda-feira-a-folha-e-mais-digital-do-que-nu...",
+    "file": "data/editions/fatos_da_regiao_2026-12-18_173245.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-18",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-18",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-12-18",
-    "time": "13:51",
-    "summary": "[Japão anuncia maior expansão militar do pós-guerra](https://www.infomoney.com.br/mundo/japao-acelera-maior-expansao-militar-desde-pos-guerr...",
-    "file": "data/editions/noticias_brasil_2026-12-18.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
