@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-18_173257",
+    "id": "noticias_brasil_2026-12-18_222143",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-12-18",
-    "time": "17:32",
-    "summary": "[STF valida acordo para salvar o BRB]: O ministro Luiz Fux validou o acordo entre a União e o governo do Distrito Federal para assegurar a s...",
-    "file": "data/editions/noticias_brasil_2026-12-18_173257.html",
+    "time": "22:21",
+    "summary": "[Trabuco assume o Ministério da Fazenda em 2027]: Luiz Carlos Trabuco Cappi, 75, renunciou à presidência do conselho de administração do Bra...",
+    "file": "data/editions/noticias_brasil_2026-12-18_222143.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-18_222136",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-18",
+    "time": "22:21",
+    "summary": "Impasse na Diplomação e Cobrança Institucional: O presidente do TRE-PR, desembargador Luciano Carrasco Falavinha Souza, prestou esclarecimen...",
+    "file": "data/editions/fatos_da_regiao_2026-12-18_222136.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
