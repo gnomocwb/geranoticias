@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-19_220331",
+    "id": "noticias_brasil_2026-12-20",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-19",
-    "time": "22:03",
-    "summary": "Romênia acusa Rússia de atacar cargueiros no Mar Negro: O governo romeno denunciou um ataque russo com drones contra três navios cargueiros ...",
-    "file": "data/editions/noticias_brasil_2026-12-19_220331.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-12-20",
+    "time": "13:06",
+    "summary": "[Lula Anuncia Mudanças no Itamaraty e Mantém Ministros]: O presidente Luiz Inácio Lula da Silva confirmou a permanência de Esther Dweck, Mar...",
+    "file": "data/editions/noticias_brasil_2026-12-20.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-20",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-20",
+    "time": "13:06",
+    "summary": "Aeroporto Afonso Pena projeta movimento de 226 mil passageiros para o fim de ano: O principal terminal aeroportuário do estado, localizado e...",
+    "file": "data/editions/fatos_da_regiao_2026-12-20.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
