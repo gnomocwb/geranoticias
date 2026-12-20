@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-12-20_170440",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-12-20",
+    "time": "17:04",
+    "summary": "[Mato Grosso do Sul decreta emergência após fortes chuvas e enchentes]: Mais de 80% dos municípios do estado registraram danos severos provo...",
+    "file": "data/editions/noticias_brasil_2026-12-20_170440.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-20_170433",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-20",
+    "time": "17:04",
+    "summary": "[Anúncio Ministerial e Vínculo Paranaense]: O presidente Lula anunciou o diplomata Audo Araújo Faleiro, formado em Agronomia pela Universida...",
+    "file": "data/editions/fatos_da_regiao_2026-12-20_170433.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-20",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-20",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-12-20",
-    "time": "13:06",
-    "summary": "[Lula Anuncia Mudanças no Itamaraty e Mantém Ministros]: O presidente Luiz Inácio Lula da Silva confirmou a permanência de Esther Dweck, Mar...",
-    "file": "data/editions/noticias_brasil_2026-12-20.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
