@@ -1,5 +1,21 @@
 [
   {
+    "id": "noticias_autismo_2026-12-22",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-22",
+    "time": "16:22",
+    "summary": "Ministério da Saúde adia novamente implantação da CID-11 no Brasil e deixa transição sem data definida: A pasta postergou por prazo indeterm...",
+    "file": "data/editions/noticias_autismo_2026-12-22.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "noticias_brasil_2026-12-22_145836",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
