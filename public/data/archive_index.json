@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-21_200032",
+    "id": "noticias_brasil_2026-12-22",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-21",
-    "time": "20:00",
-    "summary": "[Congresso dos EUA aprova mais restrições às exportações de chips que visam a China](https://noticias.uol.com.br/ultimas-noticias/afp/2026/1...",
-    "file": "data/editions/noticias_brasil_2026-12-21_200032.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-12-22",
+    "time": "00:22",
+    "summary": "[STF: Fux vota contra proposta de Gilmar Mendes sobre decisões individuais]: O ministro Luiz Fux votou contra a questão de ordem apresentada...",
+    "file": "data/editions/noticias_brasil_2026-12-22.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-22",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-22",
+    "time": "00:22",
+    "summary": "Verão estreia com calor escaldante e máximas próximas de 38°C no estado: O início oficial do verão trouxe marcas históricas ao Paraná. Fazen...",
+    "file": "data/editions/fatos_da_regiao_2026-12-22.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
