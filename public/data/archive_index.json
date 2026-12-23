@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-22_232741",
+    "id": "noticias_brasil_2026-12-23",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-22",
-    "time": "23:27",
-    "summary": "[Luto no Cinema] Morre o ator e diretor Clint Eastwood aos 96 anos: Ícone de Hollywood e vencedor de quatro prêmios Oscar — incluindo direçã...",
-    "file": "data/editions/noticias_brasil_2026-12-22_232741.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-12-23",
+    "time": "14:54",
+    "summary": "Definições no Governo Lula 4: Rui Costa na Energia e nomes fortes na Fazenda: O Palácio do Planalto anunciou o ex-ministro da Casa Civil Rui...",
+    "file": "data/editions/noticias_brasil_2026-12-23.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-23",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-23",
+    "time": "14:52",
+    "summary": "Inquérito Civil contra a Copel por Apagões Rurais: O Ministério Público abriu inquérito civil para investigar falhas, oscilações de energia ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-23.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
