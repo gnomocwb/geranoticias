@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-22_182755",
+    "id": "noticias_brasil_2026-12-22_232741",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-12-22",
-    "time": "18:27",
-    "summary": "[STF reduz pena de condenado por destruir relógio histórico no 8 de Janeiro]: O ministro Alexandre de Moraes reduziu de 17 para 11 anos e se...",
-    "file": "data/editions/noticias_brasil_2026-12-22_182755.html",
+    "time": "23:27",
+    "summary": "[Luto no Cinema] Morre o ator e diretor Clint Eastwood aos 96 anos: Ícone de Hollywood e vencedor de quatro prêmios Oscar — incluindo direçã...",
+    "file": "data/editions/noticias_brasil_2026-12-22_232741.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-22_232735",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-22",
+    "time": "23:27",
+    "summary": "Acidente grave na BR-277 com técnico de futebol: O técnico Mozart (ex-Coritiba e recentemente anunciado pelo Mirassol) escapou ileso de um e...",
+    "file": "data/editions/fatos_da_regiao_2026-12-22_232735.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
