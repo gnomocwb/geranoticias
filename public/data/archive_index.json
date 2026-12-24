@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-23_235703",
+    "id": "noticias_brasil_2026-12-24",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-23",
-    "time": "23:57",
-    "summary": "[Aneel define bandeira verde para janeiro e mantém conta de luz sem cobrança adicional](https://www.cnnbrasil.com.br/infra/aneel-anuncia-ban...",
-    "file": "data/editions/noticias_brasil_2026-12-23_235703.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-12-24",
+    "time": "14:41",
+    "summary": "[EUA e China prorrogam trégua comercial]: Washington e Pequim concordaram em estender o acordo de trégua comercial por mais seis meses, mesm...",
+    "file": "data/editions/noticias_brasil_2026-12-24.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-24",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-24",
+    "time": "14:41",
+    "summary": "Tragédia e violência no trânsito do Litoral e da Capital: Um grave acidente na véspera de Natal envolvendo dois automóveis resultou na morte...",
+    "file": "data/editions/fatos_da_regiao_2026-12-24.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
