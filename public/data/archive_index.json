@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-12-25_181905",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-12-25",
+    "time": "18:19",
+    "summary": "[Onda de Calor Extremo no Natal]: Capitais e municípios do Sudeste registraram recordes históricos de temperatura nesta sexta-feira (25). Sã...",
+    "file": "data/editions/noticias_brasil_2026-12-25_181905.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-25_181851",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-25",
+    "time": "18:18",
+    "summary": "Curitiba fecha acordo milionário para frota elétrica e energia solar: Curitiba assinará na próxima segunda-feira (28), em Brasília, um contr...",
+    "file": "data/editions/fatos_da_regiao_2026-12-25_181851.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-25",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-25",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-12-25",
-    "time": "14:41",
-    "summary": "[Caso Master no STF] Fachin afirma que analisará pedido da PGR com serenidade: O presidente do Supremo Tribunal Federal, ministro Edson Fach...",
-    "file": "data/editions/noticias_brasil_2026-12-25.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
