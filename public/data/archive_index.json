@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-24_233755",
+    "id": "noticias_brasil_2026-12-25",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-24",
-    "time": "23:37",
-    "summary": "[Internacional] Coronavírus MERS na China e Trégua na Ucrânia: A Organização Mundial da Saúde (OMS) investiga a origem de três casos de coro...",
-    "file": "data/editions/noticias_brasil_2026-12-24_233755.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-12-25",
+    "time": "14:41",
+    "summary": "[Caso Master no STF] Fachin afirma que analisará pedido da PGR com serenidade: O presidente do Supremo Tribunal Federal, ministro Edson Fach...",
+    "file": "data/editions/noticias_brasil_2026-12-25.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-25",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-25",
+    "time": "14:41",
+    "summary": "Calor extremo e Alerta Laranja de tempestades: O feriado de Natal é marcado por temperaturas escaldantes que ultrapassam os 32°C no estado (...",
+    "file": "data/editions/fatos_da_regiao_2026-12-25.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
