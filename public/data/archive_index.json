@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-24_181815",
+    "id": "noticias_brasil_2026-12-24_233755",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-12-24",
-    "time": "18:18",
-    "summary": "EUA Restringe Exportação de Chips de IA: O presidente Donald Trump confirmou que assinará projeto de lei aprovado pelo Congresso que impõe b...",
-    "file": "data/editions/noticias_brasil_2026-12-24_181815.html",
+    "time": "23:37",
+    "summary": "[Internacional] Coronavírus MERS na China e Trégua na Ucrânia: A Organização Mundial da Saúde (OMS) investiga a origem de três casos de coro...",
+    "file": "data/editions/noticias_brasil_2026-12-24_233755.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-24_233743",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-24",
+    "time": "23:37",
+    "summary": "Onda de Calor Extremo e Recordes de Temperatura: A véspera de Natal foi marcada por temperaturas recordes no Paraná, com cerca de 18 cidades...",
+    "file": "data/editions/fatos_da_regiao_2026-12-24_233743.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
