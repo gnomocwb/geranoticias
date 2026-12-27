@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-26_223547",
+    "id": "noticias_brasil_2026-12-27",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-26",
-    "time": "22:35",
-    "summary": "Prisão de advogado por ameaças de morte a Lula e apoiadores: A Polícia Federal e a Força Integrada de Combate ao Crime Organizado (Ficco) pr...",
-    "file": "data/editions/noticias_brasil_2026-12-26_223547.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-12-27",
+    "time": "14:21",
+    "summary": "[Tragédia em Camarões] Tumulto em estádio antes de show do rapper Tiakola deixa pelo menos 21 mortos: Uma aglomeração em massa na entrada de...",
+    "file": "data/editions/noticias_brasil_2026-12-27.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-27",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-27",
+    "time": "14:21",
+    "summary": "Alerta de Temporal e Risco de Deslizamentos: Curitiba e diversas regiões do Paraná estão sob alertas que variam do amarelo ao laranja emitid...",
+    "file": "data/editions/fatos_da_regiao_2026-12-27.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
