@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-28_213750",
+    "id": "noticias_brasil_2026-12-29",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-28",
-    "time": "21:37",
-    "summary": "EUA realizam ataques aéreos em Cuba e Donald Trump ameaça nova ofensiva: Forças dos Estados Unidos bombardearam instalações militares e o po...",
-    "file": "data/editions/noticias_brasil_2026-12-28_213750.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2026-12-29",
+    "time": "01:14",
+    "summary": "[EUA realizam ataque aéreo militar contra Cuba]: Numa ação inédita desde a Guerra Fria ordenada por Donald Trump, caças e forças americanas ...",
+    "file": "data/editions/noticias_brasil_2026-12-29.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-29",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-29",
+    "time": "01:14",
+    "summary": "Operação de Réveillon nas Rodovias Paranaenses: As rodovias do estado administradas pela Motiva Paraná preveem a circulação de aproximadamen...",
+    "file": "data/editions/fatos_da_regiao_2026-12-29.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
