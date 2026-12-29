@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-29",
+    "id": "noticias_brasil_2026-12-29_154723",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-12-29",
-    "time": "01:14",
-    "summary": "[EUA realizam ataque aéreo militar contra Cuba]: Numa ação inédita desde a Guerra Fria ordenada por Donald Trump, caças e forças americanas ...",
-    "file": "data/editions/noticias_brasil_2026-12-29.html",
+    "time": "15:47",
+    "summary": "Brasil contesta justificativa dos EUA na ONU após ataque a Cuba: O governo brasileiro classificou como \"ficção\" os argumentos norte-american...",
+    "file": "data/editions/noticias_brasil_2026-12-29_154723.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-29_154708",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-29",
+    "time": "15:47",
+    "summary": "Reajuste nas Cataratas do Iguaçu: Os ingressos para visitar o Parque Nacional do Iguaçu ficarão mais caros a partir de 2027, exigindo que tu...",
+    "file": "data/editions/fatos_da_regiao_2026-12-29_154708.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
