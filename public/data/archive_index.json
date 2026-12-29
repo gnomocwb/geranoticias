@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-12-28_213750",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-12-28",
+    "time": "21:37",
+    "summary": "EUA realizam ataques aéreos em Cuba e Donald Trump ameaça nova ofensiva: Forças dos Estados Unidos bombardearam instalações militares e o po...",
+    "file": "data/editions/noticias_brasil_2026-12-28_213750.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-28_213738",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-28",
+    "time": "21:37",
+    "summary": "Calor intenso e tempestades isoladas no fim de ano: O Simepar alerta que a última semana de 2026 será marcada por altas temperaturas — poden...",
+    "file": "data/editions/fatos_da_regiao_2026-12-28_213738.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-28",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-28",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-28",
-    "time": "18:28",
-    "summary": "[EUA realizam ataques militares em Cuba]: Os Estados Unidos bombardearam instalações militares e um estaleiro naval em Havana com jatos F-35...",
-    "file": "data/editions/noticias_brasil_2026-12-28.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
