@@ -1,5 +1,21 @@
 [
   {
+    "id": "noticias_autismo_2026-12-29",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-29",
+    "time": "17:00",
+    "summary": "Sociedade Brasileira de Pediatria (SBP) orienta triagem universal para autismo aos 18 e 24 meses: A SBP atualizou suas diretrizes e recomend...",
+    "file": "data/editions/noticias_autismo_2026-12-29.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "noticias_brasil_2026-12-29_154723",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
