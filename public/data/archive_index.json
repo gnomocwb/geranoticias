@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-29_234713",
+    "id": "noticias_brasil_2026-12-30",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-29",
-    "time": "23:47",
-    "summary": "Ofensiva dos EUA em Cuba deflagra crise diplomática e reunião de emergência na ONU: Após os bombardeios aéreos cirúrgicos contra instalações...",
-    "file": "data/editions/noticias_brasil_2026-12-29_234713.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-12-30",
+    "time": "15:25",
+    "summary": "[STF] Moraes mantém pena de 27 anos de Bolsonaro e revê condenações da PMDF: O ministro Alexandre de Moraes negou o pedido da defesa de Jair...",
+    "file": "data/editions/noticias_brasil_2026-12-30.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-30",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-30",
+    "time": "15:24",
+    "summary": "Vendavais provocam estragos severos e cortes de energia no interior: Foz do Iguaçu e Apucarana registraram temporais com ventos intensos — c...",
+    "file": "data/editions/fatos_da_regiao_2026-12-30.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
