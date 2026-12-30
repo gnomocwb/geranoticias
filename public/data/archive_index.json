@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2026-12-30_190456",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-12-30",
+    "time": "19:04",
+    "summary": "Ibovespa Encerra 2026 com Alta de 4,33%: O principal índice da bolsa brasileira fechou o ano aos 168.104 pontos, impulsionado fortemente por...",
+    "file": "data/editions/noticias_brasil_2026-12-30_190456.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-30_190444",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-30",
+    "time": "19:04",
+    "summary": "Curitiba registra o dia mais quente de 2026 com termômetros batendo 34,4°C: A capital paranaense enfrentou nesta quarta-feira a tarde mais a...",
+    "file": "data/editions/fatos_da_regiao_2026-12-30_190444.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-30",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-30",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2026-12-30",
-    "time": "15:25",
-    "summary": "[STF] Moraes mantém pena de 27 anos de Bolsonaro e revê condenações da PMDF: O ministro Alexandre de Moraes negou o pedido da defesa de Jair...",
-    "file": "data/editions/noticias_brasil_2026-12-30.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
