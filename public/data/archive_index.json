@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-29_191348",
+    "id": "noticias_brasil_2026-12-29_234713",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-12-29",
-    "time": "19:13",
-    "summary": "[Alerta de Ataque e Tensão EUA-Cuba]: O ex-presidente Donald Trump recebeu alertas da inteligência de Israel, em meados de 2025, sobre um su...",
-    "file": "data/editions/noticias_brasil_2026-12-29_191348.html",
+    "time": "23:47",
+    "summary": "Ofensiva dos EUA em Cuba deflagra crise diplomática e reunião de emergência na ONU: Após os bombardeios aéreos cirúrgicos contra instalações...",
+    "file": "data/editions/noticias_brasil_2026-12-29_234713.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-29_234419",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-29",
+    "time": "23:44",
+    "summary": "Tragédia na BR-376 e Alerta de Calor Extremo: Uma criança de 11 anos morreu após uma árvore de grande porte cair sobre o veículo em que traf...",
+    "file": "data/editions/fatos_da_regiao_2026-12-29_234419.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
