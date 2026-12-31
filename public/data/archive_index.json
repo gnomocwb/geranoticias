@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-30_234727",
+    "id": "noticias_brasil_2026-12-31",
     "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-30",
-    "time": "23:47",
-    "summary": "Conclusão da Esplanada e Novos Ministros de Lula: O presidente Luiz Inácio Lula da Silva anunciou os 21 nomes finais para completar a compos...",
-    "file": "data/editions/noticias_brasil_2026-12-30_234727.html",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2026-12-31",
+    "time": "11:08",
+    "summary": "EUA proíbem venda de carros chineses até 2042: O governo de Washington sancionou uma das medidas mais drásticas para a indústria automobilís...",
+    "file": "data/editions/noticias_brasil_2026-12-31.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-31",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-31",
+    "time": "11:08",
+    "summary": "Temporal com ventos de até 122 km/h causa estragos em Foz do Iguaçu: Um forte temporal atingiu o município no Oeste paranaense, acumulando c...",
+    "file": "data/editions/fatos_da_regiao_2026-12-31.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
