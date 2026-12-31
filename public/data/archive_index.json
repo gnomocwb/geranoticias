@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-31",
+    "id": "noticias_brasil_2026-12-31_154043",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
     "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2026-12-31",
-    "time": "11:08",
-    "summary": "EUA proíbem venda de carros chineses até 2042: O governo de Washington sancionou uma das medidas mais drásticas para a indústria automobilís...",
-    "file": "data/editions/noticias_brasil_2026-12-31.html",
+    "time": "15:40",
+    "summary": "[Impacto Extremo da Onda de Calor no RJ]: O Serviço de Atendimento Móvel de Urgência (Samu) do Rio de Janeiro registrou um aumento de 168% n...",
+    "file": "data/editions/noticias_brasil_2026-12-31_154043.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-31_154027",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-31",
+    "time": "15:40",
+    "summary": "Gleisi Hoffmann anuncia fim de tratamento contra tumor no intestino: A deputada federal paranaense comunicou nesta quinta-feira (31) o encer...",
+    "file": "data/editions/fatos_da_regiao_2026-12-31_154027.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
