@@ -1,5 +1,21 @@
 [
   {
+    "id": "noticias_autismo_2027-01-01_165413",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2027-01-01",
+    "time": "16:54",
+    "summary": "[Acolhimento Familiar no RJ] Cães auxiliam famílias no delicado momento do diagnóstico de autismo: Iniciativa inovadora no Rio de Janeiro ut...",
+    "file": "data/editions/noticias_autismo_2027-01-01_165413.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "noticias_brasil_2027-01-01_155050",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
