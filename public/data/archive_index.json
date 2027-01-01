@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2026-12-31_185212",
+    "id": "noticias_brasil_2026-12-31_234656",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2026-12-31",
-    "time": "18:52",
-    "summary": "Cuba sob tensão e movimentação militar: Veículos militares e soldados ocuparam ruas de Havana dias após os ataques dos EUA a instalações por...",
-    "file": "data/editions/noticias_brasil_2026-12-31_185212.html",
+    "time": "23:46",
+    "summary": "[Balanço Energético e Conflitos] Petróleo dispara na última sessão do ano e fecha 2026 com alta acumulada de 48%: Impulsionada pelas tensões...",
+    "file": "data/editions/noticias_brasil_2026-12-31_234656.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-31_234646",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-31",
+    "time": "23:46",
+    "summary": "[Foz do Iguaçu Cancela Festas e Tem UBSs Danificadas]: A Prefeitura de Foz do Iguaçu cancelou a programação oficial de Ano Novo após o forte...",
+    "file": "data/editions/fatos_da_regiao_2026-12-31_234646.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
