@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2027-01-01_191555",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2027-01-01",
+    "time": "19:15",
+    "summary": "[Tensão EUA-Cuba e Alerta de Inteligência]: Cuba abriu visita a complexo militar bombardeado e afirmou que os drones no local eram exclusiva...",
+    "file": "data/editions/noticias_brasil_2027-01-01_191555.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2027-01-01_191548",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2027-01-01",
+    "time": "19:15",
+    "summary": "Apreensão recorde de drogas no Litoral: A Polícia Civil do Paraná deflagrou operação que resultou na localização de um \"depósito de drogas\" ...",
+    "file": "data/editions/fatos_da_regiao_2027-01-01_191548.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2027-01-01_190725",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2027-01-01_190718",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2027-01-01",
-    "time": "19:07",
-    "summary": "Cuba abre visita a base bombardeada e nega foco ofensivo: Autoridades cubanas conduziram jornalistas a complexo militar-industrial atingido ...",
-    "file": "data/editions/noticias_brasil_2027-01-01_190718.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
