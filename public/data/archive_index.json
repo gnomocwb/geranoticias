@@ -1,5 +1,43 @@
 [
   {
+    "id": "noticias_brasil_2027-01-01_155050",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2027-01-01",
+    "time": "15:50",
+    "summary": "[Lula Veta Trechos da LDO de 2027]: O presidente Luiz Inácio Lula da Silva vetou 97 dispositivos da Lei de Diretrizes Orçamentárias (LDO), i...",
+    "file": "data/editions/noticias_brasil_2027-01-01_155050.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2027-01-01_155042",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2027-01-01",
+    "time": "15:50",
+    "summary": "Nova Tarifa de Ônibus e Reajustes de Circulação: A nova tarifa de transporte coletivo de Curitiba entrou em vigor nesta sexta-feira (1), fix...",
+    "file": "data/editions/fatos_da_regiao_2027-01-01_155042.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2027-01-01_142643",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +51,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2027-01-01_142636",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2027-01-01",
-    "time": "14:26",
-    "summary": "[Mega da Virada 2026] Sete apostas dividem o prêmio principal: O sorteio do concurso 3.100 da Mega da Virada premiou sete apostas em todo o ...",
-    "file": "data/editions/noticias_brasil_2027-01-01_142636.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
@@ -159,24 +179,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-12-31_234656",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-12-31",
-    "time": "23:46",
-    "summary": "[Balanço Energético e Conflitos] Petróleo dispara na última sessão do ano e fecha 2026 com alta acumulada de 48%: Impulsionada pelas tensões...",
-    "file": "data/editions/noticias_brasil_2026-12-31_234656.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
