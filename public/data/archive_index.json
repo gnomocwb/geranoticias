@@ -1,5 +1,527 @@
 [
   {
+    "id": "noticias_autismo_2027-01-01_142643",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2027-01-01",
+    "time": "14:26",
+    "summary": "Modernização da Carteira do Autista em Mato Grosso: O governo estadual modernizou a emissão da Carteira de Identificação da Pessoa com Trans...",
+    "file": "data/editions/noticias_autismo_2027-01-01_142643.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2027-01-01_142636",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
+    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
+    "date": "2027-01-01",
+    "time": "14:26",
+    "summary": "[Mega da Virada 2026] Sete apostas dividem o prêmio principal: O sorteio do concurso 3.100 da Mega da Virada premiou sete apostas em todo o ...",
+    "file": "data/editions/noticias_brasil_2027-01-01_142636.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2027-01-01_142627",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2027-01-01",
+    "time": "14:26",
+    "summary": "Salário Mínimo Nacional Atualizado: Entra em vigor nesta sexta-feira (1º) o novo valor do salário mínimo fixado em R$ 1.743 em todo o territ...",
+    "file": "data/editions/fatos_da_regiao_2027-01-01_142627.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2027-01-01_141458",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2027-01-01",
+    "time": "14:14",
+    "summary": "Proibição de fogos de artifício com estampido marca o Réveillon em diversos estados e municípios: Prefeituras e governos estaduais, como no ...",
+    "file": "data/editions/noticias_autismo_2027-01-01_141458.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2027-01-01_141422",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2027-01-01",
+    "time": "14:14",
+    "summary": "Foz do Iguaçu decreta emergência após vendaval de 120 km/h: O Simepar identificou que rajadas intensas atingiram o município no dia 30, caus...",
+    "file": "data/editions/fatos_da_regiao_2027-01-01_141422.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2027-01-01_092546",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2027-01-01",
+    "time": "09:25",
+    "summary": "Boletim diário com os principais acontecimentos, decisões e novidades sobre autismo no Brasil.",
+    "file": "data/editions/noticias_autismo_2027-01-01_092546.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2027-01-01_092527",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2027-01-01",
+    "time": "09:25",
+    "summary": "Paraná libera guias do IPVA 2027 com opção de desconto de 6%: A Receita Estadual disponibilizou nesta sexta-feira as guias de pagamento do i...",
+    "file": "data/editions/fatos_da_regiao_2027-01-01_092527.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2027-01-01",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2027-01-01",
+    "time": "00:42",
+    "summary": "[Escola da Inclusão Ultrapassa a Marca de 50 Mil Pessoas Capacitadas]: O programa educacional alcançou a expressiva marca de mais de 50 mil ...",
+    "file": "data/editions/noticias_autismo_2027-01-01.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2027-01-01",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2027-01-01",
+    "time": "00:42",
+    "summary": "Sérgio Moro cobra Copel e Sanepar após apagões no estado: O governador eleito do Paraná cobrou providências enérgicas da Companhia Paranaens...",
+    "file": "data/editions/fatos_da_regiao_2027-01-01.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-31_182725",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-31",
+    "time": "18:27",
+    "summary": "[SUS distribuirá Cordão de Girassol]: Novas diretrizes determinam que o Sistema Único de Saúde (SUS) passe a fornecer o cordão de girassol, ...",
+    "file": "data/editions/noticias_autismo_2026-12-31_182725.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-31_182707",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-31",
+    "time": "18:27",
+    "summary": "Instabilidade na Caixa no encerramento da Mega da Virada: Apostadores enfrentaram lentidão, falhas e filas virtuais nos canais digitais e ap...",
+    "file": "data/editions/fatos_da_regiao_2026-12-31_182707.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-31_181503",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-31",
+    "time": "18:15",
+    "summary": "[SUS deverá distribuir Cordão de Girassol para identificação de deficiências ocultas]: Novas diretrizes legislativas determinam a obrigatori...",
+    "file": "data/editions/noticias_autismo_2026-12-31_181503.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-31_181430",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-31",
+    "time": "18:14",
+    "summary": "Gleisi Hoffmann anuncia fim de tratamento contra tumor no intestino: A deputada federal paranaense divulgou nesta quinta-feira que concluiu ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-31_181430.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-31_181315",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-31",
+    "time": "18:13",
+    "summary": "Sede do Provopar é invadida e furtada em Curitiba: A sede do Provopar Estadual, situada no bairro Batel, foi invadida e criminosos levaram a...",
+    "file": "data/editions/fatos_da_regiao_2026-12-31_181315.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-31_164838",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-31",
+    "time": "16:48",
+    "summary": "Réveillon Inclusivo: Cidades reforçam proibição e multas contra fogos de artifício com estampido: Municípios como Campo Grande (MS), Macapá ...",
+    "file": "data/editions/noticias_autismo_2026-12-31_164838.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-31_164633",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-31",
+    "time": "16:46",
+    "summary": "Subsidio inédito de R$ 80 milhões para o transporte coletivo de Londrina: O Governo do Estado oficializou o repasse histórico de R$ 80 milhõ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-31_164633.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-31_105130",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-31",
+    "time": "10:51",
+    "summary": "SUS passa a distribuir Cordão de Girassol para identificação de deficiências ocultas: O Sistema Único de Saúde inicia a distribuição formal ...",
+    "file": "data/editions/noticias_autismo_2026-12-31_105130.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-31_104936",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-31",
+    "time": "10:49",
+    "summary": "Vendaval de 111 km/h causa devastação em Foz do Iguaçu; Prefeitura avalia estado de calamidade: Um temporal violento durante a noite atingiu...",
+    "file": "data/editions/fatos_da_regiao_2026-12-31_104936.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-31",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-31",
+    "time": "10:11",
+    "summary": "Réveillon sem ruído: Mobilização e fiscalização de leis contra fogos com estampido ganham força nacional: Diversas cidades brasileiras e órg...",
+    "file": "data/editions/noticias_autismo_2026-12-31.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-31",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-31",
+    "time": "10:06",
+    "summary": "Virada sob calor recorde e alerta de temporais em Curitiba e Litoral: Curitiba registrou o dia mais quente do ano de 2026, com os termômetro...",
+    "file": "data/editions/fatos_da_regiao_2026-12-31.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-30",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-30",
+    "time": "19:07",
+    "summary": "SUS passa a distribuir gratuitamente o Cordão de Girassol para identificar deficiências ocultas: Projeto federal sancionado garante que a re...",
+    "file": "data/editions/noticias_autismo_2026-12-30.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-30",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-30",
+    "time": "19:00",
+    "summary": "Curitiba registra o dia mais quente de 2026 com 34,4°C: A capital paranaense atingiu nesta quarta-feira (30) a maior temperatura do ano, sup...",
+    "file": "data/editions/fatos_da_regiao_2026-12-30.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-29",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-29",
+    "time": "19:02",
+    "summary": "Sociedade Brasileira de Pediatria orienta triagem universal para autismo aos 18 e 24 meses: Em novo posicionamento, a SBP reforça que a aval...",
+    "file": "data/editions/noticias_autismo_2026-12-29.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-29",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-29",
+    "time": "19:01",
+    "summary": "Acidente grave com 7 veículos na BR-376 bloqueia descida para o Litoral: Uma carreta desgovernada atingiu sete veículos na altura de Guaratu...",
+    "file": "data/editions/fatos_da_regiao_2026-12-29.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-28",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-28",
+    "time": "19:04",
+    "summary": "Sul Fluminense recebe aporte de R$ 13 milhões para centro regional de diagnóstico de autismo: O município de Volta Redonda (RJ) sediará uma ...",
+    "file": "data/editions/noticias_autismo_2026-12-28.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-28",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-28",
+    "time": "19:01",
+    "summary": "Portos do Paraná fecham ciclo com atração de R$ 7 bilhões em investimentos: A autoridade portuária que administra Paranaguá e Antonina encer...",
+    "file": "data/editions/fatos_da_regiao_2026-12-28.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-27_190658",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-27",
+    "time": "19:06",
+    "summary": "Virada de ano inclusiva: Municípios intensificam fiscalização e multas contra fogos ruidosos: Cidades como Sinop (MT), Campo Grande (MS) e N...",
+    "file": "data/editions/noticias_autismo_2026-12-27_190658.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-27_190341",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-27",
+    "time": "19:03",
+    "summary": "Negociação de 6 horas mobiliza BOPE após homem armado se trancar em distribuidora em Colombo: Após perseguir a ex-mulher, um homem armado tr...",
+    "file": "data/editions/fatos_da_regiao_2026-12-27_190341.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-27_093103",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-27",
+    "time": "09:31",
+    "summary": "STF: Ministro Luiz Fux reverte decisão e determina fornecimento de medicamento a criança autista: O ministro do Supremo Tribunal Federal ate...",
+    "file": "data/editions/noticias_autismo_2026-12-27_093103.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-11-20_190034",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +535,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2026-11-20_190026",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
-    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
-    "date": "2026-11-20",
-    "time": "19:00",
-    "summary": "[Mísseis russos violam espaço aéreo da Polônia]: Em meio a um dos ataques mais violentos da Rússia na Ucrânia, o governo polonês informou qu...",
-    "file": "data/editions/noticias_brasil_2026-11-20_190026.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
