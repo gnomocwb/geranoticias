@@ -162,6 +162,64 @@
     ]
   },
   {
+    "id": "noticias_brasil_2026-12-31_234656",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2026-12-31",
+    "time": "23:46",
+    "summary": "[Balanço Energético e Conflitos] Petróleo dispara na última sessão do ano e fecha 2026 com alta acumulada de 48%: Impulsionada pelas tensões...",
+    "file": "data/editions/noticias_brasil_2026-12-31_234656.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-31_234646",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-31",
+    "time": "23:46",
+    "summary": "[Foz do Iguaçu Cancela Festas e Tem UBSs Danificadas]: A Prefeitura de Foz do Iguaçu cancelou a programação oficial de Ano Novo após o forte...",
+    "file": "data/editions/fatos_da_regiao_2026-12-31_234646.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-31_185205",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-31",
+    "time": "18:52",
+    "summary": "[Se beber, não nade! Bombeiros alertam do risco de ingerir álcool e entrar no mar, especialmente à noite](https://www.bandab.com.br/litoral/...",
+    "file": "data/editions/fatos_da_regiao_2026-12-31_185205.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-31_182725",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -186,6 +244,42 @@
     "time": "18:27",
     "summary": "Instabilidade na Caixa no encerramento da Mega da Virada: Apostadores enfrentaram lentidão, falhas e filas virtuais nos canais digitais e ap...",
     "file": "data/editions/fatos_da_regiao_2026-12-31_182707.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-31_181853",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-31",
+    "time": "18:18",
+    "summary": "[Avanço na Distribuição do Cordão de Girassol no SUS]: Novas legislações e diretrizes determinam a obrigatoriedade de o Sistema Único de Saú...",
+    "file": "data/editions/noticias_autismo_2026-12-31_181853.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-31_181747",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-31",
+    "time": "18:17",
+    "summary": "Governo do Estado repassa R$ 80 milhões inéditos para subsidiar o transporte coletivo de Londrina: Pela primeira vez no Paraná, uma cidade d...",
+    "file": "data/editions/fatos_da_regiao_2026-12-31_181747.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
@@ -290,6 +384,26 @@
     ]
   },
   {
+    "id": "fatos_da_regiao_2026-12-31_154027",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-31",
+    "time": "15:40",
+    "summary": "Gleisi Hoffmann anuncia fim de tratamento contra tumor no intestino: A deputada federal paranaense comunicou nesta quinta-feira (31) o encer...",
+    "file": "data/editions/fatos_da_regiao_2026-12-31_154027.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-31_105130",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -362,6 +476,26 @@
     ]
   },
   {
+    "id": "fatos_da_regiao_2026-12-30_234710",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-30",
+    "time": "23:47",
+    "summary": "Calor extremo e sensação térmica de 57°C no Litoral: O litoral paranaense registrou marcas impressionantes nesta quarta-feira, com a sensaçã...",
+    "file": "data/editions/fatos_da_regiao_2026-12-30_234710.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-30",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -378,6 +512,26 @@
     ]
   },
   {
+    "id": "fatos_da_regiao_2026-12-30_190444",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-30",
+    "time": "19:04",
+    "summary": "Curitiba registra o dia mais quente de 2026 com termômetros batendo 34,4°C: A capital paranaense enfrentou nesta quarta-feira a tarde mais a...",
+    "file": "data/editions/fatos_da_regiao_2026-12-30_190444.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2026-12-30",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
@@ -386,6 +540,46 @@
     "time": "19:00",
     "summary": "Curitiba registra o dia mais quente de 2026 com 34,4°C: A capital paranaense atingiu nesta quarta-feira (30) a maior temperatura do ano, sup...",
     "file": "data/editions/fatos_da_regiao_2026-12-30.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-29_234419",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-29",
+    "time": "23:44",
+    "summary": "Tragédia na BR-376 e Alerta de Calor Extremo: Uma criança de 11 anos morreu após uma árvore de grande porte cair sobre o veículo em que traf...",
+    "file": "data/editions/fatos_da_regiao_2026-12-29_234419.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-29_191336",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-29",
+    "time": "19:13",
+    "summary": "Ventos de 112 km/h e Alerta de Tempestades no Norte: Apucarana registrou rajadas severas de vento que alcançaram 112,3 km/h no final da tard...",
+    "file": "data/editions/fatos_da_regiao_2026-12-29_191336.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
@@ -434,6 +628,46 @@
     ]
   },
   {
+    "id": "fatos_da_regiao_2026-12-29_154708",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-29",
+    "time": "15:47",
+    "summary": "Reajuste nas Cataratas do Iguaçu: Os ingressos para visitar o Parque Nacional do Iguaçu ficarão mais caros a partir de 2027, exigindo que tu...",
+    "file": "data/editions/fatos_da_regiao_2026-12-29_154708.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-28_213738",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-28",
+    "time": "21:37",
+    "summary": "Calor intenso e tempestades isoladas no fim de ano: O Simepar alerta que a última semana de 2026 será marcada por altas temperaturas — poden...",
+    "file": "data/editions/fatos_da_regiao_2026-12-28_213738.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-28",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -458,6 +692,26 @@
     "time": "19:01",
     "summary": "Portos do Paraná fecham ciclo com atração de R$ 7 bilhões em investimentos: A autoridade portuária que administra Paranaguá e Antonina encer...",
     "file": "data/editions/fatos_da_regiao_2026-12-28.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-27_231135",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-27",
+    "time": "23:11",
+    "summary": "Atleta brasileira presa na Rússia retorna ao país após acordo de troca de prisioneiros: A atleta Letícia \"Lelê\" Villar e outros cinco brasil...",
+    "file": "data/editions/fatos_da_regiao_2026-12-27_231135.html",
     "sources": [
       "Tribuna do Paraná",
       "Bem Paraná",
@@ -506,6 +760,62 @@
     ]
   },
   {
+    "id": "fatos_da_regiao_2026-12-27_173949",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-27",
+    "time": "17:39",
+    "summary": "Negociação com desfecho na Grande Curitiba: Um homem armado que se trancou em uma distribuidora de bebidas em Colombo, após perseguir a ex-m...",
+    "file": "data/editions/fatos_da_regiao_2026-12-27_173949.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-27",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-27",
+    "time": "15:05",
+    "summary": "Câmara de Natal aprova projeto de reavaliação escolar em 60 dias: A Câmara Municipal de Natal aprovou um projeto de lei que estabelece o pra...",
+    "file": "data/editions/noticias_autismo_2026-12-27.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-27",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-27",
+    "time": "14:21",
+    "summary": "Alerta de Temporal e Risco de Deslizamentos: Curitiba e diversas regiões do Paraná estão sob alertas que variam do amarelo ao laranja emitid...",
+    "file": "data/editions/fatos_da_regiao_2026-12-27.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2026-12-27_093103",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -519,6 +829,2726 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-26_223528",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-26",
+    "time": "22:35",
+    "summary": "Calor recorde de 42°C no Litoral e alerta de tempestades severas: Guaraqueçaba registrou a maior temperatura do estado em 2026, atingindo 42...",
+    "file": "data/editions/fatos_da_regiao_2026-12-26_223528.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-26_170725",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-26",
+    "time": "17:07",
+    "summary": "Curitiba fecha 2026 com IDHM de destaque e tarifa barata: A Região Metropolitana de Curitiba (RMC) conquistou o segundo melhor Índice de Des...",
+    "file": "data/editions/fatos_da_regiao_2026-12-26_170725.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-26",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-26",
+    "time": "14:41",
+    "summary": "Decisão do STF (Ministro Luiz Fux) garante fornecimento de medicamento a criança autista: O Ministro Luiz Fux reverteu uma decisão anterior ...",
+    "file": "data/editions/noticias_autismo_2026-12-26.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-26",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-26",
+    "time": "13:50",
+    "summary": "Trânsito travado rumo ao Litoral e alerta de tempestades: A viagem de quem deixou Curitiba rumo ao litoral paranaense começou com lentidão n...",
+    "file": "data/editions/fatos_da_regiao_2026-12-26.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-25_232218",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-25",
+    "time": "23:22",
+    "summary": "Calor recorde e temporais no Natal: Curitiba registrou 33,7°C nesta sexta-feira de Natal, igualando a temperatura mais alta do ano na capita...",
+    "file": "data/editions/fatos_da_regiao_2026-12-25_232218.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-25_181851",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-25",
+    "time": "18:18",
+    "summary": "Curitiba fecha acordo milionário para frota elétrica e energia solar: Curitiba assinará na próxima segunda-feira (28), em Brasília, um contr...",
+    "file": "data/editions/fatos_da_regiao_2026-12-25_181851.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-25",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-25",
+    "time": "15:44",
+    "summary": "[STF Anula Decisão e Garante Aripiprazol]: O ministro Luiz Fux, do Supremo Tribunal Federal (STF), anulou uma decisão do Tribunal de Justiça...",
+    "file": "data/editions/noticias_autismo_2026-12-25.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-25",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-25",
+    "time": "14:41",
+    "summary": "Calor extremo e Alerta Laranja de tempestades: O feriado de Natal é marcado por temperaturas escaldantes que ultrapassam os 32°C no estado (...",
+    "file": "data/editions/fatos_da_regiao_2026-12-25.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-24_233743",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-24",
+    "time": "23:37",
+    "summary": "Onda de Calor Extremo e Recordes de Temperatura: A véspera de Natal foi marcada por temperaturas recordes no Paraná, com cerca de 18 cidades...",
+    "file": "data/editions/fatos_da_regiao_2026-12-24_233743.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-24_181806",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-24",
+    "time": "18:18",
+    "summary": "Onda de calor extremo e recordes de temperatura na véspera de Natal: A véspera de Natal foi marcada por um cenário de \"forno\" em Curitiba, L...",
+    "file": "data/editions/fatos_da_regiao_2026-12-24_181806.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-24",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-24",
+    "time": "15:46",
+    "summary": "[Ministério Público Federal apura uso de emendas para terapias sem respaldo científico]: O MPF abriu investigações para apurar o direcioname...",
+    "file": "data/editions/noticias_autismo_2026-12-24.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-24",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-24",
+    "time": "14:41",
+    "summary": "Tragédia e violência no trânsito do Litoral e da Capital: Um grave acidente na véspera de Natal envolvendo dois automóveis resultou na morte...",
+    "file": "data/editions/fatos_da_regiao_2026-12-24.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-23_234152",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-23",
+    "time": "23:41",
+    "summary": "Gleisi Hoffmann confirmada no Ministério do Desenvolvimento Social: O presidente Lula anunciou novos nomes para a composição ministerial, co...",
+    "file": "data/editions/fatos_da_regiao_2026-12-23_234152.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-23_181904",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-23",
+    "time": "18:19",
+    "summary": "Calor Extremo e Recordes no Estado: O Paraná enfrentou um dia escaldante nesta quarta-feira (23), com 19 cidades registrando recorde de calo...",
+    "file": "data/editions/fatos_da_regiao_2026-12-23_181904.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-23",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-23",
+    "time": "16:01",
+    "summary": "[Retrospectiva: Fernando Pereira criou leis que fazem diferença no dia a dia do alagoano; mandato foi marcado pela presença por toda Alagoas...",
+    "file": "data/editions/noticias_autismo_2026-12-23.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-23",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-23",
+    "time": "14:52",
+    "summary": "Inquérito Civil contra a Copel por Apagões Rurais: O Ministério Público abriu inquérito civil para investigar falhas, oscilações de energia ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-23.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-22_232735",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-22",
+    "time": "23:27",
+    "summary": "Acidente grave na BR-277 com técnico de futebol: O técnico Mozart (ex-Coritiba e recentemente anunciado pelo Mirassol) escapou ileso de um e...",
+    "file": "data/editions/fatos_da_regiao_2026-12-22_232735.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-22_182742",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-22",
+    "time": "18:27",
+    "summary": "Ministério das Mulheres e Itaipu inauguram Casa da Mulher Brasileira de Fronteira: Foz do Iguaçu passa a contar com o primeiro equipamento d...",
+    "file": "data/editions/fatos_da_regiao_2026-12-22_182742.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-22",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-22",
+    "time": "16:22",
+    "summary": "Ministério da Saúde adia novamente implantação da CID-11 no Brasil e deixa transição sem data definida: A pasta postergou por prazo indeterm...",
+    "file": "data/editions/noticias_autismo_2026-12-22.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-22_145727",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-22",
+    "time": "14:57",
+    "summary": "Operação da Polícia Federal atinge Curitiba e Foz do Iguaçu: Alvos em endereços ligados a figuras públicas como Flávio Bolsonaro e Willer To...",
+    "file": "data/editions/fatos_da_regiao_2026-12-22_145727.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-22",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-22",
+    "time": "00:22",
+    "summary": "Verão estreia com calor escaldante e máximas próximas de 38°C no estado: O início oficial do verão trouxe marcas históricas ao Paraná. Fazen...",
+    "file": "data/editions/fatos_da_regiao_2026-12-22.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-21_200023",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-21",
+    "time": "20:00",
+    "summary": "Verão começa com recorde histórico de calor de 37,9°C na RMC: O início oficial da estação mais quente do ano foi marcado por temperaturas ex...",
+    "file": "data/editions/fatos_da_regiao_2026-12-21_200023.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-21",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-21",
+    "time": "18:04",
+    "summary": "[Estudo aponta novos caminhos para o diagnóstico precoce do autismo em meninas]: Pesquisas recentes destacam como características fenotípica...",
+    "file": "data/editions/noticias_autismo_2026-12-21.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-21",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-21",
+    "time": "17:12",
+    "summary": "Adiamento da Reforma Tributária e Pressão de Fim de Ano: O ministro Dias Toffoli homologou acordo para adiar a entrada em vigor da nova trib...",
+    "file": "data/editions/fatos_da_regiao_2026-12-21.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-20_221754",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-20",
+    "time": "22:17",
+    "summary": "Governo Federal pede ao STF adiamento da Reforma Tributária: A Advocacia-Geral da União (AGU) protocolou pedido ao ministro Dias Toffoli par...",
+    "file": "data/editions/fatos_da_regiao_2026-12-20_221754.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-20_170433",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-20",
+    "time": "17:04",
+    "summary": "[Anúncio Ministerial e Vínculo Paranaense]: O presidente Lula anunciou o diplomata Audo Araújo Faleiro, formado em Agronomia pela Universida...",
+    "file": "data/editions/fatos_da_regiao_2026-12-20_170433.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-20",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-20",
+    "time": "14:21",
+    "summary": "[Senado aprova triagem do desenvolvimento infantil no SUS]: O Senado Federal aprovou o projeto que institui a triagem sistemática do desenvo...",
+    "file": "data/editions/noticias_autismo_2026-12-20.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-20",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-20",
+    "time": "13:06",
+    "summary": "Aeroporto Afonso Pena projeta movimento de 226 mil passageiros para o fim de ano: O principal terminal aeroportuário do estado, localizado e...",
+    "file": "data/editions/fatos_da_regiao_2026-12-20.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-19_220323",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-19",
+    "time": "22:03",
+    "summary": "Chuva contínua provoca seis novas interdições em rodovias do Paraná: As precipitações persistentes ao longo da semana comprometeram a segura...",
+    "file": "data/editions/fatos_da_regiao_2026-12-19_220323.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-19_164953",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-19",
+    "time": "16:49",
+    "summary": "[Rodovias e Interior sob Alerta de Temporal]: O Paraná segue sob forte alerta meteorológico para tempestades, granizo e ventos fortes devido...",
+    "file": "data/editions/fatos_da_regiao_2026-12-19_164953.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-19",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-19",
+    "time": "14:08",
+    "summary": "Pesquisa aponta diferenças precoces no autismo entre meninos e meninas: Um levantamento recente publicado pela Folha de S.Paulo destaca que ...",
+    "file": "data/editions/noticias_autismo_2026-12-19.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-19",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-19",
+    "time": "12:52",
+    "summary": "Alerta Máximo de Ciclone e Chuvas Intensas: Um novo sistema ciclônico que atua na região Sul do Brasil elevou o risco de temporais severos n...",
+    "file": "data/editions/fatos_da_regiao_2026-12-19.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-18_222136",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-18",
+    "time": "22:21",
+    "summary": "Impasse na Diplomação e Cobrança Institucional: O presidente do TRE-PR, desembargador Luciano Carrasco Falavinha Souza, prestou esclarecimen...",
+    "file": "data/editions/fatos_da_regiao_2026-12-18_222136.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-18_173245",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-18",
+    "time": "17:32",
+    "summary": "[SEGUNDA-FEIRA, A FOLHA É MAIS DIGITAL DO QUE NUNCA](https://www.folhadelondrina.com.br/geral/segunda-feira-a-folha-e-mais-digital-do-que-nu...",
+    "file": "data/editions/fatos_da_regiao_2026-12-18_173245.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-18",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-18",
+    "time": "14:46",
+    "summary": "STF barra discriminação por nível de suporte e garante isenções fiscais: O Supremo Tribunal Federal consolidou o entendimento de que o nível...",
+    "file": "data/editions/noticias_autismo_2026-12-18.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-18",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-18",
+    "time": "13:51",
+    "summary": "Pedágio da BR-116 terá alta de 18,6%, mas trará isenção a motos e desconto para frequentes: A tarifa do trecho entre Curitiba e São Paulo (R...",
+    "file": "data/editions/fatos_da_regiao_2026-12-18.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-17_223015",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-17",
+    "time": "22:30",
+    "summary": "Reviravolta na diplomação de Deltan Dallagnol: Após intensa disputa jurídica e suspensão inicial por ordem do TSE, o ministro Luiz Fux (STF)...",
+    "file": "data/editions/fatos_da_regiao_2026-12-17_223015.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-17_173354",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-17",
+    "time": "17:33",
+    "summary": "Deltan Dallagnol é oficialmente diplomado senador pelo Paraná em meio a disputa no TSE e STF: O ex-procurador e senador eleito Deltan Dallag...",
+    "file": "data/editions/fatos_da_regiao_2026-12-17_173354.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-17",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-17",
+    "time": "14:56",
+    "summary": "Câmara aprova Política Nacional de Educação Inclusiva sem exigência de laudo para matrícula: O Projeto de Lei garante a matrícula e o Atendi...",
+    "file": "data/editions/noticias_autismo_2026-12-17.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-17",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-17",
+    "time": "14:12",
+    "summary": "Imbróglio no TSE e indefinição na diplomação de Deltan Dallagnol: O Tribunal Superior Eleitoral (TSE) formou maioria contrária ao registro d...",
+    "file": "data/editions/fatos_da_regiao_2026-12-17.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-16_232942",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-16",
+    "time": "23:29",
+    "summary": "[Decisão Histórica no Interior]: A Câmara de Londrina rejeitou o orçamento municipal previsto para 2027 por constatar que a proposta não con...",
+    "file": "data/editions/fatos_da_regiao_2026-12-16_232942.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-16_200519",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-16",
+    "time": "20:05",
+    "summary": "Reviravolta jurídica mantém diplomação de Deltan Dallagnol no Paraná: O ministro Luiz Fux, do STF, suspendeu monocraticamente a decisão ante...",
+    "file": "data/editions/fatos_da_regiao_2026-12-16_200519.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-16_180702",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-16",
+    "time": "18:07",
+    "summary": "Câmara avança com projeto que dispensa laudo médico para atendimento escolar inclusivo: Relatora defendeu proposta que visa garantir o apoio...",
+    "file": "data/editions/noticias_autismo_2026-12-16_180702.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-16_171646",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-16",
+    "time": "17:16",
+    "summary": "Batalha jurídica no STF sobre diplomação de Deltan Dallagnol ao Senado: O ministro Luiz Fux suspendeu a liminar concedida por Flávio Dino e ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-16_171646.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-16_065154",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-16",
+    "time": "06:51",
+    "summary": "[Escala 5x2] STF forma maioria e mantém início da nova escala de trabalho para esta quarta-feira: O Supremo Tribunal Federal formou maioria ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-16_065154.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-16_044206",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-16",
+    "time": "04:42",
+    "summary": "STF mantém início da escala 5x2 e jornada cai para 42 horas: Por maioria, o Supremo Tribunal Federal rejeitou pedidos de adiamento e manteve...",
+    "file": "data/editions/fatos_da_regiao_2026-12-16_044206.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-16",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-16",
+    "time": "02:58",
+    "summary": "[Câmara avança com propostas de formação continuada para inclusão escolar de alunos autistas](https://news.google.com/rss/articles/CBMi6AFBV...",
+    "file": "data/editions/noticias_autismo_2026-12-16.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-16",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-16",
+    "time": "02:00",
+    "summary": "STF mantém início da escala 5x2 e jornada reduzida para 42 horas: Com placar de 6 a 0 no plenário virtual, o Supremo Tribunal Federal rejeit...",
+    "file": "data/editions/fatos_da_regiao_2026-12-16.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-15_130357",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-15",
+    "time": "13:03",
+    "summary": "[Moro anuncia o londrinense Bruno Ubiratan para a presidência da Cohapar](https://www.folhadelondrina.com.br/politica/moro-anuncia-o-londrin...",
+    "file": "data/editions/fatos_da_regiao_2026-12-15_130357.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-15_093949",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-15",
+    "time": "09:39",
+    "summary": "Frota policial reforçada com blindados de guerra: O Paraná incorporou à frota de suas forças de segurança seis veículos blindados do mesmo m...",
+    "file": "data/editions/fatos_da_regiao_2026-12-15_093949.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-15",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-15",
+    "time": "07:05",
+    "summary": "[ABRA questiona propostas do Estatuto do Autismo]: A Associação Brasileira para Ação por Direitos das Pessoas Autistas (ABRA) manifestou pre...",
+    "file": "data/editions/noticias_autismo_2026-12-15.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-15",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-15",
+    "time": "05:35",
+    "summary": "Câmara de Curitiba aprova o novo Plano Diretor: O plenário da Câmara Municipal aprovou as novas diretrizes que vão orientar o planejamento u...",
+    "file": "data/editions/fatos_da_regiao_2026-12-15.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-14_070026",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-14",
+    "time": "07:00",
+    "summary": "[China autoriza sete frigoríficos brasileiros a exportar carnes - Tribuna do Paraná](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSG...",
+    "file": "data/editions/fatos_da_regiao_2026-12-14_070026.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-14",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-14",
+    "time": "03:26",
+    "summary": "Curitiba avança para transformar Guarda Municipal em Polícia Municipal: A Prefeitura iniciou o processo de alteração da Lei Orgânica do muni...",
+    "file": "data/editions/fatos_da_regiao_2026-12-14.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-14",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-14",
+    "time": "00:47",
+    "summary": "[Curitiba Triplica Vagas e Amplia Atendimento com o Programa Encantar]: A capital paranaense expandiu expressivamente sua rede de suporte ao...",
+    "file": "data/editions/noticias_autismo_2026-12-14.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-13_232658",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-13",
+    "time": "23:26",
+    "summary": "Tragédia e Interdição Total na BR-116 após Colisão com Morte: Um grave acidente envolvendo dois caminhões e um automóvel Chevrolet Celta res...",
+    "file": "data/editions/fatos_da_regiao_2026-12-13_232658.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-13_064111",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-13",
+    "time": "06:41",
+    "summary": "Acordo histórico destina mais de 5 mil hectares à reforma agrária: Após 18 anos de disputa judicial, um acordo homologado em Curitiba prevê ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-13_064111.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-13",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-13",
+    "time": "03:25",
+    "summary": "Acordo histórico destina mais de 5 mil hectares à reforma agrária: Após 18 anos de disputa judicial, um acordo homologado em Curitiba prevê ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-13.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-13",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-13",
+    "time": "01:29",
+    "summary": "Programa Encantar em Curitiba amplia capacidade de atendimento: A iniciativa municipal mais que triplicou suas vagas, alcançando a marca de ...",
+    "file": "data/editions/noticias_autismo_2026-12-13.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-12_234919",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-12",
+    "time": "23:49",
+    "summary": "Acordo histórico destina mais de 5 mil hectares à reforma agrária no Paraná: Após 18 anos de impasses judiciais e disputas, um acordo homolo...",
+    "file": "data/editions/fatos_da_regiao_2026-12-12_234919.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-12_085207",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-12",
+    "time": "08:52",
+    "summary": "PGR pede adiamento da transição para o fim da escala 6x1: O procurador-geral da República, Paulo Gonet, enviou parecer ao Supremo Tribunal F...",
+    "file": "data/editions/fatos_da_regiao_2026-12-12_085207.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-12_051258",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-12",
+    "time": "05:12",
+    "summary": "TRE-PR mantém cassação da chapa de Morretes e determina novas eleições: O Tribunal Regional Eleitoral do Paraná manteve, por unanimidade, a ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-12_051258.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-12",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-12",
+    "time": "02:54",
+    "summary": "[Alerta sobre Desinformação] TikTok: 73% dos vídeos informativos sobre autismo contêm desinformação: Estudo recente apontou que quase três q...",
+    "file": "data/editions/noticias_autismo_2026-12-12.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-12",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-12",
+    "time": "01:08",
+    "summary": "TRE-PR mantém cassação de prefeito e vice de Morretes: O Tribunal Regional Eleitoral do Paraná confirmou a cassação dos mandatos do prefeito...",
+    "file": "data/editions/fatos_da_regiao_2026-12-12.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-11_083534",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-11",
+    "time": "08:35",
+    "summary": "Aprovação do Ajuste Fiscal e Tributação de LCAs e LCIs: A Câmara dos Deputados concluiu na madrugada desta sexta-feira (11) a votação do pac...",
+    "file": "data/editions/fatos_da_regiao_2026-12-11_083534.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-11_050444",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-11",
+    "time": "05:04",
+    "summary": "Gasolina no Paraná é a mais cara do Sul e apresenta variação superior a R$ 1 por litro: Levantamento aponta que o Paraná lidera os preços do...",
+    "file": "data/editions/fatos_da_regiao_2026-12-11_050444.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-11",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-11",
+    "time": "02:53",
+    "summary": "MPF investiga Aeroporto de Manaus por ausência de sala multissensorial: O Ministério Público Federal instaurou procedimento para apurar a fa...",
+    "file": "data/editions/noticias_autismo_2026-12-11.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-11",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-11",
+    "time": "01:21",
+    "summary": "Impacto Fiscal e Bolsas em Queda: A aprovação do pacote fiscal e de alterações tributárias no Congresso repercutiu fortemente nos mercados. ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-11.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-10_072715",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-10",
+    "time": "07:27",
+    "summary": "[Putin exige que Macron e Burnham neguem pessoalmente suposta conversa vazada](https://www.gazetadopovo.com.br/mundo/putin-exige-que-macron-...",
+    "file": "data/editions/fatos_da_regiao_2026-12-10_072715.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-10",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-10",
+    "time": "03:15",
+    "summary": "Paraná sob alerta laranja para temporais após fortes chuvas: O estado ainda contabiliza os prejuízos deixados por tempestades recentes enqua...",
+    "file": "data/editions/fatos_da_regiao_2026-12-10.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-10",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-10",
+    "time": "00:06",
+    "summary": "[Projeto avança para tornar o laudo de autismo permanente e segue para o Senado]: Proposta de autoria do deputado Marcos Tavares avança no L...",
+    "file": "data/editions/noticias_autismo_2026-12-10.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-09_222747",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-09",
+    "time": "22:27",
+    "summary": "Aprovada por unanimidade a PEC das Polícias Municipais na Alep: A Assembleia Legislativa do Paraná aprovou por unanimidade a Proposta de Eme...",
+    "file": "data/editions/fatos_da_regiao_2026-12-09_222747.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-09",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-09",
+    "time": "03:47",
+    "summary": "Alep aprova reforma administrativa e reduz secretarias: A Assembleia Legislativa do Paraná aprovou o projeto de reforma administrativa do go...",
+    "file": "data/editions/fatos_da_regiao_2026-12-09.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-08_225113",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-08",
+    "time": "22:51",
+    "summary": "Alep aprova Reforma Administrativa para a gestão Moro: A Assembleia Legislativa do Paraná aprovou o projeto que reorganiza a estrutura do Ex...",
+    "file": "data/editions/fatos_da_regiao_2026-12-08_225113.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-08",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-08",
+    "time": "20:35",
+    "summary": "Berenice Piana é escolhida para a Subsecretaria de Inclusão no RJ: Idealizadora da histórica Lei do Autismo (Lei 12.764/12), Berenice Piana ...",
+    "file": "data/editions/noticias_autismo_2026-12-08.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-08_192106",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-08",
+    "time": "19:21",
+    "summary": "Aprovação da Reforma Administrativa na Alep: A Assembleia Legislativa do Paraná aprovou, em segundo turno, a reforma administrativa que redu...",
+    "file": "data/editions/fatos_da_regiao_2026-12-08_192106.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-08_044439",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-08",
+    "time": "04:44",
+    "summary": "Cesta de Natal mais cara e impactos econômicos: O custo da cesta de Natal no Paraná registra sua maior alta dos últimos três anos, com o Índ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-08_044439.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-08",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-08",
+    "time": "02:00",
+    "summary": "Novo Ajuste Fiscal e Impacto no Bolso do Paranaense: O governo federal anunciou um novo pacote fiscal que tenta taxar títulos incentivados (...",
+    "file": "data/editions/fatos_da_regiao_2026-12-08.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-07",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-07",
+    "time": "23:03",
+    "summary": "Escola Particular é Denunciada por Condicionar Bolsa de Mérito ao Diagnóstico de Autismo: Uma instituição particular de ensino em Pirassunun...",
+    "file": "data/editions/noticias_autismo_2026-12-07.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-07_212843",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-07",
+    "time": "21:28",
+    "summary": "Impacto do Pacote Fiscal na Economia: O dólar comercial encerrou esta segunda-feira (7) cotado a R$ 5,69, registrando queda de 0,24% após o ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-07_212843.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-07",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-07",
+    "time": "00:32",
+    "summary": "Paraná lidera proporção nacional de jovens no Ensino Médio na idade certa: Dados divulgados pelo IBGE apontam que o estado atingiu uma taxa ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-07.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-06_194653",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-06",
+    "time": "19:46",
+    "summary": "Paraná lidera acesso ao Ensino Médio e Superior no país: Dados divulgados pelo IBGE apontam que o estado registrou a maior proporção naciona...",
+    "file": "data/editions/fatos_da_regiao_2026-12-06_194653.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-06",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-06",
+    "time": "17:34",
+    "summary": "[Comissão aprova oferta de tecnologias pelo SUS para diagnóstico precoce do autismo](https://news.google.com/rss/articles/CBMiugFBVV95cUxNZm...",
+    "file": "data/editions/noticias_autismo_2026-12-06.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-06_161520",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-06",
+    "time": "16:15",
+    "summary": "[Procons Notificam Copel por Quedas de Energia]: Órgãos de defesa do consumidor de Londrina e de mais de 50 cidades paranaenses notificaram ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-06_161520.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-06",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-06",
+    "time": "00:17",
+    "summary": "Pobreza em queda no Paraná, mas extrema pobreza avança em Curitiba: Dados divulgados pelo IBGE apontam um cenário contraditório no estado: e...",
+    "file": "data/editions/fatos_da_regiao_2026-12-06.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-05_194244",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-05",
+    "time": "19:42",
+    "summary": "Queda histórica na pobreza no Paraná contrasta com alta da extrema pobreza em Curitiba: Dados recentes indicam que o estado registrou uma re...",
+    "file": "data/editions/fatos_da_regiao_2026-12-05_194244.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-05",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-05",
+    "time": "17:31",
+    "summary": "Comissão aprova oferta de tecnologias pelo SUS para diagnóstico precoce do autismo: A Comissão de Saúde da Câmara dos Deputados aprovou o pa...",
+    "file": "data/editions/noticias_autismo_2026-12-05.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-05_161415",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-05",
+    "time": "16:14",
+    "summary": "Apreensões massivas de drogas e contrabando nas rodovias e fronteiras paranaenses: A Polícia Rodoviária Federal (PRF) interceptou carregamen...",
+    "file": "data/editions/fatos_da_regiao_2026-12-05_161415.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-05",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-05",
+    "time": "00:39",
+    "summary": "Porto de Paranaguá registra salto de 53% na movimentação de cargas de outros estados em uma década: A Unidade da Receita Federal no litoral ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-05.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-04_201518",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-04",
+    "time": "20:15",
+    "summary": "Paraná dispara em ranking nacional do ensino superior: O estado registrou um salto expressivo e subiu da 8ª para a 2ª posição no ranking nac...",
+    "file": "data/editions/fatos_da_regiao_2026-12-04_201518.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-04",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-04",
+    "time": "17:53",
+    "summary": "[Comissão aprova tecnologia e ampliação de diagnóstico no SUS]: Projetos e comissões avançaram na oferta de novas tecnologias para o diagnós...",
+    "file": "data/editions/noticias_autismo_2026-12-04.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-04_164249",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-04",
+    "time": "16:42",
+    "summary": "Curitiba é a 3ª capital com menor pobreza do Brasil e vira modelo urbano em Nova York: Levantamento da Síntese de Indicadores Sociais do IBG...",
+    "file": "data/editions/fatos_da_regiao_2026-12-04_164249.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-04",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-04",
+    "time": "08:04",
+    "summary": "IPVA mais barato amplia frota pagante, mas arrecadação do Paraná recua R$ 2,1 bilhões: A redução da alíquota do imposto de 3,5% para 1,9% no...",
+    "file": "data/editions/fatos_da_regiao_2026-12-04.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-03_183454",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-03",
+    "time": "18:34",
+    "summary": "Congresso promulga PEC da Segurança e Lula recria Ministério para Alckmin: O Congresso Nacional promulgou a Proposta de Emenda à Constituiçã...",
+    "file": "data/editions/fatos_da_regiao_2026-12-03_183454.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-03_150920",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-03",
+    "time": "15:09",
+    "summary": "Congresso promulga PEC da Segurança Pública: Em sessão solene nesta quinta-feira (3), o Congresso Nacional promulgou a Proposta de Emenda à ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-03_150920.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-03",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-03",
+    "time": "12:05",
+    "summary": "[Defensoria Pública garante limite de coparticipação em tratamentos de TEA em Alagoas]: A Defensoria Pública do Estado de Alagoas garantiu j...",
+    "file": "data/editions/noticias_autismo_2026-12-03.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-03",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-03",
+    "time": "10:19",
+    "summary": "Paraná registra índice de elucidação de homicídios duas vezes superior à média nacional: Dados divulgados pelo governo estadual apontam que ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-03.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-02_142838",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-02",
+    "time": "14:28",
+    "summary": "Três rodovias do Paraná terão novas tarifas de pedágio a partir desta sexta-feira: Motoristas que circulam pelo estado devem se preparar par...",
+    "file": "data/editions/fatos_da_regiao_2026-12-02_142838.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-02_105222",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-02",
+    "time": "10:52",
+    "summary": "Tribunal de Justiça mantém multa milionária a pais que recusaram vacina contra Covid: O TJPR manteve, por unanimidade, a condenação de uma f...",
+    "file": "data/editions/fatos_da_regiao_2026-12-02_105222.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-12-02",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-12-02",
+    "time": "07:55",
+    "summary": "Araguaína inova com tecnologia de realidade virtual para o espectro: O município tocantinense tornou-se a primeira cidade do Brasil a adquir...",
+    "file": "data/editions/noticias_autismo_2026-12-02.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-02",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-02",
+    "time": "05:55",
+    "summary": "TJPR mantém multa de R$ 500 mil a pais que recusaram vacinação infantil: O Tribunal de Justiça do Paraná reafirmou a decisão que cobra mais ...",
+    "file": "data/editions/fatos_da_regiao_2026-12-02.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-01_075746",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-01",
+    "time": "07:57",
+    "summary": "Feminicídio seguido de tentativa de suicídio no Xaxim: Uma mulher de 30 anos, identificada como Jhenifer, foi morta a tiros na cabeça pelo p...",
+    "file": "data/editions/fatos_da_regiao_2026-12-01_075746.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-12-01",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-12-01",
+    "time": "03:52",
+    "summary": "Queda de Helicóptero do Samu em Rolândia: Um helicóptero do Serviço de Atendimento Móvel de Urgência (Samu), com base em Maringá, caiu em um...",
+    "file": "data/editions/fatos_da_regiao_2026-12-01.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-30",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-30",
+    "time": "23:09",
+    "summary": "[Expansão e Parcerias para o Atendimento Especializado]: O Instituto do Autismo uniu-se à WeScale com o objetivo de expandir e democratizar ...",
+    "file": "data/editions/noticias_autismo_2026-11-30.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-30_210224",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-30",
+    "time": "21:02",
+    "summary": "Alckmin no Ministério da Segurança Pública e novos rumos econômicos: O presidente Lula anunciou que o vice-presidente Geraldo Alckmin comand...",
+    "file": "data/editions/fatos_da_regiao_2026-11-30_210224.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-30",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-30",
+    "time": "00:28",
+    "summary": "Acidente em competição off-road deixa feridos em Maringá: Um carro de competição perdeu o controle e atingiu a arquibancada durante uma prov...",
+    "file": "data/editions/fatos_da_regiao_2026-11-30.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-29_194034",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-29",
+    "time": "19:40",
+    "summary": "Curitiba e Região Metropolitana contam com mais de 7 mil vagas de emprego disponíveis: Agências de emprego da capital e cidades vizinhas abr...",
+    "file": "data/editions/fatos_da_regiao_2026-11-29_194034.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-29",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-29",
+    "time": "17:33",
+    "summary": "Santa Catarina ultrapassa a marca de 55 mil Carteiras de Identificação da Pessoa Autista emitidas: O estado consolidou a emissão de mais de ...",
+    "file": "data/editions/noticias_autismo_2026-11-29.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-29_161231",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-29",
+    "time": "16:12",
+    "summary": "Alerta de Tempo Severo e Risco de Tornados: Especialistas e institutos de meteorologia alertam que o Paraná pode enfrentar um período prolon...",
+    "file": "data/editions/fatos_da_regiao_2026-11-29_161231.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-29",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-29",
+    "time": "00:03",
+    "summary": "Crise de abastecimento de água afeta moradores e comércios no Hauer: Moradores e comerciantes do bairro Hauer, em Curitiba, enfrentam mais d...",
+    "file": "data/editions/fatos_da_regiao_2026-11-29.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-28_192940",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-28",
+    "time": "19:29",
+    "summary": "Crise de abastecimento no Hauer completa mais de 50 horas sem água: Moradores e comerciantes do bairro Hauer, em Curitiba, enfrentam caixas-...",
+    "file": "data/editions/fatos_da_regiao_2026-11-28_192940.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-28",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-28",
+    "time": "17:07",
+    "summary": "Recusa de matrícula por diagnóstico de autismo configura dano moral: Decisão jurídica recente reforça o entendimento de que negar vaga escol...",
+    "file": "data/editions/noticias_autismo_2026-11-28.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-28_155316",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-28",
+    "time": "15:53",
+    "summary": "Laudo comprova intoxicação por Rivotril em bebê em creche no Paraná: Exames toxicológicos conduzidos pela Polícia Civil confirmaram a presen...",
+    "file": "data/editions/fatos_da_regiao_2026-11-28_155316.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-28",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-28",
+    "time": "00:56",
+    "summary": "Dólar cai forte e fecha cotado a R$ 5,51 após mudanças econômicas: A moeda americana registrou uma queda de quase 4% no encerramento da últi...",
+    "file": "data/editions/fatos_da_regiao_2026-11-28.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-27_210207",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-27",
+    "time": "21:02",
+    "summary": "Dólar despenca e fecha cotado a R$ 5,51 impulsionado por mudança ministerial: A moeda americana registrou forte queda de quase 4% nesta sext...",
+    "file": "data/editions/fatos_da_regiao_2026-11-27_210207.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-27",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-27",
+    "time": "18:19",
+    "summary": "Justiça condena escola por recusa de matrícula e reforça combate à discriminação: Decisão judicial em Piracicaba condenou uma instituição de...",
+    "file": "data/editions/noticias_autismo_2026-11-27.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-27_165547",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-27",
+    "time": "16:55",
+    "summary": "Paraná registra segunda maior safra da história: O estado fechou o ciclo com 46,9 milhões de toneladas de grãos, alcançando o segundo maior ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-27_165547.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-27",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-27",
+    "time": "01:17",
+    "summary": "Obras do Novo Inter 2 geram bloqueios de trânsito no bairro Hauer nesta sexta-feira: Motoristas que circulam pela Zona Sul de Curitiba devem...",
+    "file": "data/editions/fatos_da_regiao_2026-11-27.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-26_213441",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-26",
+    "time": "21:34",
+    "summary": "Indicação de Luiz Carlos Trabuco para o Ministério da Fazenda impulsiona mercado financeiro: O banqueiro Luiz Carlos Trabuco Cappi aceitou o...",
+    "file": "data/editions/fatos_da_regiao_2026-11-26_213441.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-26",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-26",
+    "time": "18:35",
+    "summary": "Policial ambiental é afastado após agredir criança autista de 8 anos em escola de Mato Grosso: Um policial militar ambiental foi formalmente...",
+    "file": "data/editions/noticias_autismo_2026-11-26.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-26_170823",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-26",
+    "time": "17:08",
+    "summary": "Passarela das Cataratas do Iguaçu Interditada: A passarela do Parque Nacional do Iguaçu, em Foz do Iguaçu, precisou ser interditada temporar...",
+    "file": "data/editions/fatos_da_regiao_2026-11-26_170823.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-26",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-26",
+    "time": "01:11",
+    "summary": "Modernização de Sistema de Transmissão de Energia com Recursos de Itaipu: Foi concluída a revitalização do sistema que interliga Foz do Igua...",
+    "file": "data/editions/fatos_da_regiao_2026-11-26.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-25_212000",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-25",
+    "time": "21:20",
+    "summary": "Modernização do sistema de transmissão elétrica com recursos de Itaipu: Foi concluída a revitalização do sistema de transmissão em corrente ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-25_212000.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-25",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-25",
+    "time": "18:43",
+    "summary": "Violência em sala de aula mobiliza repúdio e resulta em afastamento de policial em MT: Imagens de monitoramento de uma escola municipal em B...",
+    "file": "data/editions/noticias_autismo_2026-11-25.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-25_172750",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-25",
+    "time": "17:27",
+    "summary": "[Vereadora se desculpa publicamente após defender “tiro” no ministro Alexandre de Moraes;veja o vídeo](https://www.bandab.com.br/politica/ve...",
+    "file": "data/editions/fatos_da_regiao_2026-11-25_172750.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-25",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-25",
+    "time": "01:54",
+    "summary": "Chuva intensa e ventos fortes deixam quase 175 mil unidades sem energia no Paraná: A passagem de uma frente fria pelo estado provocou fortes...",
+    "file": "data/editions/fatos_da_regiao_2026-11-25.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-24_214408",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-24",
+    "time": "21:44",
+    "summary": "Chuva e Ventos Fortes Desligam o Estado: Fortes temporais com ventos de até 85 km/h provocados pela passagem de uma frente fria atingiram o ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-24_214408.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-24",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-24",
+    "time": "19:28",
+    "summary": "[Grave Violação] Policial militar é filmado arrastando e agredindo aluno autista em sala de aula em MT: Um estudante no espectro autista (ní...",
+    "file": "data/editions/noticias_autismo_2026-11-24.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-24_180853",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-24",
+    "time": "18:08",
+    "summary": "Gover",
+    "file": "data/editions/fatos_da_regiao_2026-11-24_180853.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-24",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-24",
+    "time": "03:06",
+    "summary": "Temporais devastam a RMC e o Interior com alagamentos e mortes em Campo Largo: Fortes chuvas registradas nas últimas horas causaram enchente...",
+    "file": "data/editions/fatos_da_regiao_2026-11-24.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-23_235353",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-23",
+    "time": "23:53",
+    "summary": "Tragédia por alagamento em Campo Largo: Um casal de idosos com mobilidade reduzida morreu afogado após uma forte enchente invadir sua residê...",
+    "file": "data/editions/fatos_da_regiao_2026-11-23_235353.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-23",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-23",
+    "time": "20:55",
+    "summary": "Decisões judiciais reforçam obrigatoriedade de cobertura de tratamentos por planos de saúde: Tribunais em diferentes estados, como Rio de Ja...",
+    "file": "data/editions/noticias_autismo_2026-11-23.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-23",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-23",
+    "time": "19:37",
+    "summary": "Prefeitura de Curitiba prevê aumento salarial para 14 mil servidores: A administração municipal encaminhou estudo para conceder reajuste de ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-23.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-22_235053",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-22",
+    "time": "23:50",
+    "summary": "Tempestades severas deixam rastro de destruição e mais de 250 casas danificadas no Paraná: O novo alerta amarelo emitido pelo Inmet confirmo...",
+    "file": "data/editions/fatos_da_regiao_2026-11-22_235053.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-22_184540",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-22",
+    "time": "18:45",
+    "summary": "Restabelecimento de energia e impactos de temporais: Dois dias após as fortes chuvas que atingiram o estado, a Copel informou que o fornecim...",
+    "file": "data/editions/fatos_da_regiao_2026-11-22_184540.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-22",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-22",
+    "time": "16:42",
+    "summary": "[TCE cobra plano em 30 dias para atendimento de alunos autistas em Balneário Camboriú]: O Tribunal de Contas apontou falhas graves na rede m...",
+    "file": "data/editions/noticias_autismo_2026-11-22.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-22",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-22",
+    "time": "15:28",
+    "summary": "Restabelecimento de energia e impactos de temporais: Mesmo dois dias após os fortes temporais que atingiram o Paraná, cerca de 16,7 mil unid...",
+    "file": "data/editions/fatos_da_regiao_2026-11-22.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-21_231624",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-21",
+    "time": "23:16",
+    "summary": "Simepar confirma dois tornados no Paraná na última sexta-feira: O órgão estadual confirmou que os temporais que atingiram o estado deixaram ...",
+    "file": "data/editions/fatos_da_regiao_2026-11-21_231624.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-21_183846",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-21",
+    "time": "18:38",
+    "summary": "Simepar confirma dois tornados no Paraná no mesmo dia e distantes 427 km: O Sistema de Tecnologia e Monitoramento Ambiental do Paraná confir...",
+    "file": "data/editions/fatos_da_regiao_2026-11-21_183846.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "noticias_autismo_2026-11-21",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2026-11-21",
+    "time": "16:18",
+    "summary": "Projeto oferta terapias gratuitas a jovens autistas que enfrentam vácuo no SUS: Uma nova iniciativa passou a ofertar atendimento terapêutico...",
+    "file": "data/editions/noticias_autismo_2026-11-21.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-21_145703",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-21",
+    "time": "14:57",
+    "summary": "Temporal causa estragos, quedas de postes e deixa mais de 80 mil imóveis sem energia no Paraná: Fortes chuvas e vendavais atingiram diversas...",
+    "file": "data/editions/fatos_da_regiao_2026-11-21_145703.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-21",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Manhã (08h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-21",
+    "time": "00:15",
+    "summary": "Tempestades severas provocam estragos e deixam milhares sem luz no estado: Fortes temporais atingiram municípios paranaenses, com destaque p...",
+    "file": "data/editions/fatos_da_regiao_2026-11-21.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2026-11-20_194013",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2026-11-20",
+    "time": "19:40",
+    "summary": "Celulares disparam com alertas vermelhos e temporais castigam o Paraná: Moradores de Curitiba, da Região Metropolitana e de cidades do inter...",
+    "file": "data/editions/fatos_da_regiao_2026-11-20_194013.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
