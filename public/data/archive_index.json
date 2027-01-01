@@ -1,5 +1,59 @@
 [
   {
+    "id": "noticias_autismo_2027-01-01_190725",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2027-01-01",
+    "time": "19:07",
+    "summary": "Nova lei em Mato Grosso moderniza emissão e renovação da CIPTEA: O estado sancionou legislação que simplifica a emissão da Carteira de Ident...",
+    "file": "data/editions/noticias_autismo_2027-01-01_190725.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2027-01-01_190718",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2027-01-01",
+    "time": "19:07",
+    "summary": "Cuba abre visita a base bombardeada e nega foco ofensivo: Autoridades cubanas conduziram jornalistas a complexo militar-industrial atingido ...",
+    "file": "data/editions/noticias_brasil_2027-01-01_190718.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2027-01-01_190708",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2027-01-01",
+    "time": "19:07",
+    "summary": "Operação policial apreende 10 mil pedras de crack no Litoral: Uma ação da Polícia Civil do Paraná resultou na descoberta de um depósito do t...",
+    "file": "data/editions/fatos_da_regiao_2027-01-01_190708.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
+    ]
+  },
+  {
     "id": "noticias_autismo_2027-01-01_165413",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
@@ -13,24 +67,6 @@
       "Revista Autismo",
       "Google News Brasil",
       "Agência Brasil"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2027-01-01_155050",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
-    "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
-    "date": "2027-01-01",
-    "time": "15:50",
-    "summary": "[Lula Veta Trechos da LDO de 2027]: O presidente Luiz Inácio Lula da Silva vetou 97 dispositivos da Lei de Diretrizes Orçamentárias (LDO), i...",
-    "file": "data/editions/noticias_brasil_2027-01-01_155050.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
