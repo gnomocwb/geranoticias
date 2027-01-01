@@ -212,7 +212,7 @@ def main():
         "--model",
         type=str,
         default=DEFAULT_MODEL,
-        help="Modelo do Gemini a utilizar (padrão: gemini-2.5-flash)"
+        help=f"Modelo do Gemini a utilizar (padrão: {DEFAULT_MODEL})"
     )
     parser.add_argument(
         "--api-key",

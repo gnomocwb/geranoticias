@@ -3,10 +3,90 @@ import json
 import logging
 from datetime import datetime, timezone
 from typing import List, Dict, Any, Optional
+from .config import DEFAULT_MODEL
 from .deduplicator import ClusteredStory
 from .formatters import get_now_brt
 
 logger = logging.getLogger("news_briefing.synthesizer")
+
+# Ordem de fallback resiliente (evita aliases depreciados como gemini-3.7-flash -> gemini-3.8-flash)
+FALLBACK_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-4-hydrogen",
+]
+
+# Códigos/mensagens que justificam tentar imediatamente o próximo modelo candidato
+_FALLBACK_ERROR_MARKERS = (
+    "404",
+    "429",
+    "503",
+    "504",
+    "NOT_FOUND",
+    "UNAVAILABLE",
+    "DEADLINE_EXCEEDED",
+    "RESOURCE_EXHAUSTED",
+    "high demand",
+    "timeout",
+)
+
+
+def _generate_with_gemini_fallback(
+    prompt: str,
+    effective_key: str,
+    model_name: str,
+    label: str,
+) -> str:
+    """Chama a API Gemini com timeout controlado, sem retries longos internos e fallback rápido entre modelos."""
+    from google import genai
+    from google.genai import types
+
+    client = genai.Client(
+        api_key=effective_key,
+        http_options=types.HttpOptions(
+            timeout=45000,  # ms (API exige > 8s; 45s cobre briefings longos sem travar)
+            retry_options=types.HttpRetryOptions(attempts=1),  # Failover rápido em 503/504
+        ),
+    )
+
+    candidate_models = [model_name]
+    for fallback_m in FALLBACK_MODELS:
+        if fallback_m not in candidate_models:
+            candidate_models.append(fallback_m)
+
+    last_error: Optional[Exception] = None
+    for current_model in candidate_models:
+        config_kwargs: Dict[str, Any] = {
+            "temperature": 0.3,
+            "max_output_tokens": 6000,
+            "automatic_function_calling": types.AutomaticFunctionCallingConfig(disable=True),
+        }
+        if current_model in ("gemini-4-hydrogen", "gemini-3.8-flash"):
+            config_kwargs["thinking_config"] = types.ThinkingConfig(thinking_level="low")
+        config = types.GenerateContentConfig(**config_kwargs)
+
+        try:
+            logger.info(f"Tentando gerar {label} com o modelo: {current_model}")
+            response = client.models.generate_content(
+                model=current_model,
+                contents=prompt,
+                config=config,
+            )
+            if response and response.text:
+                logger.info(f"Síntese de {label} concluída com o modelo: {current_model}")
+                return response.text.strip()
+        except Exception as e:
+            last_error = e
+            err_str = str(e)
+            if any(marker.lower() in err_str.lower() for marker in _FALLBACK_ERROR_MARKERS):
+                logger.warning(
+                    f"Modelo {current_model} indisponível ({err_str[:80]}...). Tentando próximo modelo..."
+                )
+                continue
+            raise
+
+    raise RuntimeError(f"Nenhum modelo respondeu com sucesso: {last_error}")
 
 
 def get_edition_period_info(dt: Optional[datetime] = None) -> tuple:
@@ -112,7 +192,7 @@ Escreva agora o briefing completo em Markdown com formatação profissional, ele
 def generate_briefing_with_gemini(
     stories: List[ClusteredStory],
     api_key: Optional[str] = None,
-    model_name: str = "gemini-3.6-flash",
+    model_name: str = DEFAULT_MODEL,
     language: str = "pt-BR"
 ) -> str:
     """Gera o relatório executivo usando a API do Google Gemini."""
@@ -126,47 +206,8 @@ def generate_briefing_with_gemini(
         return generate_fallback_report(stories)
 
     try:
-        from google import genai
-        from google.genai import types
-
-        client = genai.Client(api_key=effective_key)
         prompt = build_editorial_prompt(stories, language=language)
-
-        config = types.GenerateContentConfig(
-            temperature=0.3,
-            max_output_tokens=4000,
-        )
-
-        # Lista de modelos candidatos resilientes
-        candidate_models = [model_name]
-        for fallback_m in ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.7-flash"]:
-            if fallback_m not in candidate_models:
-                candidate_models.append(fallback_m)
-
-        last_error = None
-        for current_model in candidate_models:
-            try:
-                logger.info(f"Tentando gerar síntese com o modelo: {current_model}")
-                response = client.models.generate_content(
-                    model=current_model,
-                    contents=prompt,
-                    config=config
-                )
-                if response and response.text:
-                    return response.text.strip()
-            except Exception as e:
-                last_error = e
-                err_str = str(e)
-                # Se for 404 (modelo descontinuado) ou 503 (alta demanda temporária), tenta o próximo candidato
-                if any(code in err_str for code in ["404", "503", "NOT_FOUND", "UNAVAILABLE", "high demand"]):
-                    logger.warning(f"Modelo {current_model} indisponível temporariamente ({err_str[:80]}...). Tentando próximo modelo...")
-                    continue
-                else:
-                    raise e
-
-        logger.error(f"Nenhum modelo respondeu com sucesso: {last_error}")
-        return generate_fallback_report(stories, error_msg=str(last_error))
-
+        return _generate_with_gemini_fallback(prompt, effective_key, model_name, label="síntese")
     except Exception as e:
         logger.error(f"Erro ao chamar a API Gemini: {e}")
         return generate_fallback_report(stories, error_msg=str(e))
@@ -333,7 +374,7 @@ Escreva agora o informativo completo em Markdown profissional, direto, claro e b
 def generate_regional_briefing_with_gemini(
     stories: List[ClusteredStory],
     api_key: Optional[str] = None,
-    model_name: str = "gemini-3.6-flash",
+    model_name: str = DEFAULT_MODEL,
     language: str = "pt-BR"
 ) -> str:
     """Gera a síntese editorial do Fatos da Região com Gemini."""
@@ -347,45 +388,8 @@ def generate_regional_briefing_with_gemini(
         return generate_fallback_regional_report(stories)
 
     try:
-        from google import genai
-        from google.genai import types
-
-        client = genai.Client(api_key=effective_key)
         prompt = build_regional_editorial_prompt(stories, language=language)
-
-        config = types.GenerateContentConfig(
-            temperature=0.3,
-            max_output_tokens=4000,
-        )
-
-        candidate_models = [model_name]
-        for fallback_m in ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.7-flash"]:
-            if fallback_m not in candidate_models:
-                candidate_models.append(fallback_m)
-
-        last_error = None
-        for current_model in candidate_models:
-            try:
-                logger.info(f"Tentando gerar Fatos da Região com o modelo: {current_model}")
-                response = client.models.generate_content(
-                    model=current_model,
-                    contents=prompt,
-                    config=config
-                )
-                if response and response.text:
-                    return response.text.strip()
-            except Exception as e:
-                last_error = e
-                err_str = str(e)
-                if any(code in err_str for code in ["404", "503", "NOT_FOUND", "UNAVAILABLE", "high demand"]):
-                    logger.warning(f"Modelo {current_model} indisponível temporariamente ({err_str[:80]}...). Tentando próximo...")
-                    continue
-                else:
-                    raise e
-
-        logger.error(f"Nenhum modelo respondeu com sucesso: {last_error}")
-        return generate_fallback_regional_report(stories, error_msg=str(last_error))
-
+        return _generate_with_gemini_fallback(prompt, effective_key, model_name, label="Fatos da Região")
     except Exception as e:
         logger.error(f"Erro ao chamar a API Gemini para Fatos da Região: {e}")
         return generate_fallback_regional_report(stories, error_msg=str(e))
@@ -521,7 +525,7 @@ Escreva agora o informativo completo em Markdown profissional, empático, claro 
 def generate_autismo_briefing_with_gemini(
     stories: List[ClusteredStory],
     api_key: Optional[str] = None,
-    model_name: str = "gemini-3.6-flash",
+    model_name: str = DEFAULT_MODEL,
     language: str = "pt-BR"
 ) -> str:
     """Gera o relatório de Notícias Autismo Brasil via Google Gemini com modelo neuroafirmativo."""
@@ -535,45 +539,8 @@ def generate_autismo_briefing_with_gemini(
         return generate_fallback_autismo_report(stories)
 
     try:
-        from google import genai
-        from google.genai import types
-
-        client = genai.Client(api_key=effective_key)
         prompt = build_autismo_editorial_prompt(stories, language=language)
-
-        config = types.GenerateContentConfig(
-            temperature=0.3,
-            max_output_tokens=4000,
-        )
-
-        candidate_models = [model_name]
-        for fallback_m in ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.7-flash"]:
-            if fallback_m not in candidate_models:
-                candidate_models.append(fallback_m)
-
-        last_error = None
-        for current_model in candidate_models:
-            try:
-                logger.info(f"Tentando gerar Notícias Autismo com o modelo: {current_model}")
-                response = client.models.generate_content(
-                    model=current_model,
-                    contents=prompt,
-                    config=config
-                )
-                if response and response.text:
-                    return response.text.strip()
-            except Exception as e:
-                last_error = e
-                err_str = str(e)
-                if any(code in err_str for code in ["404", "503", "NOT_FOUND", "UNAVAILABLE", "high demand"]):
-                    logger.warning(f"Modelo {current_model} indisponível ({err_str[:80]}...). Tentando próximo...")
-                    continue
-                else:
-                    raise e
-
-        logger.error(f"Nenhum modelo respondeu com sucesso para Notícias Autismo: {last_error}")
-        return generate_fallback_autismo_report(stories, error_msg=str(last_error))
-
+        return _generate_with_gemini_fallback(prompt, effective_key, model_name, label="Notícias Autismo")
     except Exception as e:
         logger.error(f"Erro ao chamar a API Gemini para Notícias Autismo: {e}")
         return generate_fallback_autismo_report(stories, error_msg=str(e))

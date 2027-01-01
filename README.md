@@ -1,12 +1,12 @@
 # 📰 Gera Notícias (Gnomo CWB) — News Briefing AI com Google Gemini
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-3776AB.svg?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-[![Google Gemini](https://img.shields.io/badge/AI-Google%20Gemini%202.5%20Flash-4285F4.svg?style=flat&logo=google&logoColor=white)](https://aistudio.google.com/)
+[![Google Gemini](https://img.shields.io/badge/AI-Google%20Gemini%203.5%20Flash--Lite-4285F4.svg?style=flat&logo=google&logoColor=white)](https://aistudio.google.com/)
 [![GitHub Actions](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF.svg?style=flat&logo=githubactions&logoColor=white)](https://github.com/gnomocwb/geranoticias/actions)
 [![Vercel Deployment](https://img.shields.io/badge/Deploy-Vercel-000000.svg?style=flat&logo=vercel&logoColor=white)](https://vercel.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Sistema inteligente e autônomo para coleta, deduplicação editorial e síntese de notícias dos principais portais de imprensa do **Paraná**, do **Brasil**, do **Mundo** e da **comunidade autista (TEA)**. O sistema gera resumos analíticos com o **Google Gemini** (`gemini-2.5-flash` via SDK oficial `google-genai`), publica automaticamente em um portal web moderno hospedado na **Vercel** e envia resumos diários para o **WhatsApp**.
+Sistema inteligente e autônomo para coleta, deduplicação editorial e síntese de notícias dos principais portais de imprensa do **Paraná**, do **Brasil**, do **Mundo** e da **comunidade autista (TEA)**. O sistema gera resumos analíticos com o **Google Gemini** (`gemini-3.5-flash-lite` via SDK oficial `google-genai`, com fallback automático), publica automaticamente em um portal web moderno hospedado na **Vercel** e envia resumos diários para o **WhatsApp**.
 
 ---
 
@@ -98,7 +98,7 @@ Copie o arquivo de exemplo ou crie o seu `.env`:
 # Chave da API do Google AI Studio (Gratuita)
 # Obtenha em: https://aistudio.google.com/app/apikey
 GEMINI_API_KEY=sua_chave_do_google_ai_studio_aqui
-GEMINI_MODEL=gemini-2.5-flash
+GEMINI_MODEL=gemini-3.5-flash-lite
 BRIEFING_LANGUAGE=pt-BR
 
 # Envio via WhatsApp (Opcional - CallMeBot)
