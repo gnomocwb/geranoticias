@@ -58,6 +58,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2027-01-01_191555",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
+    "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
+    "date": "2027-01-01",
+    "time": "19:15",
+    "summary": "[Tensão EUA-Cuba e Alerta de Inteligência]: Cuba abriu visita a complexo militar bombardeado e afirmou que os drones no local eram exclusiva...",
+    "file": "data/editions/noticias_brasil_2027-01-01_191555.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "noticias_autismo_2027-01-01_190725",
     "type": "autismo",
     "type_label": "🧩 Notícias Autismo (09h)",
