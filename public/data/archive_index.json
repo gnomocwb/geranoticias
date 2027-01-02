@@ -74,6 +74,24 @@
     ]
   },
   {
+    "id": "noticias_brasil_2027-01-02",
+    "type": "brasil",
+    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
+    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
+    "date": "2027-01-02",
+    "time": "08:09",
+    "summary": "Escalada militar extrema: EUA e Israel retomam ataques de larga escala contra o Irã: Forças americanas e israelenses lançaram bombardeios ma...",
+    "file": "data/editions/noticias_brasil_2027-01-02.html",
+    "sources": [
+      "G1",
+      "UOL",
+      "CNN Brasil",
+      "Reuters",
+      "BBC Brasil",
+      "InfoMoney"
+    ]
+  },
+  {
     "id": "fatos_da_regiao_2027-01-01_234317",
     "type": "regional",
     "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
