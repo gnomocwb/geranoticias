@@ -1,13 +1,13 @@
 [
   {
-    "id": "noticias_brasil_2027-01-01_191555",
+    "id": "noticias_brasil_2027-01-01_234328",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Noite (19h))",
     "title": "Notícias Brasil & Mundo — Edição da Noite (19h)",
     "date": "2027-01-01",
-    "time": "19:15",
-    "summary": "[Tensão EUA-Cuba e Alerta de Inteligência]: Cuba abriu visita a complexo militar bombardeado e afirmou que os drones no local eram exclusiva...",
-    "file": "data/editions/noticias_brasil_2027-01-01_191555.html",
+    "time": "23:43",
+    "summary": "Escalada Histórica no Oriente Médio: Forças conjuntas dos Estados Unidos e de Israel lançaram uma ofensiva militar maciça contra o Irã, util...",
+    "file": "data/editions/noticias_brasil_2027-01-01_234328.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +15,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2027-01-01_234317",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Noite (19h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2027-01-01",
+    "time": "23:43",
+    "summary": "Investigação de morte suspeita de dengue em adolescente: A Secretaria Municipal de Saúde abriu investigação para apurar a morte de Eduarda A...",
+    "file": "data/editions/fatos_da_regiao_2027-01-01_234317.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
