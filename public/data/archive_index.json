@@ -1,13 +1,29 @@
 [
   {
-    "id": "noticias_brasil_2027-01-02_142319",
+    "id": "noticias_autismo_2027-01-02_145657",
+    "type": "autismo",
+    "type_label": "🧩 Notícias Autismo (09h)",
+    "title": "Notícias Autismo Brasil — Edição Diária (09h)",
+    "date": "2027-01-02",
+    "time": "14:56",
+    "summary": "[Mato Grosso] Nova lei dispensa exigência de laudo médico atualizado na renovação da CIPTEA: O governo estadual sancionou legislação que mod...",
+    "file": "data/editions/noticias_autismo_2027-01-02_145657.html",
+    "sources": [
+      "Canal Autismo",
+      "Revista Autismo",
+      "Google News Brasil",
+      "Agência Brasil"
+    ]
+  },
+  {
+    "id": "noticias_brasil_2027-01-02_145639",
     "type": "brasil",
     "type_label": "🇧🇷 Notícias Brasil (Edição da Tarde (13h))",
     "title": "Notícias Brasil & Mundo — Edição da Tarde (13h)",
     "date": "2027-01-02",
-    "time": "14:23",
-    "summary": "Escalada militar extrema no Oriente Médio após ataques de EUA e Israel ao Irã: Os Estados Unidos e Israel lançaram uma nova onda de bombarde...",
-    "file": "data/editions/noticias_brasil_2027-01-02_142319.html",
+    "time": "14:56",
+    "summary": "Escalada militar extrema entre EUA/Israel e Irã: O presidente dos EUA, Donald Trump, afirmou em rede social que o líder supremo do Irã, Mojt...",
+    "file": "data/editions/noticias_brasil_2027-01-02_145639.html",
     "sources": [
       "G1",
       "UOL",
@@ -15,6 +31,26 @@
       "Reuters",
       "BBC Brasil",
       "InfoMoney"
+    ]
+  },
+  {
+    "id": "fatos_da_regiao_2027-01-02_145610",
+    "type": "regional",
+    "type_label": "🏙️ Fatos da Região (Edição da Tarde (13h))",
+    "title": "Fatos da Região — Curitiba & Paraná",
+    "date": "2027-01-02",
+    "time": "14:56",
+    "summary": "[IPVA 2027] Emissão de guias liberada no Paraná: O Governo do Estado disponibilizou a emissão das guias de pagamento do IPVA 2027, mantendo ...",
+    "file": "data/editions/fatos_da_regiao_2027-01-02_145610.html",
+    "sources": [
+      "Tribuna do Paraná",
+      "Bem Paraná",
+      "Banda B",
+      "Gazeta do Povo",
+      "O Maringá",
+      "Folha de Londrina",
+      "Diário de Foz",
+      "Rede Sul de Notícias"
     ]
   },
   {
@@ -71,24 +107,6 @@
       "Folha de Londrina",
       "Diário de Foz",
       "Rede Sul de Notícias"
-    ]
-  },
-  {
-    "id": "noticias_brasil_2027-01-02",
-    "type": "brasil",
-    "type_label": "🇧🇷 Notícias Brasil (Edição da Manhã (08h))",
-    "title": "Notícias Brasil & Mundo — Edição da Manhã (08h)",
-    "date": "2027-01-02",
-    "time": "08:09",
-    "summary": "Escalada militar extrema: EUA e Israel retomam ataques de larga escala contra o Irã: Forças americanas e israelenses lançaram bombardeios ma...",
-    "file": "data/editions/noticias_brasil_2027-01-02.html",
-    "sources": [
-      "G1",
-      "UOL",
-      "CNN Brasil",
-      "Reuters",
-      "BBC Brasil",
-      "InfoMoney"
     ]
   },
   {
